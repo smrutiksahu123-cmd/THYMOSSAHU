@@ -1,0 +1,1 @@
+export { SolidShieldPlus } from "./SolidShieldPlus";

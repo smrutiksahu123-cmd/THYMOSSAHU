@@ -1,0 +1,8 @@
+.rectangle {
+  background-color: var(--osler-gray10);
+  border-radius: 4px;
+  height: 20px;
+  position: relative;
+  top: 16px;
+  width: 16px;
+}

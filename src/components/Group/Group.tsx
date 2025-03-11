@@ -1,0 +1,48 @@
+/*
+We're constantly improving the code you see. 
+Please share your feedback here: https://form.asana.com/?k=uvp-HPgd3_hyoXRBw1IcNg&d=1152665201300829
+*/
+
+import React from "react";
+import "./style.css";
+
+interface Props {
+  className: any;
+  overlapGroupClassName: any;
+}
+
+export const Group = ({
+  className,
+  overlapGroupClassName,
+}: Props): JSX.Element => {
+  return (
+    <div className={`group ${className}`}>
+      <div className="mock-up">
+        <div className="overlap">
+          <img className="frame" alt="Frame" src="/static/img/frame-0.png"/>
+
+          <div className="telehealth-consult">
+            <div className={`overlap-group ${overlapGroupClassName}`}>
+              <div className="john-wrapper">
+                <div className="john"></div>
+              </div>
+
+              <div className="dr-gray-thymos-wrapper">
+                <p className="dr-gray-thymos">
+                  <span className="text-wrapper">
+                    Dr. Gray
+                    <br />
+                  </span>
+
+                  <span className="span">Thymos Health</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <img className="dynamic-island" alt="Dynamic island" src="/static/img/dynamic-island-0.png" />
+        </div>
+      </div>
+    </div>
+  );
+};

@@ -1,0 +1,1 @@
+export { SolidFolderPlus } from "./SolidFolderPlus";

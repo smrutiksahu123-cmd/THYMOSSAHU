@@ -1,0 +1,187 @@
+.home-our-services {
+  background-color: var(--osler-graywhite);
+  box-shadow: var(--card-shadow-gray80-5);
+  display: flex;
+  left: 24px;
+  overflow: hidden;
+  position: relative;
+}
+
+.home-our-services .content-4 {
+  display: flex;
+  position: relative;
+}
+
+.home-our-services .element-2 {
+  color: var(--osler-gray60);
+  font-family: var(--label-lg-font-family);
+  font-size: var(--label-lg-font-size);
+  font-style: var(--label-lg-font-style);
+  font-weight: var(--label-lg-font-weight);
+  letter-spacing: var(--label-lg-letter-spacing);
+  line-height: var(--label-lg-line-height);
+  position: relative;
+  width: fit-content;
+}
+
+.home-our-services .frame-8 {
+  display: flex;
+  gap: 24px;
+  position: relative;
+}
+
+.home-our-services .solid-arrow-right-sm-wrapper {
+  background-color: var(--healing-green10);
+  overflow: hidden;
+  position: relative;
+}
+
+.home-our-services .frame-9 {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.home-our-services .intelligent-virtual {
+  align-self: stretch;
+  color: var(--osler-gray80);
+  margin-top: -1.00px;
+  position: relative;
+}
+
+.home-our-services .our-telehealth {
+  align-self: stretch;
+  color: var(--osler-gray60);
+  position: relative;
+}
+
+.home-our-services .solid-arrow-right-instance {
+  left: unset !important;
+  position: relative !important;
+  top: unset !important;
+}
+
+.home-our-services .solid-35-stethoscope {
+  height: 32px !important;
+  left: 23px !important;
+  top: 24px !important;
+  width: 32px !important;
+}
+
+.home-our-services.is-mobile-5-true {
+  align-items: flex-end;
+  border-radius: 48px;
+  flex-direction: column;
+  gap: 32px;
+  justify-content: flex-end;
+  padding: 24px;
+  top: 192px;
+  width: 311px;
+}
+
+.home-our-services.is-mobile-5-false {
+  align-items: center;
+  border-radius: 64px;
+  gap: 48px;
+  padding: 32px;
+  top: 24px;
+  width: 920px;
+}
+
+.home-our-services.is-mobile-5-true .content-4 {
+  align-items: flex-start;
+  align-self: stretch;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 32px;
+  justify-content: center;
+  width: 100%;
+}
+
+.home-our-services.is-mobile-5-false .content-4 {
+  align-items: center;
+  flex: 1;
+  flex-grow: 1;
+  gap: 64px;
+}
+
+.home-our-services.is-mobile-5-true .element-2 {
+  margin-top: -1.00px;
+}
+
+.home-our-services.is-mobile-5-true .frame-8 {
+  align-items: flex-start;
+  align-self: stretch;
+  flex: 0 0 auto;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+}
+
+.home-our-services.is-mobile-5-false .frame-8 {
+  align-items: center;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.home-our-services.is-mobile-5-true .solid-arrow-right-sm-wrapper {
+  border-radius: 24px;
+  height: 64px;
+  width: 64px;
+}
+
+.home-our-services.is-mobile-5-false .solid-arrow-right-sm-wrapper {
+  border-radius: 30px;
+  height: 80px;
+  width: 80px;
+}
+
+.home-our-services.is-mobile-5-true .frame-9 {
+  align-self: stretch;
+  flex: 0 0 auto;
+  gap: 8px;
+  width: 100%;
+}
+
+.home-our-services.is-mobile-5-false .frame-9 {
+  flex: 1;
+  flex-grow: 1;
+  gap: 4px;
+}
+
+.home-our-services.is-mobile-5-true .intelligent-virtual {
+  font-family: var(--text-2xl-extrabold-font-family);
+  font-size: var(--text-2xl-extrabold-font-size);
+  font-style: var(--text-2xl-extrabold-font-style);
+  font-weight: var(--text-2xl-extrabold-font-weight);
+  letter-spacing: var(--text-2xl-extrabold-letter-spacing);
+  line-height: var(--text-2xl-extrabold-line-height);
+}
+
+.home-our-services.is-mobile-5-false .intelligent-virtual {
+  font-family: var(--heading-xs-extrabold-font-family);
+  font-size: var(--heading-xs-extrabold-font-size);
+  font-style: var(--heading-xs-extrabold-font-style);
+  font-weight: var(--heading-xs-extrabold-font-weight);
+  letter-spacing: var(--heading-xs-extrabold-letter-spacing);
+  line-height: var(--heading-xs-extrabold-line-height);
+}
+
+.home-our-services.is-mobile-5-true .our-telehealth {
+  font-family: var(--paragraph-lg-font-family);
+  font-size: var(--paragraph-lg-font-size);
+  font-style: var(--paragraph-lg-font-style);
+  font-weight: var(--paragraph-lg-font-weight);
+  letter-spacing: var(--paragraph-lg-letter-spacing);
+  line-height: var(--paragraph-lg-line-height);
+}
+
+.home-our-services.is-mobile-5-false .our-telehealth {
+  font-family: var(--paragraph-xl-font-family);
+  font-size: var(--paragraph-xl-font-size);
+  font-style: var(--paragraph-xl-font-style);
+  font-weight: var(--paragraph-xl-font-weight);
+  letter-spacing: var(--paragraph-xl-letter-spacing);
+  line-height: var(--paragraph-xl-line-height);
+}

@@ -1,0 +1,1 @@
+export { SolidRotate } from "./SolidRotate";

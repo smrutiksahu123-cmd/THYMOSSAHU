@@ -1,0 +1,1 @@
+export { LogoPillow } from "./LogoPillow";

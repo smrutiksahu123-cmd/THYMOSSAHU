@@ -1,0 +1,1 @@
+export { SolidHeart } from "./SolidHeart";

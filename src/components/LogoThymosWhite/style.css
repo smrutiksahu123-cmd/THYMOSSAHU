@@ -1,0 +1,10 @@
+.logo-thymos-white {
+  background-image: url(../../../static/img/fire-1.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 36px;
+  left: 702px;
+  position: relative;
+  top: 544px;
+  width: 36px;
+}

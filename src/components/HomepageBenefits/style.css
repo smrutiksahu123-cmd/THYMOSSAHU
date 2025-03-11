@@ -1,0 +1,93 @@
+.homepage-benefits {
+  align-items: flex-start;
+  background-color: var(--osler-graywhite);
+  box-shadow: var(--card-shadow-gray80-5);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: hidden;
+  padding: 32px;
+  position: relative;
+  top: 24px;
+  transition: transform 0.3s ease-in-out; /* Smooth transition */
+}
+
+.homepage-benefits:hover {
+  transform: scale(1.05); /* Increases size by 5% */
+}
+
+.homepage-benefits .content-5 {
+  align-items: flex-start;
+  align-self: stretch;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 32px;
+  position: relative;
+  width: 100%;
+}
+
+.homepage-benefits .text-4 {
+  align-items: flex-start;
+  align-self: stretch;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+  width: 100%;
+}
+
+.homepage-benefits .cutting-edge-AI {
+  align-self: stretch;
+  color: var(--osler-gray90);
+  font-family: var(--heading-xs-extrabold-font-family);
+  font-size: var(--heading-xs-extrabold-font-size);
+  font-style: var(--heading-xs-extrabold-font-style);
+  font-weight: var(--heading-xs-extrabold-font-weight);
+  letter-spacing: var(--heading-xs-extrabold-letter-spacing);
+  line-height: var(--heading-xs-extrabold-line-height);
+  margin-top: -1.00px;
+  position: relative;
+}
+
+.homepage-benefits .osler-harnesses-the {
+  align-self: stretch;
+  color: var(--osler-gray60);
+  position: relative;
+}
+
+.homepage-benefits .solid-12-light-bulb {
+  left: 28px !important;
+  top: 28px !important;
+}
+
+.homepage-benefits.is-mobile-13-true {
+  border-radius: 56px;
+  left: 490px;
+  width: 311px;
+}
+
+.homepage-benefits.is-mobile-13-false {
+  border-radius: 64px;
+  left: 24px;
+  width: 442px;
+}
+
+.homepage-benefits.is-mobile-13-true .osler-harnesses-the {
+  font-family: var(--paragraph-lg-font-family);
+  font-size: var(--paragraph-lg-font-size);
+  font-style: var(--paragraph-lg-font-style);
+  font-weight: var(--paragraph-lg-font-weight);
+  letter-spacing: var(--paragraph-lg-letter-spacing);
+  line-height: var(--paragraph-lg-line-height);
+}
+
+.homepage-benefits.is-mobile-13-false .osler-harnesses-the {
+  font-family: var(--paragraph-xl-font-family);
+  font-size: var(--paragraph-xl-font-size);
+  font-style: var(--paragraph-xl-font-style);
+  font-weight: var(--paragraph-xl-font-weight);
+  letter-spacing: var(--paragraph-xl-letter-spacing);
+  line-height: var(--paragraph-xl-line-height);
+}

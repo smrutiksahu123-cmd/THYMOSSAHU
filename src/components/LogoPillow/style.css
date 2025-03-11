@@ -1,0 +1,8 @@
+.logo-pillow {
+  background-color: var(--osler-gray80);
+  border-radius: 4.5px;
+  height: 14px;
+  position: relative;
+  top: 40px;
+  width: 10px;
+}

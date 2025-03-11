@@ -1,0 +1,14 @@
+.solid-apple {
+  height: 24px;
+  position: relative;
+  top: 384px;
+  width: 24px;
+}
+
+.solid-apple .subtract {
+  height: 19px;
+  left: 3px;
+  position: absolute;
+  top: 2px;
+  width: 19px;
+}

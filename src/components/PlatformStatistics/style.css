@@ -1,0 +1,144 @@
+.platform-statistics {
+  align-items: flex-start;
+  background-color: var(--osler-graywhite);
+  border-radius: 64px;
+  box-shadow: var(--card-shadow-gray80-5);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  left: 24px;
+  position: relative;
+}
+
+.platform-statistics .content-3 {
+  align-items: center;
+  align-self: stretch;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+  width: 100%;
+}
+
+.platform-statistics .element {
+  color: transparent;
+  margin-top: -1.00px;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.platform-statistics .text-wrapper-7 {
+  color: #313933;
+}
+
+.platform-statistics .text-wrapper-8 {
+  color: #84cc16;
+}
+
+.platform-statistics .frame-7 {
+  align-items: center;
+  display: inline-flex;
+  flex: 0 0 auto;
+  gap: 8px;
+  position: relative;
+}
+
+.platform-statistics .diagnosis-accuracy {
+  color: var(--osler-gray80);
+  margin-top: -1.00px;
+  position: relative;
+  width: fit-content;
+}
+
+.platform-statistics .solid-79-heartbeat {
+  left: unset !important;
+  position: relative !important;
+  top: unset !important;
+}
+
+.platform-statistics.is-mobile-0-true {
+  padding: 48px 16px;
+  top: 264px;
+  width: 311px;
+}
+
+.platform-statistics.is-mobile-0-false {
+  padding: 48px;
+  top: 24px;
+  width: 374px;
+}
+
+.platform-statistics.is-mobile-0-true .element {
+  font-family: var(--heading-xl-extrabold-font-family);
+  font-size: var(--heading-xl-extrabold-font-size);
+  font-style: var(--heading-xl-extrabold-font-style);
+  font-weight: var(--heading-xl-extrabold-font-weight);
+  letter-spacing: var(--heading-xl-extrabold-letter-spacing);
+  line-height: var(--heading-xl-extrabold-line-height);
+}
+
+.platform-statistics.is-mobile-0-false .element {
+  font-family: var(--heading-2xl-extrabold-font-family);
+  font-size: var(--heading-2xl-extrabold-font-size);
+  font-style: var(--heading-2xl-extrabold-font-style);
+  font-weight: var(--heading-2xl-extrabold-font-weight);
+  letter-spacing: var(--heading-2xl-extrabold-letter-spacing);
+  line-height: var(--heading-2xl-extrabold-line-height);
+}
+
+.platform-statistics.is-mobile-0-true .text-wrapper-7 {
+  font-family: var(--heading-xl-extrabold-font-family);
+  font-size: var(--heading-xl-extrabold-font-size);
+  font-style: var(--heading-xl-extrabold-font-style);
+  font-weight: var(--heading-xl-extrabold-font-weight);
+  letter-spacing: var(--heading-xl-extrabold-letter-spacing);
+  line-height: var(--heading-xl-extrabold-line-height);
+}
+
+.platform-statistics.is-mobile-0-false .text-wrapper-7 {
+  font-family: var(--heading-2xl-extrabold-font-family);
+  font-size: var(--heading-2xl-extrabold-font-size);
+  font-style: var(--heading-2xl-extrabold-font-style);
+  font-weight: var(--heading-2xl-extrabold-font-weight);
+  letter-spacing: var(--heading-2xl-extrabold-letter-spacing);
+  line-height: var(--heading-2xl-extrabold-line-height);
+}
+
+.platform-statistics.is-mobile-0-true .text-wrapper-8 {
+  font-family: var(--heading-xl-extrabold-font-family);
+  font-size: var(--heading-xl-extrabold-font-size);
+  font-style: var(--heading-xl-extrabold-font-style);
+  font-weight: var(--heading-xl-extrabold-font-weight);
+  letter-spacing: var(--heading-xl-extrabold-letter-spacing);
+  line-height: var(--heading-xl-extrabold-line-height);
+}
+
+.platform-statistics.is-mobile-0-false .text-wrapper-8 {
+  font-family: var(--heading-2xl-extrabold-font-family);
+  font-size: var(--heading-2xl-extrabold-font-size);
+  font-style: var(--heading-2xl-extrabold-font-style);
+  font-weight: var(--heading-2xl-extrabold-font-weight);
+  letter-spacing: var(--heading-2xl-extrabold-letter-spacing);
+  line-height: var(--heading-2xl-extrabold-line-height);
+}
+
+.platform-statistics.is-mobile-0-true .diagnosis-accuracy {
+  font-family: var(--text-xl-semibold-font-family);
+  font-size: var(--text-xl-semibold-font-size);
+  font-style: var(--text-xl-semibold-font-style);
+  font-weight: var(--text-xl-semibold-font-weight);
+  letter-spacing: var(--text-xl-semibold-letter-spacing);
+  line-height: var(--text-xl-semibold-line-height);
+}
+
+.platform-statistics.is-mobile-0-false .diagnosis-accuracy {
+  font-family: var(--heading-xs-semibold-font-family);
+  font-size: var(--heading-xs-semibold-font-size);
+  font-style: var(--heading-xs-semibold-font-style);
+  font-weight: var(--heading-xs-semibold-font-weight);
+  letter-spacing: var(--heading-xs-semibold-letter-spacing);
+  line-height: var(--heading-xs-semibold-line-height);
+  white-space: nowrap;
+}

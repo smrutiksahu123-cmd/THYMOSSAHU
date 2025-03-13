@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidHeartbeat>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidHeartbeat: "/static/img/solid-79-heartbeat.png",
+    className: "",
+    solidHeartbeat: "/img/solid-79-heartbeat.png",
   },
 };

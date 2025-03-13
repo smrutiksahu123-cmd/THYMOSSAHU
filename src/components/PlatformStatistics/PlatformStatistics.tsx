@@ -10,10 +10,10 @@ import "./style.css";
 
 interface Props {
   isMobile: boolean;
-  className: any;
+  className?: string | string[];
   text: string;
   text1: string;
-  override: JSX.Element;
+  override: React.JSX.Element;
   text2: string;
 }
 
@@ -25,11 +25,11 @@ export const PlatformStatistics = ({
   override = (
     <SolidHeartbeat
       className="solid-79-heartbeat"
-      solidHeartbeat="/static/img/solid-heartbeat.png"
+      solidHeartbeat="/img/solid-heartbeat.png"
     />
   ),
   text2 = "Diagnosis Accuracy",
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <div className={`platform-statistics is-mobile-0-${isMobile} ${className}`}>
       <div className="content-3">

@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidDrug>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidDrug: "/static/img/solid-71-drug-container.png",
+    className: "",
+    solidDrug: "/img/solid-71-drug-container.png",
   },
 };

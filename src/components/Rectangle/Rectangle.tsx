@@ -7,9 +7,9 @@ import React from "react";
 import "./style.css";
 
 interface Props {
-  className: any;
+  className?: string | string[];
 }
 
-export const Rectangle = ({ className }: Props): JSX.Element => {
+export const Rectangle = ({ className }: Props): React.JSX.Element => {
   return <div className={`rectangle ${className}`} />;
 };

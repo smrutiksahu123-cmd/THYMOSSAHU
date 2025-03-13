@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidMenu>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidMenu: "/static/img/solid-22-menu.png",
+    className: "",
+    solidMenu: "/img/solid-22-menu.png",
   },
 };

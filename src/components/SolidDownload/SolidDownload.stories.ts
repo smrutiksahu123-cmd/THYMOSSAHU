@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidDownload>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidDownload: "/static/img/solid-53-download.png",
+    className: "",
+    solidDownload: "/img/solid-53-download.png",
   },
 };

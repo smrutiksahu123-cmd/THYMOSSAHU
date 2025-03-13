@@ -12,7 +12,7 @@ type Story = StoryObj<typeof MonotoneCalendar>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    monotoneCalendar: "/static/img/monotone-29-calendar.png",
+    className: "",
+    monotoneCalendar: "/img/monotone-29-calendar.png",
   },
 };

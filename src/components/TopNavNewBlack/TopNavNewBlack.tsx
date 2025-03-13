@@ -15,9 +15,9 @@ import "./style.css";
 interface Props {
   style: "two" | "three" | "one";
   isMobile: boolean;
-  className: any;
-  buttonIconFab: JSX.Element;
-  override: JSX.Element;
+  className?: string | string[];
+  buttonIconFab: React.JSX.Element;
+  override: React.JSX.Element;
 }
 
 export const TopNavNewBlack = ({
@@ -27,16 +27,16 @@ export const TopNavNewBlack = ({
   buttonIconFab = (
     <SolidMenu
       className="solid-arrow-right-sm-2"
-      solidMenu="/static/img/solid-arrow-right-sm-85.png"
+      solidMenu="/img/solid-arrow-right-sm-85.png"
     />
   ),
   override = (
     <SolidEmail
       className="solid-arrow-right-sm-2"
-      solidEmail="/static/img/solid-arrow-right-sm.png"
+      solidEmail="/img/solid-arrow-right-sm.png"
     />
   ),
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <div
       className={`top-nav-new-black ${style} is-mobile-${isMobile} ${className}`}
@@ -69,7 +69,7 @@ export const TopNavNewBlack = ({
                   override={
                     <SolidMenu
                       className="solid-arrow-right-sm-2"
-                      solidMenu="/static/img/solid-arrow-right-sm-85.png"
+                      solidMenu="/img/solid-arrow-right-sm-85.png"
                     />
                   }
                   size="lg"
@@ -84,7 +84,7 @@ export const TopNavNewBlack = ({
 
                 <SolidMenu
                   className="instance-node"
-                  solidMenu="/static/img/solid-arrow-right-sm-12.png"
+                  solidMenu="/img/solid-arrow-right-sm-12.png"
                 />
               </>
             )}
@@ -98,7 +98,7 @@ export const TopNavNewBlack = ({
           override={
             <SolidMenu
               className="solid-arrow-right-sm-2"
-              solidMenu="/static/img/solid-arrow-right-sm-85.png"
+              solidMenu="/img/solid-arrow-right-sm-85.png"
             />
           }
           size="lg"
@@ -159,25 +159,25 @@ export const TopNavNewBlack = ({
 
             <SolidMenu
               className="instance-node"
-              solidMenu="/static/img/solid-arrow-right-sm-12.png"
+              solidMenu="/img/solid-arrow-right-sm-12.png"
             />
           </div>
 
           <div className="frame-5">
             <SolidEmail
               className="instance-node"
-              solidEmail="/static/img/solid-arrow-right-sm.png"
+              solidEmail="/img/solid-arrow-right-sm.png"
             />
             <img
               className="img"
               alt="Solid arrow right sm"
-              src="/static/img/solid-arrow-right-sm-14.png"
+              src="/img/solid-arrow-right-sm-14.png"
             />
 
             <img
               className="img"
               alt="Solid arrow right sm"
-              src="/static/img/solid-arrow-right-sm-15.png"
+              src="/img/solid-arrow-right-sm-15.png"
             />
           </div>
         </>
@@ -189,7 +189,7 @@ export const TopNavNewBlack = ({
           override={
             <SolidMenu
               className="solid-arrow-right-sm-2"
-              solidMenu="/static/img/solid-arrow-right-sm-85.png"
+              solidMenu="/img/solid-arrow-right-sm-85.png"
             />
           }
           size="lg"

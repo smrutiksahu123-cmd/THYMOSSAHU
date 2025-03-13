@@ -9,13 +9,13 @@ import { LogoPillow } from "../LogoPillow";
 import "./style.css";
 
 interface Props {
-  className: any;
-  logoPillowLogoPillowClassName: any;
-  logoPillowLogoPillowClassNameOverride: any;
-  visible: boolean;
-  visible1: boolean;
-  logoPillowDivClassName: any;
-  logoPillowDivClassNameOverride: any;
+  className?: string | string[];
+  logoPillowLogoPillowClassName?: string | string[];
+  logoPillowLogoPillowClassNameOverride?: string | string[];
+  visible?: boolean;
+  visible1?: boolean;
+  logoPillowDivClassName?: string | string[];
+  logoPillowDivClassNameOverride?: string | string[];
 }
 
 export const Logomark = ({
@@ -26,7 +26,7 @@ export const Logomark = ({
   visible1 = true,
   logoPillowDivClassName,
   logoPillowDivClassNameOverride,
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <div className={`logomark ${className}`}>
       <LogoPillow className={logoPillowLogoPillowClassName} />

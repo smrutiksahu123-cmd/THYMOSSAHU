@@ -21,6 +21,6 @@ export const Default: Story = {
   args: {
     style: "two",
     isMobile: true,
-    className: {},
+    className: "",
   },
 };

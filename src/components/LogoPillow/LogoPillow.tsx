@@ -7,9 +7,9 @@ import React from "react";
 import "./style.css";
 
 interface Props {
-  className: any;
+  className?: string | string[];
 }
 
-export const LogoPillow = ({ className }: Props): JSX.Element => {
+export const LogoPillow = ({ className }: Props): React.JSX.Element => {
   return <div className={`logo-pillow ${className}`} />;
 };

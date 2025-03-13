@@ -20,19 +20,19 @@ import "./style.css";
 interface Props {
   isMobile: boolean;
   style: "two" | "three" | "one";
-  className: any;
-  overlapGroupClassName: any;
-  rowClassName: any;
-  override: JSX.Element;
-  ourMissionIsToClassName: any;
+  className?: string | string[];
+  overlapGroupClassName?: string | string[]; // ✅ Can be a single class or multiple classes
+  rowClassName?: string | string[];
+  override: React.JSX.Element;
+  ourMissionIsToClassName?: string | string[];
   text: string;
-  rowClassNameOverride: any;
-  divClassName: any;
-  socialMediaIconsCompanyFacebook: string;
-  buttonTypePrimarySizeXlClassName: any;
-  button: JSX.Element;
-  buttonTypePrimarySizeXlClassNameOverride: any;
-  button1: JSX.Element;
+  rowClassNameOverride?: string | string[];
+  divClassName?: string | string[];
+  socialMediaIconsCompanyFacebook: string; // ✅ Assuming this is a string URL or class
+  buttonTypePrimarySizeXlClassName?: string | string[];
+  button: React.JSX.Element;
+  buttonTypePrimarySizeXlClassNameOverride?: string | string[];
+  button1: React.JSX.Element;
 }
 
 export const FooterMain = ({
@@ -49,7 +49,7 @@ export const FooterMain = ({
       logomarkLogoPillowLogoPillowClassName="logo-horizontal-10"
       logomarkLogoPillowLogoPillowClassNameOverride="logo-horizontal-11"
       logomarkLogomarkClassName="logo-horizontal-14"
-      osler="/static/img/osler.png"
+      osler="/img/osler.png"
       oslerClassName="logo-horizontal-15"
     />
   ),
@@ -57,22 +57,22 @@ export const FooterMain = ({
   text = "Our mission is to revolutionize telehealth &amp; telemedicine industry with the power of personalized AI.",
   rowClassNameOverride,
   divClassName,
-  socialMediaIconsCompanyFacebook = "/static/img/social-media-icons-2.png",
+  socialMediaIconsCompanyFacebook = "/img/social-media-icons-2.png",
   buttonTypePrimarySizeXlClassName,
   button = (
     <SolidDownload
       className="instance-node-3"
-      solidDownload="/static/img/monotone-arrow-right-sm.png"
+      solidDownload="/img/monotone-arrow-right-sm.png"
     />
   ),
   buttonTypePrimarySizeXlClassNameOverride,
   button1 = (
     <SolidDownload
       className="instance-node-3"
-      solidDownload="/static/img/monotone-arrow-right-sm.png"
+      solidDownload="/img/monotone-arrow-right-sm.png"
     />
   ),
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <div
       className={`footer-main style-3-${style} is-mobile-15-${isMobile} ${className}`}
@@ -127,7 +127,7 @@ export const FooterMain = ({
                 <SocialMediaIcons
                   company="instagram"
                   companyFacebookClassName="instance-node-3"
-                  companyInstagram="/static/img/social-media-icons.png"
+                  companyInstagram="/img/social-media-icons.png"
                 />
               </div>
 
@@ -135,7 +135,7 @@ export const FooterMain = ({
                 <SocialMediaIcons
                   company="linkedin"
                   companyFacebookClassName="instance-node-3"
-                  companyLinkedin="/static/img/social-media-icons-1.png"
+                  companyLinkedin="/img/social-media-icons-1.png"
                 />
               </div>
             </div>
@@ -153,7 +153,7 @@ export const FooterMain = ({
                 <SocialMediaIcons
                   company="youtube"
                   companyFacebookClassName="instance-node-3"
-                  companyYoutube="/static/img/social-media-icons-3.png"
+                  companyYoutube="/img/social-media-icons-3.png"
                 />
               </div>
             </div>
@@ -205,7 +205,7 @@ export const FooterMain = ({
                         logomarkLogoPillowLogoPillowClassName="logo-horizontal-3"
                         logomarkLogoPillowLogoPillowClassNameOverride="logo-horizontal-4"
                         logomarkLogomarkClassName="logo-horizontal-7"
-                        osler="/static/img/osler-1.png"
+                        osler="/img/osler-1.png"
                         oslerClassName="logo-horizontal-8"
                       />
                       <p className="our-mission-is-to">{text}</p>
@@ -232,14 +232,14 @@ export const FooterMain = ({
                       <SocialMediaIcons
                         company="instagram"
                         companyFacebookClassName="social-media-icons"
-                        companyInstagram="/static/img/social-media-icons-22.png"
+                        companyInstagram="/img/social-media-icons-22.png"
                       />
                     </div>
 
                     <div className="social-media-icons-wrapper">
                       <SocialMediaIcons
                         company="facebook"
-                        companyFacebook="/static/img/social-media-icons-4.png"
+                        companyFacebook="/img/social-media-icons-4.png"
                         companyFacebookClassName="social-media-icons"
                       />
                     </div>
@@ -248,7 +248,7 @@ export const FooterMain = ({
                       <SocialMediaIcons
                         company="linkedin"
                         companyFacebookClassName="social-media-icons"
-                        companyLinkedin="/static/img/social-media-icons-5.png"
+                        companyLinkedin="/img/social-media-icons-5.png"
                       />
                     </div>
 
@@ -256,7 +256,7 @@ export const FooterMain = ({
                       <SocialMediaIcons
                         company="youtube"
                         companyFacebookClassName="social-media-icons"
-                        companyYoutube="/static/img/social-media-icons-6.png"
+                        companyYoutube="/img/social-media-icons-6.png"
                       />
                     </div>
                   </div>
@@ -288,7 +288,7 @@ export const FooterMain = ({
                       logomarkLogoPillowLogoPillowClassName="logo-horizontal-10"
                       logomarkLogoPillowLogoPillowClassNameOverride="logo-horizontal-11"
                       logomarkLogomarkClassName="logo-horizontal-14"
-                      osler="/static/img/osler-2.png"
+                      osler="/img/osler-2.png"
                       oslerClassName="logo-horizontal-15"
                     />
                     <p className="we-revolutionize-the">
@@ -386,23 +386,23 @@ export const FooterMain = ({
                       <div className="frame-16">
                         <SocialMediaIcons
                           company="facebook"
-                          companyFacebook="/static/img/social-media-icons-7.png"
+                          companyFacebook="/img/social-media-icons-7.png"
                           companyFacebookClassName="instance-node-3"
                         />
                         <SocialMediaIcons
                           company="youtube"
                           companyFacebookClassName="instance-node-3"
-                          companyYoutube="/static/img/social-media-icons-8.png"
+                          companyYoutube="/img/social-media-icons-8.png"
                         />
                         <SocialMediaIcons
                           company="instagram"
                           companyFacebookClassName="instance-node-3"
-                          companyInstagram="/static/img/social-media-icons-23.png"
+                          companyInstagram="/img/social-media-icons-23.png"
                         />
                         <SocialMediaIcons
                           company="linkedin"
                           companyFacebookClassName="instance-node-3"
-                          companyLinkedin="/static/img/social-media-icons-9.png"
+                          companyLinkedin="/img/social-media-icons-9.png"
                         />
                       </div>
                     </div>
@@ -421,7 +421,7 @@ export const FooterMain = ({
                     override={
                       <SolidDownload
                         className="instance-node-3"
-                        solidDownload="/static/img/monotone-arrow-right-sm-2.png"
+                        solidDownload="/img/monotone-arrow-right-sm-2.png"
                       />
                     }
                     size="lg"
@@ -435,7 +435,7 @@ export const FooterMain = ({
                     override={
                       <SolidDownload
                         className="instance-node-3"
-                        solidDownload="/static/img/monotone-arrow-right-sm-2.png"
+                        solidDownload="/img/monotone-arrow-right-sm-2.png"
                       />
                     }
                     size="lg"
@@ -452,7 +452,7 @@ export const FooterMain = ({
                     override={
                       <SolidEmail
                         className="solid-34-email"
-                        solidEmail="/static/img/solid-arrow-right-sm.png"
+                        solidEmail="/img/solid-arrow-right-sm.png"
                       />
                     }
                     size="lg"
@@ -487,7 +487,7 @@ export const FooterMain = ({
                       logomarkLogoPillowLogoPillowClassName="logo-horizontal-10"
                       logomarkLogoPillowLogoPillowClassNameOverride="logo-horizontal-11"
                       logomarkLogomarkClassName="logo-horizontal-14"
-                      osler="/static/img/osler-2.png"
+                      osler="/img/osler-2.png"
                       oslerClassName="logo-horizontal-15"
                     />
                     <p className="p">
@@ -585,23 +585,23 @@ export const FooterMain = ({
                       <div className="frame-21">
                         <SocialMediaIcons
                           company="facebook"
-                          companyFacebook="/static/img/social-media-icons-10.png"
+                          companyFacebook="/img/social-media-icons-10.png"
                           companyFacebookClassName="social-media-icons"
                         />
                         <SocialMediaIcons
                           company="youtube"
                           companyFacebookClassName="social-media-icons"
-                          companyYoutube="/static/img/social-media-icons-11.png"
+                          companyYoutube="/img/social-media-icons-11.png"
                         />
                         <SocialMediaIcons
                           company="instagram"
                           companyFacebookClassName="social-media-icons"
-                          companyInstagram="/static/img/social-media-icons-24.png"
+                          companyInstagram="/img/social-media-icons-24.png"
                         />
                         <SocialMediaIcons
                           company="linkedin"
                           companyFacebookClassName="social-media-icons"
-                          companyLinkedin="/static/img/social-media-icons-12.png"
+                          companyLinkedin="/img/social-media-icons-12.png"
                         />
                       </div>
                     </div>
@@ -618,7 +618,7 @@ export const FooterMain = ({
                     logomarkLogoPillowLogoPillowClassName="logo-horizontal-10"
                     logomarkLogoPillowLogoPillowClassNameOverride="logo-horizontal-11"
                     logomarkLogomarkClassName="logo-horizontal-14"
-                    osler={isMobile ? "/static/img/osler-5.png" : "/static/img/osler-2.png"}
+                    osler={isMobile ? "/img/osler-5.png" : "/img/osler-2.png"}
                     oslerClassName="logo-horizontal-15"
                   />
                   <div className="frame-22">
@@ -627,7 +627,7 @@ export const FooterMain = ({
                         <div className="social-media-icons-wrapper">
                           <SocialMediaIcons
                             company="facebook"
-                            companyFacebook="/static/img/social-media-icons-2.png"
+                            companyFacebook="/img/social-media-icons-2.png"
                             companyFacebookClassName="instance-node-3"
                           />
                         </div>
@@ -636,7 +636,7 @@ export const FooterMain = ({
                           <SocialMediaIcons
                             company="youtube"
                             companyFacebookClassName="instance-node-3"
-                            companyYoutube="/static/img/social-media-icons-3.png"
+                            companyYoutube="/img/social-media-icons-3.png"
                           />
                         </div>
 
@@ -644,7 +644,7 @@ export const FooterMain = ({
                           <SocialMediaIcons
                             company="instagram"
                             companyFacebookClassName="instance-node-3"
-                            companyInstagram="/static/img/social-media-icons.png"
+                            companyInstagram="/img/social-media-icons.png"
                           />
                         </div>
 
@@ -652,7 +652,7 @@ export const FooterMain = ({
                           <SocialMediaIcons
                             company="linkedin"
                             companyFacebookClassName="instance-node-3"
-                            companyLinkedin="/static/img/social-media-icons-1.png"
+                            companyLinkedin="/img/social-media-icons-1.png"
                           />
                         </div>
                       </>
@@ -673,7 +673,7 @@ export const FooterMain = ({
                             override={
                               <MonotoneArrow
                                 className="instance-node-3"
-                                monotoneArrow="/static/img/monotone-arrow-right-sm-4.png"
+                                monotoneArrow="/img/monotone-arrow-right-sm-4.png"
                               />
                             }
                             size="lg"
@@ -689,7 +689,7 @@ export const FooterMain = ({
                                 <img
                                   className="monotone-email"
                                   alt="Monotone email"
-                                  src="/static/img/monotone-email-1.png"
+                                  src="/img/monotone-email-1.png"
                                 />
 
                                 <div className="text-7">
@@ -704,7 +704,7 @@ export const FooterMain = ({
                             override={
                               <SolidArrowRight
                                 className="solid-04-arrow-right-sm-instance"
-                                solidArrowRight="/static/img/solid-arrow-right-sm-5.png"
+                                solidArrowRight="/img/solid-arrow-right-sm-5.png"
                               />
                             }
                             size="md"
@@ -845,7 +845,7 @@ export const FooterMain = ({
                     override={
                       <SolidEmail
                         className="solid-34-email"
-                        solidEmail="/static/img/solid-arrow-right-sm-1.png"
+                        solidEmail="/img/solid-arrow-right-sm-1.png"
                       />
                     }
                     size="lg"
@@ -874,7 +874,7 @@ export const FooterMain = ({
                       override={
                         <SolidDownload
                           className="instance-node-3"
-                          solidDownload="/static/img/monotone-arrow-right-sm.png"
+                          solidDownload="/img/monotone-arrow-right-sm.png"
                         />
                       }
                       size="xl"
@@ -890,7 +890,7 @@ export const FooterMain = ({
                           <img
                             className="monotone-email"
                             alt="Monotone email"
-                            src="/static/img/monotone-email.png"
+                            src="/img/monotone-email.png"
                           />
 
                           <div className="text-7">
@@ -905,7 +905,7 @@ export const FooterMain = ({
                       override={
                         <SolidArrowRight
                           className="solid-04-arrow-right-sm-instance"
-                          solidArrowRight="/static/img/solid-arrow-right-sm-4.png"
+                          solidArrowRight="/img/solid-arrow-right-sm-4.png"
                         />
                       }
                       size="md"
@@ -1008,7 +1008,7 @@ export const FooterMain = ({
                   <div className="social-media-icons-wrapper">
                     <SocialMediaIcons
                       company="facebook"
-                      companyFacebook="/static/img/social-media-icons-16.png"
+                      companyFacebook="/img/social-media-icons-16.png"
                       companyFacebookClassName="social-media-icons"
                     />
                   </div>
@@ -1017,7 +1017,7 @@ export const FooterMain = ({
                     <SocialMediaIcons
                       company="youtube"
                       companyFacebookClassName="social-media-icons"
-                      companyYoutube="/static/img/social-media-icons-17.png"
+                      companyYoutube="/img/social-media-icons-17.png"
                     />
                   </div>
 
@@ -1025,7 +1025,7 @@ export const FooterMain = ({
                     <SocialMediaIcons
                       company="instagram"
                       companyFacebookClassName="social-media-icons"
-                      companyInstagram="/static/img/social-media-icons-26.png"
+                      companyInstagram="/img/social-media-icons-26.png"
                     />
                   </div>
 
@@ -1033,7 +1033,7 @@ export const FooterMain = ({
                     <SocialMediaIcons
                       company="linkedin"
                       companyFacebookClassName="social-media-icons"
-                      companyLinkedin="/static/img/social-media-icons-18.png"
+                      companyLinkedin="/img/social-media-icons-18.png"
                     />
                   </div>
                 </>

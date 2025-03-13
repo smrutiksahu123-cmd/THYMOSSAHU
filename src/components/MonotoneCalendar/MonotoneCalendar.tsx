@@ -8,14 +8,14 @@ import React from "react";
 import "./style.css";
 
 interface Props {
-  className: any;
+  className?: string | string[];
   monotoneCalendar: string;
 }
 
 export const MonotoneCalendar = ({
   className,
-  monotoneCalendar = "/static/img/monotone-29-calendar.png",
-}: Props): JSX.Element => {
+  monotoneCalendar = "/img/monotone-29-calendar.png",
+}: Props): React.JSX.Element => {
   return (
     <img
       className={`monotone-calendar ${className}`}

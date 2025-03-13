@@ -12,7 +12,7 @@ type Story = StoryObj<typeof MonotoneChevron>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    monotoneChevron: "/static/img/monotone-18-chevron-double-down-sm.png",
+    className: "",
+    monotoneChevron: "/img/monotone-18-chevron-double-down-sm.png",
   },
 };

@@ -9,10 +9,10 @@ import "./style.css";
 
 interface Props {
   size: "two-xs" | "xl" | "xs" | "lg" | "three-xs" | "sm" | "md";
-  className: any;
+  className?: string | string[];
 }
 
-export const OslerPillow = ({ size, className }: Props): JSX.Element => {
+export const OslerPillow = ({ size, className }: Props): React.JSX.Element => {
   return <div className={`osler-pillow size-9-${size} ${className}`} />;
 };
 

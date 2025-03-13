@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidEmail>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidEmail: "/static/img/solid-34-email.png",
+    className: "",
+    solidEmail: "/img/solid-34-email.png",
   },
 };

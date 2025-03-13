@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidShieldPlus>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidShieldPlus: "/static/img/solid-26-shield-plus.png",
+    className: "",
+    solidShieldPlus: "/img/solid-26-shield-plus.png",
   },
 };

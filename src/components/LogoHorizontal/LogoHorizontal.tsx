@@ -9,15 +9,15 @@ import { Logomark } from "../Logomark";
 import "./style.css";
 
 interface Props {
-  className: any;
-  hasOsler: boolean;
-  logomarkLogoPillowLogoPillowClassName: any;
-  logomarkLogoPillowLogoPillowClassNameOverride: any;
-  logomarkLogoPillowDivClassName: any;
-  logomarkLogoPillowDivClassNameOverride: any;
-  logomarkLogomarkClassName: any;
-  oslerClassName: any;
-  osler: string;
+  className?: string | string[];
+  hasOsler?: boolean;
+  logomarkLogoPillowLogoPillowClassName?: string | string[];
+  logomarkLogoPillowLogoPillowClassNameOverride?: string | string[];
+  logomarkLogoPillowDivClassName?: string | string[];
+  logomarkLogoPillowDivClassNameOverride?: string | string[];
+  logomarkLogomarkClassName?: string | string[];
+  oslerClassName?: string | string[];
+  osler?: string;
 }
 
 export const LogoHorizontal = ({
@@ -29,8 +29,8 @@ export const LogoHorizontal = ({
   logomarkLogoPillowDivClassNameOverride,
   logomarkLogomarkClassName,
   oslerClassName,
-  osler = "/static/img/osler-6.png",
-}: Props): JSX.Element => {
+  osler = "/img/osler-6.png",
+}: Props): React.JSX.Element => {
   return (
     <div className={`logo-horizontal ${className}`}>
       <Logomark

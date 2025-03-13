@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidMobile>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidMobile: "/static/img/solid-25-mobile-phone.png",
+    className: "",
+    solidMobile: "/img/solid-25-mobile-phone.png",
   },
 };

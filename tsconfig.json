@@ -1,9 +1,9 @@
 {
   "compilerOptions": {
-    "jsx": "react-jsx", // ✅ Ensure JSX is supported
-    "strict": true, // Enforce strict mode for better TypeScript safety
-    "skipLibCheck": true, // Skip type-checking of declaration files
-    "moduleResolution": "node" // Ensure module resolution is correctly set
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "moduleResolution": "node"
   },
   "files": [],
   "references": [

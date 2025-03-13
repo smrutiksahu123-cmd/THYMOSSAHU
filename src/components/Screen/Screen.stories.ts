@@ -12,7 +12,7 @@ type Story = StoryObj<typeof Screen>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    screen: "/static/img/screen.png",
+    className: "",
+    screen: "/img/screen.png",
   },
 };

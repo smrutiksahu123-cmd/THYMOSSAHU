@@ -12,7 +12,7 @@ type Story = StoryObj<typeof Group>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    overlapGroupClassName: {},
+    className: "",
+    overlapGroupClassName: "",
   },
 };

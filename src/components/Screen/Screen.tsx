@@ -8,14 +8,14 @@ import React from "react";
 import "./style.css";
 
 interface Props {
-  className: any;
+  className?: string | string[];
   screen: string;
 }
 
 export const Screen = ({
   className,
-  screen = "/static/img/screen.png",
-}: Props): JSX.Element => {
+  screen = "/img/screen.png",
+}: Props): React.JSX.Element => {
   return <img className={`screen ${className}`} alt="Screen" src={screen} />;
 };
 

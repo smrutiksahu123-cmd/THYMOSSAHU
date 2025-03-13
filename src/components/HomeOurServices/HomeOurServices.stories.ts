@@ -13,10 +13,10 @@ type Story = StoryObj<typeof HomeOurServices>;
 export const Default: Story = {
   args: {
     isMobile: true,
-    className: {},
+    className: "",
     text: "Intelligent Virtual Consultations",
     text1: "Our telehealth services provide convenient access to healthcare",
     text2: "01",
-    buttonIconFabClassName: {},
+    buttonIconFabClassName: "",
   },
 };

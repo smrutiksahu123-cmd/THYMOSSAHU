@@ -35,8 +35,8 @@ export const Default: Story = {
     size: "sm",
     style: "primary",
     type: "text-icon-left",
-    className: {},
-    pricingClassName: {},
+    className: "",
+    pricingClassName: "",
     text: "Category",
   },
 };

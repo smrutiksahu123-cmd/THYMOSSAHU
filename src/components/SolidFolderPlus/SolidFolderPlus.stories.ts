@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidFolderPlus>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidFolderPlus: "/static/img/solid-56-folder-plus-health.png",
+    className: "",
+    solidFolderPlus: "/img/solid-56-folder-plus-health.png",
   },
 };

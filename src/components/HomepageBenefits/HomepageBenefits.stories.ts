@@ -13,10 +13,10 @@ type Story = StoryObj<typeof HomepageBenefits>;
 export const Default: Story = {
   args: {
     isMobile: true,
-    className: {},
+    className: "",
     text: "Cutting-Edge AI Technology",
     text1:
       "Osler harnesses the power of advanced artificial intelligence to revolutionize healthcare",
-    buttonIconFabSizeStyleClassName: {},
+    buttonIconFabSizeStyleClassName: "",
   },
 };

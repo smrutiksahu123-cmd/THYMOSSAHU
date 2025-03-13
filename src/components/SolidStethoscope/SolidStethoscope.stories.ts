@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidStethoscope>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidStethoscope: "/static/img/solid-35-stethoscope-36.png",
+    className: "",
+    solidStethoscope: "/img/solid-35-stethoscope-36.png",
   },
 };

@@ -27,8 +27,8 @@ export const Default: Story = {
     size: "xl",
     isIcon: true,
     isDisabled: true,
-    className: {},
+    className: "",
     text: "Get In Touch",
-    textClassName: {},
+    textClassName: "",
   },
 };

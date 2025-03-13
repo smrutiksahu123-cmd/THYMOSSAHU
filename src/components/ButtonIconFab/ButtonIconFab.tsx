@@ -11,8 +11,8 @@ import "./style.css";
 interface Props {
   size: "two-xs" | "xl" | "xs" | "lg" | "two-xl" | "sm" | "md";
   style: "destructive" | "no-fill" | "secondary" | "primary" | "outlined";
-  className: any;
-  override: JSX.Element;
+  className?: string | string[];
+  override?: React.JSX.Element;
 }
 
 export const ButtonIconFab = ({
@@ -22,10 +22,10 @@ export const ButtonIconFab = ({
   override = (
     <SolidArrowRight
       className="solid-arrow-right-sm"
-      solidArrowRight="/static/img/solid-arrow-right-sm-3.png"
+      solidArrowRight="/img/solid-arrow-right-sm-3.png"
     />
   ),
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <div className={`button-icon-FAB ${size} ${style} ${className}`}>
       {override}

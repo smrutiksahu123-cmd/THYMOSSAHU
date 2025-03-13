@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidCheck>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidCheck: "/static/img/solid-05-check-square.png",
+    className: "",
+    solidCheck: "/img/solid-05-check-square.png",
   },
 };

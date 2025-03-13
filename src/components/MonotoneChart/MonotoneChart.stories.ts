@@ -12,7 +12,7 @@ type Story = StoryObj<typeof MonotoneChart>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    monotoneChart: "/static/img/monotone-13-chart-mix.png",
+    className: "",
+    monotoneChart: "/img/monotone-13-chart-mix.png",
   },
 };

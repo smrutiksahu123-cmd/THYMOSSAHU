@@ -12,12 +12,12 @@ type Story = StoryObj<typeof Logomark>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    logoPillowLogoPillowClassName: {},
-    logoPillowLogoPillowClassNameOverride: {},
+    className: "",
+    logoPillowLogoPillowClassName: "",
+    logoPillowLogoPillowClassNameOverride: "",
     visible: true,
     visible1: true,
-    logoPillowDivClassName: {},
-    logoPillowDivClassNameOverride: {},
+    logoPillowDivClassName: "",
+    logoPillowDivClassNameOverride: "",
   },
 };

@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidLightBulb>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidLightBulb: "/static/img/solid-12-light-bulb.png",
+    className: "",
+    solidLightBulb: "/img/solid-12-light-bulb.png",
   },
 };

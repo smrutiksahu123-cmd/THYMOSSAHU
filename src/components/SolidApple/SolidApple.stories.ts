@@ -12,8 +12,8 @@ type Story = StoryObj<typeof SolidApple>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    subtractClassName: {},
-    subtract: "/static/img/subtract-1.png",
+    className: "",
+    subtractClassName: "",
+    subtract: "/img/subtract-1.png",
   },
 };

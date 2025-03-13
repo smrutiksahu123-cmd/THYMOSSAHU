@@ -12,6 +12,6 @@ type Story = StoryObj<typeof LogoPillow>;
 
 export const Default: Story = {
   args: {
-    className: {},
+    className: "",
   },
 };

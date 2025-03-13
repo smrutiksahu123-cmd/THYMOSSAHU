@@ -12,55 +12,55 @@ import "./style.css";
 
 interface Props {
   type: "hydration" | "heart-rate" | "steps" | "nutrition";
-  className: any;
-  solidHeartSolidHeart: string;
-  imageContainer: string;
-  divClassName: any;
-  text: string;
-  solidAppleSubtract: string;
-  infoClassName: any;
-  divClassNameOverride: any;
-  text1: string;
-  divClassName1: any;
-  text2: string;
-  rectangleRectangleClassName: any;
-  rectangleRectangleClassNameOverride: any;
-  rectangleDivClassName: any;
-  rectangleDivClassNameOverride: any;
-  rectangleRectangleClassName1: any;
-  rectangleRectangleClassName2: any;
-  rectangleRectangleClassName3: any;
-  rectangleRectangleClassName4: any;
-  rectangleRectangleClassName5: any;
-  rectangleRectangleClassName6: any;
-  rectangleRectangleClassName7: any;
-  rectangleRectangleClassName8: any;
-  rectangleRectangleClassName9: any;
-  rectangleRectangleClassName10: any;
-  rectangleRectangleClassName11: any;
-  rectangleRectangleClassName12: any;
-  rectangleRectangleClassName13: any;
-  rectangleRectangleClassName14: any;
-  rectangleRectangleClassName15: any;
-  rectangleRectangleClassName16: any;
-  rectangleRectangleClassName17: any;
-  rectangleRectangleClassName18: any;
-  rectangleRectangleClassName19: any;
-  rectangleRectangleClassName20: any;
-  rectangleRectangleClassName21: any;
-  rectangleRectangleClassName22: any;
-  rectangleRectangleClassName23: any;
-  rectangleRectangleClassName24: any;
+  className?: string | string[];
+  solidHeartSolidHeart?: string;
+  imageContainer?: string;
+  divClassName?: string | string[];
+  text?: string;
+  solidAppleSubtract?: string;
+  infoClassName?: string | string[];
+  divClassNameOverride?: string | string[];
+  text1?: string;
+  divClassName1?: string | string[];
+  text2?: string;
+  rectangleRectangleClassName?: string | string[];
+  rectangleRectangleClassNameOverride?: string | string[];
+  rectangleDivClassName?: string | string[];
+  rectangleDivClassNameOverride?: string | string[];
+  rectangleRectangleClassName1?: string | string[];
+  rectangleRectangleClassName2?: string | string[];
+  rectangleRectangleClassName3?: string | string[];
+  rectangleRectangleClassName4?: string | string[];
+  rectangleRectangleClassName5?: string | string[];
+  rectangleRectangleClassName6?: string | string[];
+  rectangleRectangleClassName7?: string | string[];
+  rectangleRectangleClassName8?: string | string[];
+  rectangleRectangleClassName9?: string | string[];
+  rectangleRectangleClassName10?: string | string[];
+  rectangleRectangleClassName11?: string | string[];
+  rectangleRectangleClassName12?: string | string[];
+  rectangleRectangleClassName13?: string | string[];
+  rectangleRectangleClassName14?: string | string[];
+  rectangleRectangleClassName15?: string | string[];
+  rectangleRectangleClassName16?: string | string[];
+  rectangleRectangleClassName17?: string | string[];
+  rectangleRectangleClassName18?: string | string[];
+  rectangleRectangleClassName19?: string | string[];
+  rectangleRectangleClassName20?: string | string[];
+  rectangleRectangleClassName21?: string | string[];
+  rectangleRectangleClassName22?: string | string[];
+  rectangleRectangleClassName23?: string | string[];
+  rectangleRectangleClassName24?: string | string[];
 }
 
 export const HomeHealthMetrics = ({
   type,
   className,
-  solidHeartSolidHeart = "/static/img/monotone-chevron-left.png",
-  imageContainer = "/static/img/image-container.png",
+  solidHeartSolidHeart = "/img/monotone-chevron-left.png",
+  imageContainer = "/img/image-container.png",
   divClassName,
   text = "Nutrition",
-  solidAppleSubtract = "/static/img/subtract.png",
+  solidAppleSubtract = "/img/subtract.png",
   infoClassName,
   divClassNameOverride,
   text1 = "1,575",
@@ -94,7 +94,7 @@ export const HomeHealthMetrics = ({
   rectangleRectangleClassName22,
   rectangleRectangleClassName23,
   rectangleRectangleClassName24,
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <div className={`home-health-metrics ${type} ${className}`}>
       <div className="content-2">
@@ -142,8 +142,8 @@ export const HomeHealthMetrics = ({
                       alt="Monotone chevron"
                       src={
                         type === "hydration"
-                          ? "/static/img/monotone-chevron-left-2.png"
-                          : "/static/img/monotone-chevron-left-1.png"
+                          ? "/img/monotone-chevron-left-2.png"
+                          : "/img/monotone-chevron-left-1.png"
                       }
                     />
                   </>
@@ -201,7 +201,7 @@ export const HomeHealthMetrics = ({
               )}
 
               {type === "hydration" && (
-                <img className="group-2" alt="Group" src="/static/img/group.png" />
+                <img className="group-2" alt="Group" src="/img/group.png" />
               )}
 
               {type === "nutrition" && (

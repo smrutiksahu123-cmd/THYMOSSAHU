@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidBrowser>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidBrowser: "/static/img/solid-33-browser-user.png",
+    className: "",
+    solidBrowser: "/img/solid-33-browser-user.png",
   },
 };

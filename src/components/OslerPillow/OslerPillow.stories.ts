@@ -20,6 +20,6 @@ type Story = StoryObj<typeof OslerPillow>;
 export const Default: Story = {
   args: {
     size: "two-xs",
-    className: {},
+    className: "",
   },
 };

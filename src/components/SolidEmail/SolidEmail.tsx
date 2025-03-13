@@ -8,14 +8,14 @@ import React from "react";
 import "./style.css";
 
 interface Props {
-  className: any;
+  className?: string | string[];
   solidEmail: string;
 }
 
 export const SolidEmail = ({
   className,
-  solidEmail = "/static/img/solid-34-email.png",
-}: Props): JSX.Element => {
+  solidEmail = "/img/solid-34-email.png",
+}: Props): React.JSX.Element => {
   return (
     <img
       className={`solid-email ${className}`}

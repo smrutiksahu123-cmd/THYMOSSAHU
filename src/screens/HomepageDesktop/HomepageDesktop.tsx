@@ -35,7 +35,7 @@ import { ThymosWhite } from "../../components/ThymosWhite";
 import { TopNavNewBlack } from "../../components/TopNavNewBlack";
 import "./style.css";
 
-export const HomepageDesktop = (): JSX.Element => {
+export const HomepageDesktop = (): React.JSX.Element => {
     // Function to scroll down
     const handleScroll = () => {
       window.scrollBy({
@@ -50,7 +50,7 @@ export const HomepageDesktop = (): JSX.Element => {
         <div className="div-4">
           <div className="hero-section">
             <div className="overlap-2">
-              <img className="BG" alt="Bg" src="/static/img/bg.png" />
+              <img className="BG" alt="Bg" src="/img/bg.png" />
 
               <Group
                 className="group-1"
@@ -60,7 +60,7 @@ export const HomepageDesktop = (): JSX.Element => {
                 buttonIconFab={
                   <SolidMenu
                     className="design-component-instance-node"
-                    solidMenu="/static/img/solid-arrow-right-sm-85.png"
+                    solidMenu="/img/solid-arrow-right-sm-85.png"
                   />
                 }
                 className="top-nav-new-black-instance"
@@ -68,7 +68,7 @@ export const HomepageDesktop = (): JSX.Element => {
                 override={
                   <SolidEmail
                     className="design-component-instance-node"
-                    solidEmail="/static/img/solid-arrow-right-sm.png"
+                    solidEmail="/img/solid-arrow-right-sm.png"
                   />
                 }
                 style="one"
@@ -94,7 +94,7 @@ export const HomepageDesktop = (): JSX.Element => {
                   <div className="frame-35">
                     <MonotoneUser
                       className="design-component-instance-node-2"
-                      monotoneUser="/static/img/monotone-user.png"
+                      monotoneUser="/img/monotone-user.png"
                     />
                     <div className="text-wrapper-18">TRUSTED BY 1K+</div>
                   </div>
@@ -102,7 +102,7 @@ export const HomepageDesktop = (): JSX.Element => {
                   <div className="frame-35">
                     <Monotone
                       className="design-component-instance-node-2"
-                      monotone="/static/img/monotone-processor.png"
+                      monotone="/img/monotone-processor.png"
                     />
                     <div className="text-wrapper-18">AI HEALTH TECHNOLOGY</div>
                   </div>
@@ -115,7 +115,7 @@ export const HomepageDesktop = (): JSX.Element => {
                   override={
                     <SolidDownload
                       className="design-component-instance-node-2"
-                      solidDownload="/static/img/monotone-arrow-right-sm.png"
+                      solidDownload="/img/monotone-arrow-right-sm.png"
                     />
                   }
                   size="xl"
@@ -127,8 +127,8 @@ export const HomepageDesktop = (): JSX.Element => {
               <div className="frame-36">
                 <HomeHealthMetrics
                   className="home-health-metrics-card"
-                  imageContainer="/static/img/frame.png"
-                  solidHeartSolidHeart="/static/img/monotone-chevron-left-3.png"
+                  imageContainer="/img/frame.png"
+                  solidHeartSolidHeart="/img/monotone-chevron-left-3.png"
                   type="heart-rate"
                 />
                 <HomeHealthMetrics
@@ -165,7 +165,7 @@ export const HomepageDesktop = (): JSX.Element => {
                   rectangleRectangleClassName8="home-health-metrics-14"
                   rectangleRectangleClassName9="home-health-metrics-15"
                   rectangleRectangleClassNameOverride="home-health-metrics-4"
-                  solidAppleSubtract="/static/img/subtract-2.png"
+                  solidAppleSubtract="/img/subtract-2.png"
                   text="Nutrition Stats"
                   text1="1848"
                   text2="cal."
@@ -178,7 +178,7 @@ export const HomepageDesktop = (): JSX.Element => {
               <div className="frame-35">
                 <MonotoneChevron
                   className="monotone-18-chevron-double-down-sm"
-                  monotoneChevron="/static/img/monotone-chevron-double-down-sm.png"
+                  monotoneChevron="/img/monotone-chevron-double-down-sm.png"
                 />
                 <div className="scroll-down" onClick={handleScroll}>SCROLL DOWN</div>
               </div>
@@ -229,7 +229,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       <div className="frame-39">
                         <SolidHeartbeat
                           className="design-component-instance-node-2"
-                          solidHeartbeat="/static/img/solid-heartbeat-2.png"
+                          solidHeartbeat="/img/solid-heartbeat-2.png"
                         />
                         <div className="diagnosis-accuracy-2">
                           Autoimmune diseases treated
@@ -244,12 +244,12 @@ export const HomepageDesktop = (): JSX.Element => {
                     override={
                       <SolidDrug
                         className="design-component-instance-node-2"
-                        solidDrug="/static/img/solid-drug-container.png"
+                        solidDrug="/img/solid-drug-container.png"
                       />
                     }
-                    text="1.4"
-                    text1="M"
-                    text2="Prescription Filled"
+                    text="1"
+                    text1="K+"
+                    text2="Patients Helped"
                   />
                   <PlatformStatistics
                     className="platform-statistics-card"
@@ -257,12 +257,12 @@ export const HomepageDesktop = (): JSX.Element => {
                     override={
                       <SolidStethoscope
                         className="design-component-instance-node-2"
-                        solidStethoscope="/static/img/solid-stethoscope.png"
+                        solidStethoscope="/img/solid-stethoscope.png"
                       />
                     }
-                    text="200"
-                    text1="K"
-                    text2="Doctors Connected"
+                    text="60+"
+                    text1="%"
+                    text2="More Efficient"
                   />
                 </div>
               </div>
@@ -290,7 +290,7 @@ export const HomepageDesktop = (): JSX.Element => {
                     override={
                       <SolidUserPlus
                         className="solid-arrow-right-sm-3"
-                        solidUserPlus="/static/img/solid-arrow-right-sm-25.png"
+                        solidUserPlus="/img/solid-arrow-right-sm-25.png"
                       />
                     }
                     text="Personalized Treatment"
@@ -304,7 +304,7 @@ export const HomepageDesktop = (): JSX.Element => {
                     override={
                       <SolidFolderPlus
                         className="solid-arrow-right-sm-3"
-                        solidFolderPlus="/static/img/solid-arrow-right-sm-27.png"
+                        solidFolderPlus="/img/solid-arrow-right-sm-27.png"
                       />
                     }
                     text="Regular Check-Ins with Our Virtual Care Team"
@@ -318,7 +318,7 @@ export const HomepageDesktop = (): JSX.Element => {
                     override={
                       <SolidRobot
                         className="solid-arrow-right-sm-3"
-                        solidRobot="/static/img/solid-arrow-right-sm-29.png"
+                        solidRobot="/img/solid-arrow-right-sm-29.png"
                       />
                     }
                     text="24x7 AI Support"
@@ -334,7 +334,7 @@ export const HomepageDesktop = (): JSX.Element => {
                   override={
                     <SolidArrowRight
                       className="design-component-instance-node-2"
-                      solidArrowRight="/static/img/solid-arrow-right-sm-3.png"
+                      solidArrowRight="/img/solid-arrow-right-sm-3.png"
                     />
                   }
                   size="xl"
@@ -384,12 +384,12 @@ export const HomepageDesktop = (): JSX.Element => {
 
                       <div className="frame-45">
                         <p className="div-6">
-                          <span className="text-wrapper-24">154.8</span>
+                          <span className="text-wrapper-24">150+</span>
 
-                          <span className="text-wrapper-25">M</span>
+                          <span className="text-wrapper-25"></span>
                         </p>
 
-                        <div className="text-wrapper-26">Patients Saved</div>
+                        <div className="text-wrapper-26">Diseases Treated</div>
                       </div>
                     </div>
                   </div>
@@ -401,7 +401,7 @@ export const HomepageDesktop = (): JSX.Element => {
                     override={
                       <SolidDownload
                         className="design-component-instance-node-2"
-                        solidDownload="/static/img/monotone-arrow-right-sm.png"
+                        solidDownload="/img/monotone-arrow-right-sm.png"
                       />
                     }
                     size="xl"
@@ -417,19 +417,19 @@ export const HomepageDesktop = (): JSX.Element => {
                         <img
                           className="frame-46"
                           alt="Frame"
-                          src="/static/img/frame-2.png"
+                          src="/img/frame-2.png"
                         />
 
                         <Screen
                           className="screen-instance"
-                          screen="/static/img/screen-3.png"
+                          screen="/img/screen-3.png"
                         />
                       </div>
 
                       <img
                         className="dynamic-island-2"
                         alt="Dyn island"
-                        src="/static/img/dynamic-island-1.png"
+                        src="/img/dynamic-island-1.png"
                       />
                     </div>
 
@@ -438,17 +438,17 @@ export const HomepageDesktop = (): JSX.Element => {
                         <img
                           className="frame-47"
                           alt="Frame"
-                          src="/static/img/frame-3.png"
+                          src="/img/frame-3.png"
                         />
 
                         <Screen
                           className="screen-2"
-                          screen="/static/img/screen-4.png"
+                          screen="/img/screen-4.png"
                         />
                         <img
                           className="dynamic-island-3"
                           alt="Dyn2 island"
-                          src="/static/img/dynamic-island-2.png"
+                          src="/img/dynamic-island-2.png"
                         />
                       </div>
                     </div>
@@ -476,7 +476,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       <div className="frame-35">
                         <SolidCheck
                           className="design-component-instance-node-2"
-                          solidCheck="/static/img/solid-check-square.png"
+                          solidCheck="/img/solid-check-square.png"
                         />
                         <p className="text-wrapper-27">
                           Simple User Experience to schedule visits and blood
@@ -487,7 +487,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       <div className="frame-35">
                         <SolidCheck
                           className="design-component-instance-node-2"
-                          solidCheck="/static/img/solid-check-square.png"
+                          solidCheck="/img/solid-check-square.png"
                         />
                         <div className="text-wrapper-27">
                           Well-organized trends data
@@ -497,7 +497,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       <div className="frame-35">
                         <SolidCheck
                           className="design-component-instance-node-2"
-                          solidCheck="/static/img/solid-check-square.png"
+                          solidCheck="/img/solid-check-square.png"
                         />
                         <div className="text-wrapper-27">
                           EHR / EMR Integrations
@@ -513,7 +513,7 @@ export const HomepageDesktop = (): JSX.Element => {
                     override={
                       <MonotoneCalendar
                         className="design-component-instance-node-2"
-                        monotoneCalendar="/static/img/solid-arrow-right-sm-43.png"
+                        monotoneCalendar="/img/solid-arrow-right-sm-43.png"
                       />
                     }
                     size="xl"
@@ -529,7 +529,7 @@ export const HomepageDesktop = (): JSX.Element => {
                     <img
                       className="image"
                       alt="Image"
-                      src="/static/img/image-3-1.png"
+                      src="/img/image-3-1.png"
                     />
                   </div>
                 </div>
@@ -565,7 +565,7 @@ export const HomepageDesktop = (): JSX.Element => {
                     override={
                       <SolidMobile
                         className="design-component-instance-node-2"
-                        solidMobile="/static/img/solid-arrow-right-sm-32.png"
+                        solidMobile="/img/solid-arrow-right-sm-32.png"
                       />
                     }
                     size="xl"
@@ -582,19 +582,19 @@ export const HomepageDesktop = (): JSX.Element => {
                     <img
                       className="onboarding"
                       alt="Onboarding"
-                      src="/static/img/onboarding.png"
+                      src="/img/onboarding.png"
                     />
 
                     <img
                       className="onboarding-2"
                       alt="Onboarding"
-                      src="/static/img/onboarding-1.png"
+                      src="/img/onboarding-1.png"
                     />
 
                     <img
                       className="onboarding-3"
                       alt="Onboarding"
-                      src="/static/img/onboarding-2.png"
+                      src="/img/onboarding-2.png"
                     />
                   </div>
                 </div>
@@ -608,7 +608,7 @@ export const HomepageDesktop = (): JSX.Element => {
                         <img
                           className="vector"
                           alt="Vector"
-                          src="/static/img/vector-1.png"
+                          src="/img/vector-1.png"
                         />
                       </div>
                     </div>
@@ -644,7 +644,7 @@ export const HomepageDesktop = (): JSX.Element => {
                     override={
                       <MonotoneChart
                         className="design-component-instance-node-2"
-                        monotoneChart="/static/img/solid-arrow-right-sm-42.png"
+                        monotoneChart="/img/solid-arrow-right-sm-42.png"
                       />
                     }
                     size="xl"
@@ -676,22 +676,12 @@ export const HomepageDesktop = (): JSX.Element => {
                     <div className="frame-44">
                       <div className="frame-45">
                         <p className="div-6">
-                          <span className="text-wrapper-24">120</span>
-
-                          <span className="text-wrapper-25">%</span>
                         </p>
-
-                        <div className="text-wrapper-26">More Efficient</div>
                       </div>
 
                       <div className="frame-45">
                         <p className="div-6">
-                          <span className="text-wrapper-24">154.8</span>
-
-                          <span className="text-wrapper-25">M</span>
                         </p>
-
-                        <div className="text-wrapper-26">Patients Saved</div>
                       </div>
                     </div>
                   </div>
@@ -703,7 +693,7 @@ export const HomepageDesktop = (): JSX.Element => {
                     override={
                       <SolidDownload
                         className="design-component-instance-node-2"
-                        solidDownload="/static/img/monotone-arrow-right-sm.png"
+                        solidDownload="/img/monotone-arrow-right-sm.png"
                       />
                     }
                     size="xl"
@@ -719,7 +709,7 @@ export const HomepageDesktop = (): JSX.Element => {
                         <img
                           className="image-3"
                           alt="Image"
-                          src="/static/img/image-1.png"
+                          src="/img/image-1.png"
                         />
                       </div>
                     </div>
@@ -727,7 +717,7 @@ export const HomepageDesktop = (): JSX.Element => {
                     <img
                       className="dynamic-island-4"
                       alt="Dyn3 island"
-                      src="/static/img/dynamic-island-3.png"
+                      src="/img/dynamic-island-3.png"
                     />
                   </div>
                 </div>
@@ -756,7 +746,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       buttonIconFab={
                         <SolidLightBulb
                           className="solid-arrow-right-sm-4"
-                          solidLightBulb="/static/img/solid-arrow-right-sm-8.png"
+                          solidLightBulb="/img/solid-arrow-right-sm-8.png"
                         />
                       }
                       className="homepage-benefits-card"
@@ -768,7 +758,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       buttonIconFab={
                         <SolidMobileWrapper
                           className="solid-arrow-right-sm-4"
-                          solidMobile="/static/img/solid-arrow-right-sm-35.png"
+                          solidMobile="/img/solid-arrow-right-sm-35.png"
                         />
                       }
                       buttonIconFabSizeStyleClassName="homepage-benefits-instance"
@@ -781,7 +771,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       buttonIconFab={
                         <SolidBrowser
                           className="solid-arrow-right-sm-4"
-                          solidBrowser="/static/img/solid-arrow-right-sm-36.png"
+                          solidBrowser="/img/solid-arrow-right-sm-36.png"
                         />
                       }
                       buttonIconFabSizeStyleClassName="homepage-benefits-card-instance"
@@ -797,7 +787,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       buttonIconFab={
                         <SolidCurrency
                           className="solid-arrow-right-sm-4"
-                          solidCurrency="/static/img/solid-arrow-right-sm-37.png"
+                          solidCurrency="/img/solid-arrow-right-sm-37.png"
                         />
                       }
                       buttonIconFabSizeStyleClassName="homepage-benefits-2"
@@ -810,7 +800,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       buttonIconFab={
                         <SolidShieldPlus
                           className="solid-arrow-right-sm-4"
-                          solidShieldPlus="/static/img/solid-arrow-right-sm-38.png"
+                          solidShieldPlus="/img/solid-arrow-right-sm-38.png"
                         />
                       }
                       buttonIconFabSizeStyleClassName="homepage-benefits-3"
@@ -823,7 +813,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       buttonIconFab={
                         <SolidRotate
                           className="solid-arrow-right-sm-4"
-                          solidRotate="/static/img/solid-arrow-right-sm-39.png"
+                          solidRotate="/img/solid-arrow-right-sm-39.png"
                         />
                       }
                       buttonIconFabSizeStyleClassName="homepage-benefits-4"
@@ -842,7 +832,7 @@ export const HomepageDesktop = (): JSX.Element => {
                   override={
                     <SolidArrowRight
                       className="design-component-instance-node-2"
-                      solidArrowRight="/static/img/solid-arrow-right-sm-40.png"
+                      solidArrowRight="/img/solid-arrow-right-sm-40.png"
                     />
                   }
                   size="xl"
@@ -864,13 +854,13 @@ export const HomepageDesktop = (): JSX.Element => {
                           <img
                             className="body"
                             alt="Body"
-                            src="/static/img/body.png"
+                            src="/img/body.png"
                           />
 
                           <img
                             className="screen-3"
                             alt="Screen"
-                            src="/static/img/screen-5.png"
+                            src="/img/screen-5.png"
                           />
                         </div>
                       </div>
@@ -880,13 +870,13 @@ export const HomepageDesktop = (): JSX.Element => {
                           <img
                             className="body-2"
                             alt="Body"
-                            src="/static/img/body-1.png"
+                            src="/img/body-1.png"
                           />
 
                           <img
                             className="screen-4"
                             alt="Screen"
-                            src="/static/img/screen-6.png"
+                            src="/img/screen-6.png"
                           />
                         </div>
                       </div>
@@ -921,7 +911,7 @@ export const HomepageDesktop = (): JSX.Element => {
                       override={
                         <SolidDownload
                           className="design-component-instance-node-2"
-                          solidDownload="/static/img/monotone-arrow-right-sm.png"
+                          solidDownload="/img/monotone-arrow-right-sm.png"
                         />
                       }
                       size="xl"
@@ -938,13 +928,13 @@ export const HomepageDesktop = (): JSX.Element => {
             button={
               <SolidDownload
                 className="design-component-instance-node-2"
-                solidDownload="/static/img/monotone-arrow-right-sm.png"
+                solidDownload="/img/monotone-arrow-right-sm.png"
               />
             }
             button1={
               <SolidDownload
                 className="design-component-instance-node-2"
-                solidDownload="/static/img/monotone-arrow-right-sm.png"
+                solidDownload="/img/monotone-arrow-right-sm.png"
               />
             }
             buttonTypePrimarySizeXlClassName="footer-main-6"
@@ -957,7 +947,7 @@ export const HomepageDesktop = (): JSX.Element => {
             override={<ThymosWhite className="thymos-white-logomark-osler80" />}
             rowClassName="footer-main-3"
             rowClassNameOverride="footer-main-4"
-            socialMediaIconsCompanyFacebook="/static/img/social-media-icons-20.png"
+            socialMediaIconsCompanyFacebook="/img/social-media-icons-20.png"
             style="one"
             text="Reversing Autoimmunity, Together."
           />

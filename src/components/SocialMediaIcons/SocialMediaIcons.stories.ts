@@ -49,10 +49,10 @@ type Story = StoryObj<typeof SocialMediaIcons>;
 export const Default: Story = {
   args: {
     company: "twitch",
-    companyFacebookClassName: {},
-    companyInstagram: "/static/img/company-instagram.png",
-    companyLinkedin: "/static/img/company-linkedin.png",
-    companyFacebook: "/static/img/company-facebook.png",
-    companyYoutube: "/static/img/company-youtube.png",
+    companyFacebookClassName: "",
+    companyInstagram: "/img/company-instagram.png",
+    companyLinkedin: "/img/company-linkedin.png",
+    companyFacebook: "/img/company-facebook.png",
+    companyYoutube: "/img/company-youtube.png",
   },
 };

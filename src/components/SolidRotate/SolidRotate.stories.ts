@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidRotate>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidRotate: "/static/img/solid-37-rotate-right.png",
+    className: "",
+    solidRotate: "/img/solid-37-rotate-right.png",
   },
 };

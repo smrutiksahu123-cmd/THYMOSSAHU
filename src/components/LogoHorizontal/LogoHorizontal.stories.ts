@@ -12,14 +12,14 @@ type Story = StoryObj<typeof LogoHorizontal>;
 
 export const Default: Story = {
   args: {
-    className: {},
+    className: "",
     hasOsler: true,
-    logomarkLogoPillowLogoPillowClassName: {},
-    logomarkLogoPillowLogoPillowClassNameOverride: {},
-    logomarkLogoPillowDivClassName: {},
-    logomarkLogoPillowDivClassNameOverride: {},
-    logomarkLogomarkClassName: {},
-    oslerClassName: {},
-    osler: "/static/img/osler-6.png",
+    logomarkLogoPillowLogoPillowClassName: "",
+    logomarkLogoPillowLogoPillowClassNameOverride: "",
+    logomarkLogoPillowDivClassName: "",
+    logomarkLogoPillowDivClassNameOverride: "",
+    logomarkLogomarkClassName: "",
+    oslerClassName: "",
+    osler: "/img/osler-6.png",
   },
 };

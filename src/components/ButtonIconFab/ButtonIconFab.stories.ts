@@ -25,6 +25,6 @@ export const Default: Story = {
   args: {
     size: "two-xs",
     style: "destructive",
-    className: {},
+    className: "",
   },
 };

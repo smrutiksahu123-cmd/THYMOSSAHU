@@ -8,16 +8,16 @@ import React from "react";
 import "./style.css";
 
 interface Props {
-  className: any;
-  subtractClassName: any;
+  className?: string | string[];
+  subtractClassName?: string | string[];
   subtract: string;
 }
 
 export const SolidApple = ({
   className,
   subtractClassName,
-  subtract = "/static/img/subtract-1.png",
-}: Props): JSX.Element => {
+  subtract = "/img/subtract-1.png",
+}: Props): React.JSX.Element => {
   return (
     <div className={`solid-apple ${className}`}>
       <img

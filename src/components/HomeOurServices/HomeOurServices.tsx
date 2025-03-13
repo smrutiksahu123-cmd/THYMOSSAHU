@@ -11,12 +11,12 @@ import "./style.css";
 
 interface Props {
   isMobile: boolean;
-  className: any;
-  text: string;
-  text1: string;
-  text2: string;
-  buttonIconFabClassName: any;
-  override: JSX.Element;
+  className?: string | string[];
+  text?: string;
+  text1?: string;
+  text2?: string;
+  buttonIconFabClassName?: string | string[];
+  override?: React.JSX.Element;
 }
 
 export const HomeOurServices = ({
@@ -29,10 +29,10 @@ export const HomeOurServices = ({
   override = (
     <SolidStethoscope
       className="solid-35-stethoscope"
-      solidStethoscope="/static/img/solid-arrow-right-sm-10.png"
+      solidStethoscope="/img/solid-arrow-right-sm-10.png"
     />
   ),
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <div className={`home-our-services is-mobile-5-${isMobile} ${className}`}>
       <div className="content-4">
@@ -64,7 +64,7 @@ export const HomeOurServices = ({
 
       <SolidArrowRight
         className="solid-arrow-right-instance"
-        solidArrowRight="/static/img/solid-arrow-right-sm-19.png"
+        solidArrowRight="/img/solid-arrow-right-sm-19.png"
       />
     </div>
   );

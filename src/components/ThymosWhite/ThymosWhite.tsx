@@ -7,9 +7,9 @@ import React from "react";
 import "./style.css";
 
 interface Props {
-  className: any;
+  className?: string | string[];
 }
 
-export const ThymosWhite = ({ className }: Props): JSX.Element => {
+export const ThymosWhite = ({ className }: Props): React.JSX.Element => {
   return <div className={`thymos-white ${className}`} />;
 };

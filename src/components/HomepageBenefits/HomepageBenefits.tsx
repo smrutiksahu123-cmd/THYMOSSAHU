@@ -11,11 +11,11 @@ import "./style.css";
 
 interface Props {
   isMobile: boolean;
-  className: any;
-  buttonIconFab: JSX.Element;
+  className?: string | string[];
+  buttonIconFab: React.JSX.Element;
   text: string;
   text1: string;
-  buttonIconFabSizeStyleClassName: any;
+  buttonIconFabSizeStyleClassName?: string | string[];
 }
 
 export const HomepageBenefits = ({
@@ -24,13 +24,13 @@ export const HomepageBenefits = ({
   buttonIconFab = (
     <SolidLightBulb
       className="solid-12-light-bulb"
-      solidLightBulb="/static/img/solid-arrow-right-sm-8.png"
+      solidLightBulb="/img/solid-arrow-right-sm-8.png"
     />
   ),
   text = "Cutting-Edge AI Technology",
   text1 = "Osler harnesses the power of advanced artificial intelligence to revolutionize healthcare",
   buttonIconFabSizeStyleClassName,
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <div className={`homepage-benefits is-mobile-13-${isMobile} ${className}`}>
       <div className="content-5">

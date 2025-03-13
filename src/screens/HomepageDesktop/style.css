@@ -52,7 +52,7 @@
 }
 
 .homepage-desktop .group-instance {
-  background-image: url(../../../static/img/screen-1.png) !important;
+  background-image: url(../../../img/screen-1.png) !important;
 }
 
 .homepage-desktop .top-nav-new-black-instance {
@@ -527,7 +527,7 @@
 }
 
 .homepage-desktop .overlap-group-4 {
-  background-image: url(../../../static/img/vector.png);
+  background-image: url(../../../img/vector.png);
   background-position: 50% 50%;
   background-size: cover;
   height: 470px;
@@ -1207,7 +1207,7 @@
 }
 
 .homepage-desktop .vector-wrapper {
-  background-image: url(../../../static/img/cardiologist-diagnosis-patient.png);
+  background-image: url(../../../img/cardiologist-diagnosis-patient.png);
   background-position: 50% 50%;
   background-size: cover;
   height: 1758px;
@@ -1252,7 +1252,7 @@
 }
 
 .homepage-desktop .img-wrapper {
-  background-image: url(../../../static/img/frame-4.png);
+  background-image: url(../../../img/frame-4.png);
   background-size: 100% 100%;
   height: 595px;
   left: 23px;

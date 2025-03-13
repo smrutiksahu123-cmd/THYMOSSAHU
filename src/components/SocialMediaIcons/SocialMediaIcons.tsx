@@ -37,21 +37,21 @@ interface Props {
     | "discord"
     | "gitlab"
     | "glassdoor";
-  companyFacebookClassName: any;
-  companyInstagram: string;
-  companyLinkedin: string;
-  companyFacebook: string;
-  companyYoutube: string;
+  companyFacebookClassName?: string | string[];
+  companyInstagram?: string;
+  companyLinkedin?: string;
+  companyFacebook?: string;
+  companyYoutube?: string;
 }
 
 export const SocialMediaIcons = ({
   company,
   companyFacebookClassName,
-  companyInstagram = "/static/img/company-instagram.png",
-  companyLinkedin = "/static/img/company-linkedin.png",
-  companyFacebook = "/static/img/company-facebook.png",
-  companyYoutube = "/static/img/company-youtube.png",
-}: Props): JSX.Element => {
+  companyInstagram = "/img/company-instagram.png",
+  companyLinkedin = "/img/company-linkedin.png",
+  companyFacebook = "/img/company-facebook.png",
+  companyYoutube = "/img/company-youtube.png",
+}: Props): React.JSX.Element => {
   return (
     <>
       {(company === "behance" ||
@@ -90,48 +90,48 @@ export const SocialMediaIcons = ({
                 : company === "linkedin"
                   ? companyLinkedin
                   : company === "twitch"
-                    ? "/static/img/company-twitch.png"
+                    ? "/img/company-twitch.png"
                     : company === "mastodon"
-                      ? "/static/img/company-mastodon.png"
+                      ? "/img/company-mastodon.png"
                       : company === "dribbble"
-                        ? "/static/img/company-dribbble.png"
+                        ? "/img/company-dribbble.png"
                         : company === "twitter"
-                          ? "/static/img/company-twitter.png"
+                          ? "/img/company-twitter.png"
                           : company === "messenger"
-                            ? "/static/img/company-messenger.png"
+                            ? "/img/company-messenger.png"
                             : company === "figma"
-                              ? "/static/img/company-figma.png"
+                              ? "/img/company-figma.png"
                               : company === "github"
-                                ? "/static/img/company-github.png"
+                                ? "/img/company-github.png"
                                 : company === "whatsapp"
-                                  ? "/static/img/company-whatsapp.png"
+                                  ? "/img/company-whatsapp.png"
                                   : company === "npm"
-                                    ? "/static/img/company-npm.png"
+                                    ? "/img/company-npm.png"
                                     : company === "pinterest"
-                                      ? "/static/img/company-pinterest.png"
+                                      ? "/img/company-pinterest.png"
                                       : company === "google"
-                                        ? "/static/img/company-google.png"
+                                        ? "/img/company-google.png"
                                         : company === "gitlab"
-                                          ? "/static/img/company-gitlab.png"
+                                          ? "/img/company-gitlab.png"
                                           : company === "snapchat"
-                                            ? "/static/img/company-snapchat.png"
+                                            ? "/img/company-snapchat.png"
                                             : company === "glassdoor"
-                                              ? "/static/img/company-glassdoor.png"
+                                              ? "/img/company-glassdoor.png"
                                               : company === "behance"
-                                                ? "/static/img/company-behance.png"
+                                                ? "/img/company-behance.png"
                                                 : company === "telegram"
-                                                  ? "/static/img/company-telegram.png"
+                                                  ? "/img/company-telegram.png"
                                                   : company === "kult"
-                                                    ? "/static/img/company-kult.png"
+                                                    ? "/img/company-kult.png"
                                                     : company === "dev"
-                                                      ? "/static/img/company-dev.png"
+                                                      ? "/img/company-dev.png"
                                                       : company === "discord"
-                                                        ? "/static/img/company-discord.png"
+                                                        ? "/img/company-discord.png"
                                                         : company === "tiktok"
-                                                          ? "/static/img/company-tiktok.png"
+                                                          ? "/img/company-tiktok.png"
                                                           : company ===
                                                               "letterboxd"
-                                                            ? "/static/img/company-letterboxd.png"
+                                                            ? "/img/company-letterboxd.png"
                                                             : companyFacebook
           }
         />
@@ -143,12 +143,12 @@ export const SocialMediaIcons = ({
         >
           {company === "amazon" && (
             <div className="group-4">
-              <img className="shape" alt="Shape" src="/static/img/shape.png" />
+              <img className="shape" alt="Shape" src="/img/shape.png" />
 
               <div className="overlap-group-2">
-                <img className="path" alt="Path" src="/static/img/path.png" />
+                <img className="path" alt="Path" src="/img/path.png" />
 
-                <img className="path-2" alt="Path" src="/static/img/path-1.png" />
+                <img className="path-2" alt="Path" src="/img/path-1.png" />
               </div>
             </div>
           )}
@@ -157,7 +157,7 @@ export const SocialMediaIcons = ({
             <img
               className="shape-2"
               alt="Shape"
-              src={company === "apple" ? "/static/img/apple.png" : "/static/img/shape-1.png"}
+              src={company === "apple" ? "/img/apple.png" : "/img/shape-1.png"}
             />
           )}
         </div>

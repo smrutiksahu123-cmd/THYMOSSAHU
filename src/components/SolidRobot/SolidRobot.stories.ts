@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidRobot>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidRobot: "/static/img/solid-05-robot.png",
+    className: "",
+    solidRobot: "/img/solid-05-robot.png",
   },
 };

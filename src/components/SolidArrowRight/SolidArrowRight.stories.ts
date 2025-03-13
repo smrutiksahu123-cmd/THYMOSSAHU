@@ -12,7 +12,7 @@ type Story = StoryObj<typeof SolidArrowRight>;
 
 export const Default: Story = {
   args: {
-    className: {},
-    solidArrowRight: "/static/img/solid-04-arrow-right-sm.png",
+    className: "",
+    solidArrowRight: "/img/solid-04-arrow-right-sm.png",
   },
 };

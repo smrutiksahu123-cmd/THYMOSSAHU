@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "incremental": true,  // ✅ Required for `tsBuildInfoFile`
+    "incremental": true,
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
     "target": "ES2020",
     "useDefineForClassFields": true,
@@ -15,6 +15,9 @@
     "moduleDetection": "force",
     "noEmit": true,
     "jsx": "react-jsx",
+    "jsxImportSource": "react", // ✅ Explicitly define React as JSX source
+    "allowSyntheticDefaultImports": true,  // ✅ Add this here!
+    "types": ["react"],
 
     /* Linting */
     "strict": true,

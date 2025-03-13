@@ -4,7 +4,7 @@ Please share your feedback here: https://form.asana.com/?k=uvp-HPgd3_hyoXRBw1IcN
 */
 
 import PropTypes from "prop-types";
-import React from "react";
+import * as React from "react";
 import { SolidArrowRight } from "../SolidArrowRight";
 import "./style.css";
 
@@ -13,10 +13,11 @@ interface Props {
   size: "xl" | "xs" | "lg" | "sm" | "md";
   isIcon: boolean;
   isDisabled: boolean;
-  className: any;
+  className?: string | string[];
   text: string;
-  override: JSX.Element;
-  textClassName: any;
+  override: React.JSX.Element;
+  textClassName?: string | string[];
+  onClick?: () => void; 
 }
 
 export const Button = ({
@@ -29,11 +30,11 @@ export const Button = ({
   override = (
     <SolidArrowRight
       className="solid-04-arrow-right-sm"
-      solidArrowRight="/static/img/solid-arrow-right-sm-3.png"
+      solidArrowRight="/img/solid-arrow-right-sm-3.png"
     />
   ),
   textClassName,
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <button
       className={`button type-${type} size-${size} is-disabled-${isDisabled} is-icon-${isIcon} ${className}`}

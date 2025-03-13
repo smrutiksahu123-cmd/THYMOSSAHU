@@ -7,19 +7,19 @@ import React from "react";
 import "./style.css";
 
 interface Props {
-  className: any;
-  overlapGroupClassName: any;
+  className?: string | string[];
+  overlapGroupClassName?: string | string[];
 }
 
 export const Group = ({
   className,
   overlapGroupClassName,
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <div className={`group ${className}`}>
       <div className="mock-up">
         <div className="overlap">
-          <img className="frame" alt="Frame" src="/static/img/frame-0.png"/>
+          <img className="frame" alt="Frame" src="/img/frame-0.png"/>
 
           <div className="telehealth-consult">
             <div className={`overlap-group ${overlapGroupClassName}`}>
@@ -40,7 +40,7 @@ export const Group = ({
             </div>
           </div>
 
-          <img className="dynamic-island" alt="Dynamic island" src="/static/img/dynamic-island-0.png" />
+          <img className="dynamic-island" alt="Dynamic island" src="/img/dynamic-island-0.png" />
         </div>
       </div>
     </div>

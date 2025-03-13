@@ -12,8 +12,8 @@ interface Props {
   size: "sm" | "xs" | "lg" | "two-xl" | "xl" | "md";
   style: "primary" | "outlined" | "subtle";
   type: "text-icon-left" | "text-icon-both" | "text-only" | "text-icon-right";
-  className: any;
-  pricingClassName: any;
+  className?: string | string[];
+  pricingClassName?: string | string[];
   text: string;
 }
 
@@ -24,7 +24,7 @@ export const TagMaster = ({
   className,
   pricingClassName,
   text = "Category",
-}: Props): JSX.Element => {
+}: Props): React.JSX.Element => {
   return (
     <div
       className={`tag-master size-2-${size} ${type} style-${style} ${className}`}
@@ -38,22 +38,22 @@ export const TagMaster = ({
               className={`${["lg", "md"].includes(size) ? "class-3" : (["two-xl", "xl"].includes(size)) ? "class-4" : "class-5"}`}
               solidStethoscope={
                 style === "primary" && ["sm", "xs"].includes(size)
-                  ? "/static/img/solid-35-stethoscope-1.png"
+                  ? "/img/solid-35-stethoscope-1.png"
                   : (size === "lg" && style === "outlined") ||
                       (size === "lg" && style === "subtle") ||
                       (size === "md" && style === "outlined") ||
                       (size === "md" && style === "subtle")
-                    ? "/static/img/solid-35-stethoscope-6.png"
+                    ? "/img/solid-35-stethoscope-6.png"
                     : style === "primary" && ["lg", "md"].includes(size)
-                      ? "/static/img/solid-35-stethoscope-7.png"
+                      ? "/img/solid-35-stethoscope-7.png"
                       : (size === "two-xl" && style === "outlined") ||
                           (size === "two-xl" && style === "subtle") ||
                           (size === "xl" && style === "outlined") ||
                           (size === "xl" && style === "subtle")
-                        ? "/static/img/solid-35-stethoscope-12.png"
+                        ? "/img/solid-35-stethoscope-12.png"
                         : style === "primary" && ["two-xl", "xl"].includes(size)
-                          ? "/static/img/solid-35-stethoscope-13.png"
-                          : "/static/img/solid-35-stethoscope.png"
+                          ? "/img/solid-35-stethoscope-13.png"
+                          : "/img/solid-35-stethoscope.png"
               }
             />
           )}
@@ -68,22 +68,22 @@ export const TagMaster = ({
               alt="Solid close"
               src={
                 style === "primary" && ["sm", "xs"].includes(size)
-                  ? "/static/img/solid-02-close-1.png"
+                  ? "/img/solid-02-close-1.png"
                   : (size === "lg" && style === "outlined") ||
                       (size === "lg" && style === "subtle") ||
                       (size === "md" && style === "outlined") ||
                       (size === "md" && style === "subtle")
-                    ? "/static/img/solid-02-close-8.png"
+                    ? "/img/solid-02-close-8.png"
                     : style === "primary" && ["lg", "md"].includes(size)
-                      ? "/static/img/solid-02-close-9.png"
+                      ? "/img/solid-02-close-9.png"
                       : (size === "two-xl" && style === "outlined") ||
                           (size === "two-xl" && style === "subtle") ||
                           (size === "xl" && style === "outlined") ||
                           (size === "xl" && style === "subtle")
-                        ? "/static/img/solid-02-close-16.png"
+                        ? "/img/solid-02-close-16.png"
                         : style === "primary" && ["two-xl", "xl"].includes(size)
-                          ? "/static/img/solid-02-close-17.png"
-                          : "/static/img/solid-02-close.png"
+                          ? "/img/solid-02-close-17.png"
+                          : "/img/solid-02-close.png"
               }
             />
           )}
@@ -97,22 +97,22 @@ export const TagMaster = ({
               className={`${["lg", "md"].includes(size) ? "class-3" : (["two-xl", "xl"].includes(size)) ? "class-4" : "class-5"}`}
               solidStethoscope={
                 style === "primary" && ["sm", "xs"].includes(size)
-                  ? "/static/img/solid-35-stethoscope-1.png"
+                  ? "/img/solid-35-stethoscope-1.png"
                   : (size === "lg" && style === "outlined") ||
                       (size === "lg" && style === "subtle") ||
                       (size === "md" && style === "outlined") ||
                       (size === "md" && style === "subtle")
-                    ? "/static/img/solid-35-stethoscope-6.png"
+                    ? "/img/solid-35-stethoscope-6.png"
                     : style === "primary" && ["lg", "md"].includes(size)
-                      ? "/static/img/solid-35-stethoscope-7.png"
+                      ? "/img/solid-35-stethoscope-7.png"
                       : (size === "two-xl" && style === "outlined") ||
                           (size === "two-xl" && style === "subtle") ||
                           (size === "xl" && style === "outlined") ||
                           (size === "xl" && style === "subtle")
-                        ? "/static/img/solid-35-stethoscope-12.png"
+                        ? "/img/solid-35-stethoscope-12.png"
                         : style === "primary" && ["two-xl", "xl"].includes(size)
-                          ? "/static/img/solid-35-stethoscope-13.png"
-                          : "/static/img/solid-35-stethoscope.png"
+                          ? "/img/solid-35-stethoscope-13.png"
+                          : "/img/solid-35-stethoscope.png"
               }
             />
             <div className="pricing-3">{text}</div>
@@ -126,17 +126,17 @@ export const TagMaster = ({
               (size === "sm" && style === "subtle") ||
               (size === "xs" && style === "outlined") ||
               (size === "xs" && style === "subtle")
-                ? "/static/img/solid-02-close.png"
+                ? "/img/solid-02-close.png"
                 : style === "primary" && ["sm", "xs"].includes(size)
-                  ? "/static/img/solid-02-close-1.png"
+                  ? "/img/solid-02-close-1.png"
                   : style === "primary" && ["lg", "md", "xl"].includes(size)
-                    ? "/static/img/solid-02-close-9.png"
+                    ? "/img/solid-02-close-9.png"
                     : size === "two-xl" &&
                         ["outlined", "subtle"].includes(style)
-                      ? "/static/img/solid-02-close-16.png"
+                      ? "/img/solid-02-close-16.png"
                       : style === "primary" && size === "two-xl"
-                        ? "/static/img/solid-02-close-17.png"
-                        : "/static/img/solid-02-close-8.png"
+                        ? "/img/solid-02-close-17.png"
+                        : "/img/solid-02-close-8.png"
             }
           />
         </>

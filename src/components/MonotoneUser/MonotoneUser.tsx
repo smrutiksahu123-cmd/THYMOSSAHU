@@ -8,14 +8,14 @@ import React from "react";
 import "./style.css";
 
 interface Props {
-  className: any;
+  className?: string | string[];
   monotoneUser: string;
 }
 
 export const MonotoneUser = ({
   className,
-  monotoneUser = "/static/img/monotone-13-user.png",
-}: Props): JSX.Element => {
+  monotoneUser = "/img/monotone-13-user.png",
+}: Props): React.JSX.Element => {
   return (
     <img
       className={`monotone-user ${className}`}

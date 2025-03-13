@@ -13,7 +13,7 @@ type Story = StoryObj<typeof PlatformStatistics>;
 export const Default: Story = {
   args: {
     isMobile: true,
-    className: {},
+    className: "",
     text: "99,5",
     text1: "%",
     text2: "Diagnosis Accuracy",

@@ -110,6 +110,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
                 <Button
                   className="button-primary-icon-3"
+                  onClick={() => window.open("https://form.jotform.com/250676778229169", "popupWindow", "width=600,height=700,scrollbars=yes")}
                   isDisabled={false}
                   isIcon
                   override={
@@ -329,6 +330,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
                 <Button
                   className="design-component-instance-node-4"
+                  onClick={() => window.open("https://form.jotform.com/250676778229169", "popupWindow", "width=600,height=700,scrollbars=yes")}
                   isDisabled={false}
                   isIcon
                   override={
@@ -396,6 +398,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
                   <Button
                     className="button-primary-icon-3"
+                    onClick={() => window.open("https://form.jotform.com/250676778229169", "popupWindow", "width=600,height=700,scrollbars=yes")}
                     isDisabled={false}
                     isIcon
                     override={
@@ -508,6 +511,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
                   <Button
                     className="button-primary-icon-3"
+                    onClick={() => window.open("https://form.jotform.com/250676778229169", "popupWindow", "width=600,height=700,scrollbars=yes")}
                     isDisabled={false}
                     isIcon
                     override={
@@ -560,6 +564,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
                   <Button
                     className="button-primary-icon-5"
+                    onClick={() => window.open("https://form.jotform.com/250676778229169", "popupWindow", "width=600,height=700,scrollbars=yes")}
                     isDisabled={false}
                     isIcon
                     override={
@@ -639,6 +644,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
                   <Button
                     className="button-primary-icon-3"
+                    onClick={() => window.open("https://form.jotform.com/250676778229169", "popupWindow", "width=600,height=700,scrollbars=yes")}
                     isDisabled={false}
                     isIcon
                     override={
@@ -688,6 +694,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
                   <Button
                     className="button-primary-icon-3"
+                    onClick={() => window.open("https://form.jotform.com/250676778229169", "popupWindow", "width=600,height=700,scrollbars=yes")}
                     isDisabled={false}
                     isIcon
                     override={
@@ -749,6 +756,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
                           solidLightBulb="/img/solid-arrow-right-sm-8.png"
                         />
                       }
+                      buttonIconFabSizeStyleClassName="homepage-benefits-1"
                       className="homepage-benefits-card"
                       isMobile={false}
                       text="Root Cause Medicine Focus"
@@ -827,6 +835,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
                 <Button
                   className="button-primary-icon-3"
+                  onClick={() => window.open("https://form.jotform.com/250676778229169", "popupWindow", "width=600,height=700,scrollbars=yes")}
                   isDisabled={false}
                   isIcon
                   override={
@@ -886,13 +895,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
                 <div className="text-10">
                   <div className="text-11">
-                    <TagMaster
-                      className="design-component-instance-node-4"
-                      size="lg"
-                      style="outlined"
-                      text="Sign Up Here!"
-                      type="text-only"
-                    />
+                  
                     <div className="div-5">
                       <div className="book-a-free">
                         Book Your Consultation Today!
@@ -906,16 +909,17 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
                     <Button
                       className="button-primary-icon-3"
+                      onClick={() => window.open("https://form.jotform.com/250676778229169", "popupWindow", "width=600,height=700,scrollbars=yes")}
                       isDisabled={false}
                       isIcon
                       override={
-                        <SolidDownload
+                        <SolidHeartbeat
                           className="design-component-instance-node-2"
-                          solidDownload="/img/monotone-arrow-right-sm.png"
+                          solidHeartbeat="/img/solid-heartbeat-2.png"
                         />
                       }
                       size="xl"
-                      text="Download The App"
+                      text="Sign Up Now!"
                       type="primary"
                     />
                   </div>

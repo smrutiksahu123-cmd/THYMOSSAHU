@@ -34,10 +34,12 @@ export const Button = ({
     />
   ),
   textClassName,
+  onClick,
 }: Props): React.JSX.Element => {
   return (
     <button
       className={`button type-${type} size-${size} is-disabled-${isDisabled} is-icon-${isIcon} ${className}`}
+      onClick={onClick}
     >
       <div className="content">
         {isIcon && (

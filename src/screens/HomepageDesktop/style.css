@@ -1,14 +1,17 @@
+
 .homepage-desktop {
   background-color: transparent;
   display: flex;
   flex-direction: row;
   justify-content: center;
-  width: 100%;
+  width: fit-content;
+  min-width: 500px;
+  flex-wrap: wrap;
 }
 
 .homepage-desktop .homepage-desktop-wrapper {
-  height: 10557px;
-  width: 1440px;
+  margin-inline: auto;
+  max-width: 1440px;
 }
 
 .homepage-desktop .div-4 {
@@ -16,39 +19,39 @@
   background-color: var(--osler-graywhite);
   border-radius: 64px;
   display: inline-flex;
-  flex-direction: column;
+  flex-direction: column;  /*changing this puts the screen in horizontal format*/
   gap: 20px;
   overflow: hidden;
   position: relative;
 }
 
 .homepage-desktop .hero-section {
-  height: 900px;
+  height: 900px; /*changing this takes out the hero image*/
   overflow: hidden;
   position: relative;
-  width: 1440px;
+  width: 1440px;  /*changing this takes out the hero image*/
 }
 
 .homepage-desktop .overlap-2 {
-  height: 1053px;
-  left: 24px;
-  position: absolute;
+  height: auto;  /*changing this from fixed to auto works fine*/
+  left: 24px;  /* left margin */
+  position: relative;  /*changing this from absolute to relative works fine*/
   top: 0;
-  width: 1416px;
+  width: 100%;
 }
 
 .homepage-desktop .BG {
-  height: 900px;
+  height: 100%;  /*changing this from fixed to 100% works fine*/
   left: 175px;
   object-fit: cover;
   position: absolute;
   top: 0;
-  width: 1241px;
+  width: auto;  /*changing this from fixed to auto works fine*/
 }
 
 .homepage-desktop .group-1 {
-  left: 772px !important;
-  position: absolute !important;
+  left: relative !important;  /*changing this from 772px to relative works fine*/
+  position:relative !important;
 }
 
 .homepage-desktop .group-instance {
@@ -58,6 +61,9 @@
 .homepage-desktop .top-nav-new-black-instance {
   left: 0 !important;
   position: absolute !important;
+  display: block;
+  max-width: 100%;  /*added but no change*/
+  height: auto;  /*added but no change*/
 }
 
 .homepage-desktop .design-component-instance-node {
@@ -70,9 +76,27 @@
   display: inline-flex;
   flex-direction: column;
   gap: 40px;
-  left: 117px;
   position: absolute;
   top: 142px;
+  left: 5%; /* Adjust for responsiveness */
+  width: 100%; /* Ensures text stays within view */
+  }
+
+@media (max-width: 1024px) {
+  .homepage-desktop .text-8 {
+    left:0;
+    width: 65%;
+    text-align: center; /* Centers text for better readability */
+  }
+}
+
+@media (max-width: 768px) {
+  .homepage-desktop .text-8 {
+    left: 0;
+    width: 50%;
+    padding: 0 20px;
+    text-align: center;
+  }
 }
 
 .homepage-desktop .frame-33 {
@@ -104,6 +128,7 @@
   gap: 10px;
   justify-content: center;
   position: relative;
+  text-align: center;
 }
 
 .homepage-desktop .where-AI-meets {
@@ -112,12 +137,12 @@
   font-size: var(--heading-xl-extrabold-font-size);
   font-style: var(--heading-xl-extrabold-font-style);
   font-weight: var(--heading-xl-extrabold-font-weight);
-  height: 272px;
+  min-height: 272px;
   letter-spacing: var(--heading-xl-extrabold-letter-spacing);
   line-height: var(--heading-xl-extrabold-line-height);
   margin-top: -1.00px;
   position: relative;
-  width: 458px;
+  width: auto;
 }
 
 .homepage-desktop .we-re-pioneering-the {
@@ -130,6 +155,7 @@
   letter-spacing: var(--paragraph-2xl-letter-spacing);
   line-height: var(--paragraph-2xl-line-height);
   position: relative;
+  text-align: center;
 }
 
 .homepage-desktop .frame-34 {
@@ -1116,6 +1142,15 @@
   top: unset !important;
 }
 
+.button {
+  cursor: pointer;  /* ✅ Ensures hand cursor on hover */
+}
+
+.button:disabled {
+  cursor: not-allowed; /* Prevents pointer for disabled buttons */
+}
+
+
 .homepage-desktop .group-wrapper {
   background-color: var(--healing-green30);
   border-radius: 108px;
@@ -1379,6 +1414,12 @@
   width: 100%;
 }
 
+.homepage-desktop .homepage-benefits-1 {
+  background-color: var(--connectivity-blue30) !important;
+  left: unset !important;
+  top: unset !important;
+}
+
 .homepage-desktop .homepage-benefits-2 {
   background-color: var(--caring-violet10) !important;
   left: unset !important;
@@ -1527,7 +1568,7 @@
 }
 
 .homepage-desktop .text-10 {
-  height: 392px;
+  height: 950px;
   position: relative;
   width: 448px;
 }

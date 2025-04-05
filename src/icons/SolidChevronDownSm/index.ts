@@ -1,0 +1,1 @@
+export { SolidChevronDownSm } from "./SolidChevronDownSm";

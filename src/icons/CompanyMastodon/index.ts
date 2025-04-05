@@ -1,0 +1,1 @@
+export { CompanyMastodon } from "./CompanyMastodon";

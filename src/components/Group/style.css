@@ -6,11 +6,11 @@
   width: 462px;
 }
 
-.group .mock-up {
+/* .group .mock-up {
   box-shadow:
     0px 0px 0px #2f3c3326, 23.76px 23.76px 73.54px #2f3c3326, 93.91px 96.17px 134.64px #2f3c3321, 210.45px 217.24px 181.03px #2f3c3314, 373.37px 385.82px 214.97px #2f3c3305, 583.82px 603.05px 235.34px transparent;
   height: 939px;
-}
+} */
 
 .group .overlap {
   height: 919px;
@@ -67,18 +67,18 @@
   background-color: var(--healing-green50);
   border-radius: var(--shape-corner-large);
   height: 62px;
-  left: 8px;
+  left: -15px;
   position: absolute;
-  top: 626px;
-  width: 207px;
+  top: 756px;
+  width: 440px;
 }
 
 .group .dr-gray-thymos {
-  color: #121dbe;
+  color: #0b1388;
   font-family: "Nunito", Helvetica;
-  font-size: 16px;
-  font-weight: 900;
-  left: 33px;
+  font-size: 20px;
+  font-weight: 1000;
+  left: 110px;
   letter-spacing: 1.60px;
   line-height: normal;
   position: absolute;
@@ -96,12 +96,12 @@
 }
 
 .group .span {
-  font-family: var(--label-md-font-family);
-  font-size: var(--label-md-font-size);
+  font-family: var(--label-lg-font-family);
+  font-size: var(--label-lg-font-size);
   font-style: var(--label-md-font-style);
   font-weight: var(--label-md-font-weight);
   letter-spacing: var(--label-md-letter-spacing);
-  line-height: var(--label-md-line-height);
+  line-height: var(--label-lg-line-height);
 }
 
 .group .dynamic-island {

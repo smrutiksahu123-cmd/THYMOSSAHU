@@ -24,17 +24,19 @@ export const Group = ({
           <div className="telehealth-consult">
             <div className={`overlap-group ${overlapGroupClassName}`}>
               <div className="john-wrapper">
-                <div className="john"></div>
+                <div className="john">
+                <img className="frame" alt="Frame" src="/img/frame-0.png"/>
+
+                </div>
               </div>
 
               <div className="dr-gray-thymos-wrapper">
                 <p className="dr-gray-thymos">
                   <span className="text-wrapper">
-                    Dr. Gray
+                    Dr. Gray           (Thymos Health)
                     <br />
                   </span>
 
-                  <span className="span">Thymos Health</span>
                 </p>
               </div>
             </div>

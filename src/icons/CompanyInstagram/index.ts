@@ -1,0 +1,1 @@
+export { CompanyInstagram } from "./CompanyInstagram";

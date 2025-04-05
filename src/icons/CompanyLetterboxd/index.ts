@@ -1,0 +1,1 @@
+export { CompanyLetterboxd } from "./CompanyLetterboxd";

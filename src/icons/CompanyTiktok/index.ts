@@ -1,0 +1,1 @@
+export { CompanyTiktok } from "./CompanyTiktok";

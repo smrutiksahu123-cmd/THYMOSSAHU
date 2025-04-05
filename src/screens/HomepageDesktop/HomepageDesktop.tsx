@@ -533,7 +533,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
                     <img
                       className="image"
                       alt="Image"
-                      src="/img/image-3-1.png"
+                      src="/img/thymos-patient-laptop-telehealth.png"
                     />
                   </div>
                 </div>

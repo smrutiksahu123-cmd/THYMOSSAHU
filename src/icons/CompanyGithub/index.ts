@@ -1,0 +1,1 @@
+export { CompanyGithub } from "./CompanyGithub";

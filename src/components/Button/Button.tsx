@@ -15,7 +15,7 @@ interface Props {
   isDisabled: boolean;
   className?: string | string[];
   text: string;
-  override: React.JSX.Element;
+  override?: React.JSX.Element;
   textClassName?: string | string[];
   onClick?: () => void; 
 }

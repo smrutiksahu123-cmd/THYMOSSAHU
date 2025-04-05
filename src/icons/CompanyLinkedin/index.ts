@@ -1,0 +1,1 @@
+export { CompanyLinkedin } from "./CompanyLinkedin";

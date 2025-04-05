@@ -4,14 +4,16 @@
   display: flex;
   flex-direction: row;
   justify-content: center;
-  width: fit-content;
+  max-width: 100%;
+  height: 100vh;
   min-width: 500px;
   flex-wrap: wrap;
+  overflow-x: hidden;
 }
 
 .homepage-desktop .homepage-desktop-wrapper {
   margin-inline: auto;
-  max-width: 1440px;
+  max-width: 100%;
 }
 
 .homepage-desktop .div-4 {
@@ -26,10 +28,10 @@
 }
 
 .homepage-desktop .hero-section {
-  height: 900px; /*changing this takes out the hero image*/
+  height: 100%; /*changing this takes out the hero image*/
   overflow: hidden;
   position: relative;
-  width: 1440px;  /*changing this takes out the hero image*/
+  width: 100%;  /*changing this takes out the hero image*/
 }
 
 .homepage-desktop .overlap-2 {
@@ -54,8 +56,14 @@
   position:relative !important;
 }
 
+.homepage-desktop .group-2 {
+  left: relative !important;  /*changing this from 772px to relative works fine*/
+  position:relative !important;
+  visibility: hidden; /*Temp fix for the member page*/
+}
+
 .homepage-desktop .group-instance {
-  background-image: url(../../../img/screen-1.png) !important;
+  background-image: url(../../../img/thymos-white-female-doctor-4.png) !important;
 }
 
 .homepage-desktop .top-nav-new-black-instance {
@@ -553,10 +561,10 @@
 }
 
 .homepage-desktop .overlap-group-4 {
-  background-image: url(../../../img/vector.png);
+  background-image: url(../../../img/thymos-indian-male-doctor.png);
   background-position: 50% 50%;
   background-size: cover;
-  height: 470px;
+  height: 650px;
   left: -118px;
   position: relative;
   top: -46px;
@@ -569,12 +577,12 @@
   font-size: var(--heading-lg-extrabold-font-size);
   font-style: var(--heading-lg-extrabold-font-style);
   font-weight: var(--heading-lg-extrabold-font-weight);
-  left: 863px;
+  left: 840px;
   letter-spacing: var(--heading-lg-extrabold-letter-spacing);
   line-height: var(--heading-lg-extrabold-line-height);
   position: absolute;
-  top: 241px;
-  width: 516px;
+  top: 230px;
+  width: 450px;
 }
 
 .homepage-desktop .content-wrapper {
@@ -599,6 +607,17 @@
   position: relative;
   width: 1156px;
 }
+
+.homepage-desktop .content-12-2 {
+  align-items: center;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 64px;
+  position: relative;
+  width: 1156px;
+}
+
 
 .homepage-desktop .text-wrapper-19 {
   color: var(--osler-graywhite);

@@ -1,0 +1,1 @@
+export { CompanyGoogle } from "./CompanyGoogle";

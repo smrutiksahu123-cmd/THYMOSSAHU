@@ -40,6 +40,10 @@
   position: relative;  /*changing this from absolute to relative works fine*/
   top: 0;
   width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 40px;
 }
 
 .homepage-desktop .BG {
@@ -67,11 +71,12 @@
 }
 
 .homepage-desktop .top-nav-new-black-instance {
-  left: 0 !important;
-  position: absolute !important;
+  left: 0px !important;
+  position: relative !important;
   display: block;
   max-width: 100%;  /*added but no change*/
   height: auto;  /*added but no change*/
+  z-index: 12;
 }
 
 .homepage-desktop .design-component-instance-node {
@@ -97,6 +102,15 @@
     text-align: center; /* Centers text for better readability */
   }
 }
+
+@media (max-width: 1024px) {
+  .homepage-desktop .text-9 {
+    left:0;
+    width: 65%;
+    text-align: center; /* Centers text for better readability */
+  }
+}
+
 
 @media (max-width: 768px) {
   .homepage-desktop .text-8 {
@@ -479,13 +493,12 @@
   color: var(--healing-green50); /* Optional: Change color */
 }
 
-.homepage-desktop .container-wrapper {
+.homepage-desktop .container-wrapper-old {
   align-items: flex-start;
   display: inline-flex;
   flex: 0 0 auto;
   flex-direction: column;
   gap: 10px;
-  padding: 12px 24px;
   position: relative;
 }
 
@@ -497,9 +510,13 @@
   flex: 0 0 auto;
   flex-direction: column;
   gap: 10px;
-  overflow: hidden;
+  overflow:hidden;
   padding: 128px 118px;
   position: relative;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  box-sizing: border-box;
 }
 
 .homepage-desktop .tag-master-instance {
@@ -523,12 +540,12 @@
 
 .homepage-desktop .col-wrapper {
   align-items: flex-start;
-  display: flex;
+  display: block;
   flex: 0 0 auto;
   gap: 183px;
-  justify-content: space-around;
+  justify-content: center;
   position: relative;
-  width: 466px;
+  width: 100%;
 }
 
 .homepage-desktop .col {
@@ -537,7 +554,8 @@
   flex-direction: column;
   gap: 24px;
   position: relative;
-  width: 448px;
+  width: 100%;
+  max-width: 600px;
 }
 
 .homepage-desktop .whether-you-re-a {
@@ -548,16 +566,27 @@
   font-weight: var(--paragraph-xl-font-weight);
   letter-spacing: var(--paragraph-xl-letter-spacing);
   line-height: var(--paragraph-xl-line-height);
-  margin-right: -11.00px;
-  margin-top: -1.00px;
   position: relative;
-  width: 459px;
+  width: 100%;
+  margin-right: 0;
+  margin-top: 0;
+  text-align: center;
 }
 
 .homepage-desktop .testimonials {
-  height: 296px;
+  max-height: 296px;
   position: relative;
-  width: 1156px;
+  max-width: 1156px;
+}
+
+.homepage-desktop .testimonials-new {
+  position: relative; /* ESSENTIAL for containing absolute children like text-9 */
+  width: 100%;      /* Take full available width */
+  max-width: 1156px;  /* Optional: Limit width for aesthetics */
+  margin: 40px auto 0 auto; /* Add margin top/bottom and center horizontally */
+  height: auto;       /* Let height be determined by content */
+  aspect-ratio: 1156 / 296; /* APPROXIMATE based on overlap-group-4 dimensions */
+  overflow: hidden; /* Clip content if needed */
 }
 
 .homepage-desktop .overlap-group-4 {
@@ -574,15 +603,16 @@
 .homepage-desktop .text-9 {
   color: var(--osler-gray80);
   font-family: var(--heading-lg-extrabold-font-family);
-  font-size: var(--heading-lg-extrabold-font-size);
+  font-size: var(--heading-md-extrabold-font-size);
   font-style: var(--heading-lg-extrabold-font-style);
   font-weight: var(--heading-lg-extrabold-font-weight);
   left: 840px;
   letter-spacing: var(--heading-lg-extrabold-letter-spacing);
   line-height: var(--heading-lg-extrabold-line-height);
-  position: absolute;
+  position: relative;
   top: 230px;
   width: 450px;
+  text-align: center;
 }
 
 .homepage-desktop .content-wrapper {

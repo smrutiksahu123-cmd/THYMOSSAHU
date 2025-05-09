@@ -1,0 +1,315 @@
+/* Base */
+.about-us-page {
+    font-family: 'Montserrat', sans-serif;
+    color: #212121;
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-color: #fff;
+  }
+  
+  /* Hero Section */
+  .hero-aboutus {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 40px;
+    background-color: #f9f9f9;
+    gap: 40px;
+  }
+    
+  .hero-aboutus h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+  }
+  
+  .hero-aboutus p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 12px;
+    color: #444;
+  }
+  
+  .subheadline-aboutus {
+    font-weight: 700;
+    color: #ea6047;
+    font-size: 1.05rem;
+  }
+  
+  /* Meaning Section */
+  .meaning-section {
+    padding: 60px 20px;
+    background-color: #ffffff;
+    text-align: center;
+  }
+  
+  .meaning-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  .meaning-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .tag-box {
+    border: 1px solid #ccc;
+    padding: 8px 16px;
+    border-radius: 24px;
+    font-size: 0.95rem;
+    color: #333;
+    transition: all 0.3s ease;
+    background-color: #f5f5f5;
+    cursor: default;
+  }
+  
+  .tag-box:hover {
+    background-color: #d8fcd8; /* light green */
+    transform: scale(1.05);
+    border-color: #b0e6b0;
+  }
+  
+  
+  /* Founder Section */
+  .founder-section {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 60px 40px;
+    gap: 40px;
+    align-items: center;
+    background-color: #f6f6f6;
+  }
+  
+  .founder-image img {
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .founder-text {
+    flex: 1;
+    min-width: 280px;
+  }
+  
+  .founder-text h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+  
+  .founder-text p {
+    margin-bottom: 16px;
+    font-size: 1.05rem;
+    color: #333;
+  }
+  
+  /* Mission Section */
+  .mission-section {
+    padding: 60px 20px;
+    background-color: #fff;
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: #444;
+  }
+  
+  /* Core Values Section */
+  .core-values-section {
+    padding: 60px 20px;
+    background-color: #e8ebd3;
+    text-align: center;
+  }
+  
+  .core-values-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 32px;
+  }
+  
+  .values-grid {
+    display: grid;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    grid-auto-rows: 1fr;
+    grid-template-columns: 1fr; /* 👈 Mobile default */
+  }
+
+  .value-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: #fff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    cursor: default;
+    height: 100%; /* 👈 must be set so it fills the row height */
+  }
+      
+  .value-box:hover {
+    background-color: #d8efff;
+    transform: scale(1.05);
+    border: 1px solid #a5d7f4;
+  }
+  
+  .value-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #111;
+  }
+  
+  .value-desc {
+    font-size: 1rem;
+    color: #444;
+  }
+
+  /* Leadership Section */
+  .leadership-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #fff;
+  }
+  
+  .leadership-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+  }
+  
+  .leaders-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    justify-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .leader-profile {
+    background: #f9f9f9;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
+  }
+  
+  .leader-profile img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 16px;
+  }
+  
+  .leader-profile h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+  
+  .leader-profile p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 12px;
+  }
+  
+  .leader-profile ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.95rem;
+    color: #333;
+    text-align: left;
+  }
+  
+  .leader-profile ul li {
+    margin-bottom: 6px;
+  }
+  
+  /* Vision */
+  .vision-section {
+    padding: 60px 20px;
+    background-color: #f2f2f2;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #444;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  /* Join Us Section */
+  .join-section {
+    padding: 60px 20px;
+    background: #f6f6f6;
+    text-align: center;
+    margin-top: 60px;
+  }
+  
+  .join-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+  
+  .waitlist-signup p {
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+  
+  .get-started-btn {
+    background-color: #ea6047;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 32px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .get-started-btn:hover {
+    background-color: #d44f3d;
+  }
+  
+  .privacy-note {
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: 12px;
+  }
+  
+  /* Responsive */
+    @media (min-width: 768px) and (max-width: 1023px) {
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr); /* 👈 Tablets */
+    }
+    }
+  @media (min-width: 1024px) {
+    .values-grid {
+        grid-template-columns: repeat(3, 1fr); /* desktop */
+      }
+    }
+
+  @media (max-width: 768px) {
+    .founder-section {
+      flex-direction: column;
+      text-align: center;
+    }
+    .founder-text {
+      text-align: left;
+    }
+    .values-grid {
+        grid-template-columns: 1fr; /* ✅ 1 column for mobile */
+      }  
+    }
+  

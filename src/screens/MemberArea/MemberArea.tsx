@@ -1,19 +1,21 @@
 import React, { useState, useEffect } from "react";
-import { FooterMain } from "../../components/FooterMain";
-import { ThymosWhite } from "../../components/ThymosWhite";
-import { TopNavNewBlack } from "../../components/TopNavNewBlack";
-import { Solid22Menu } from "../../icons/Solid22Menu";
-import { SolidArrowRightSm1 } from "../../icons/SolidArrowRightSm1";
+import { Navbar } from "../../components/Navbar/Navbar";
+import { Footer } from "../../components/Footer/Footer";
+import {
+  signIn,
+  signUp,
+  signOutUser,
+  onAuthStateChangedListener,
+} from "../../utils/firebaseUtil";
 import "./MemberArea.css";
-import { SolidDownload } from "../../components/SolidDownload";
-import { MonotoneEmail } from "../../icons/MonotoneEmail";
-import { MonotoneEmail3 } from "../../icons/MonotoneEmail3";
-import { signIn, signOutUser, onAuthStateChangedListener } from "../../utils/firebaseUtil";
 
 export const MemberArea = (): React.JSX.Element => {
+  const [isSignUp, setIsSignUp] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  // const [rememberMe, setRememberMe] = useState(false);
+  const [firstName, setFirstName] = useState("");
+  const [lastName, setLastName] = useState("");
+  const [rememberMe, setRememberMe] = useState(false);
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [authToken, setAuthToken] = useState<string | null>(null);
 
@@ -23,51 +25,13 @@ export const MemberArea = (): React.JSX.Element => {
     local: "https://belai-frontend-619619078026.us-central1.run.app",
     production: "https://belai-frontend-619619078026.us-central1.run.app",
   };
-  
-  // const BACKEND_URL = {
-  //   local: "http://localhost:3001",
-  //   production: "https://belai-backend-619619078026.us-central1.run.app",
-  // };
-  
+
   const frontendBaseUrl = isLocalhost ? FRONTEND_URL.local : FRONTEND_URL.production;
-  // const backendBaseUrl = isLocalhost ? BACKEND_URL.local : BACKEND_URL.production;
-
-
-  const handleSignIn = async () => {
-    try {
-      await signIn(email, password);
-      console.log("User successfully signed in.");
-    } catch (error: unknown) {
-      if (error instanceof Error) {
-        console.error("Login failed:", error.message);
-        alert(`Login failed: ${error.message}`);
-      } else {
-        console.error("Unknown error during sign in");
-        alert("An unknown error occurred during sign-in.");
-      }
-    }
-  }
-  
-  const handleSignOut = async () => {
-    try {
-      await signOutUser();
-      console.log("User successfully signed out.");
-    } catch (error: unknown) {
-      if (error instanceof Error) {
-        console.error("Sign out failed:", error.message);
-        alert(`Sign out failed: ${error.message}`);
-      } else {
-        console.error("Unknown error during sign out");
-        alert("An unknown error occurred during sign-out.");
-      }
-    }
-  }
 
   useEffect(() => {
     const unsubscribe = onAuthStateChangedListener(async (user) => {
       if (user) {
         const token = await user.getIdToken();
-        console.log("token: "+token);
         localStorage.setItem("authToken", token);
         setAuthToken(token);
         setIsAuthenticated(true);
@@ -77,194 +41,161 @@ export const MemberArea = (): React.JSX.Element => {
         setAuthToken(null);
       }
     });
-  
     return () => unsubscribe();
   }, []);
-  
 
   useEffect(() => {
     const handleMessage = (event: MessageEvent) => {
       if (event.data?.type === "iframeHeight") {
-        const iframe = document.getElementById("react-app-frame");
-        if (iframe) {
-          iframe.style.height = `${event.data.height}px`;
+        const iframe = document.getElementById("react-app-frame") as HTMLIFrameElement | null;
+        if (iframe && event.data.height) {
+          const minHeight = Math.max(event.data.height, 2000); // <-- NEW: set a lower bound
+          iframe.style.height = `${minHeight}px`;
         }
       }
     };
-  
     window.addEventListener("message", handleMessage);
-  
-    return () => {
-      window.removeEventListener("message", handleMessage);
-    };
+    return () => window.removeEventListener("message", handleMessage);
   }, []);
   
-  
+  const handleSignIn = async (e: React.FormEvent) => {
+    e.preventDefault();
+    try {
+      await signIn(email, password, rememberMe);
+    } catch (error: unknown) {
+      if (error instanceof Error) {
+        alert(`Sign in failed: ${error.message}`);
+      } else {
+        alert("An unknown error occurred during sign in.");
+      }
+    }
+  };
+
+  const handleSignUp = async (e: React.FormEvent) => {
+    e.preventDefault();
+    try {
+      await signUp(email, password, firstName, lastName);
+      alert("Account created successfully! Please verify your email before signing in.");
+      setIsSignUp(false);
+    } catch (error: unknown) {
+      if (error instanceof Error) {
+        alert(`Sign up failed: ${error.message}`);
+      } else {
+        alert("An unknown error occurred during sign up.");
+      }
+    }
+  };
+
+  const handleSignOut = async () => {
+    try {
+      await signOutUser();
+    } catch (error: unknown) {
+      if (error instanceof Error) {
+        alert(`Sign out failed: ${error.message}`);
+      } else {
+        alert("An unknown error occurred during sign-out.");
+      }
+    }
+  };
+
   return (
-    <div className="member-area">
-              <TopNavNewBlack
-                buttonIconFab={<Solid22Menu className="icon-instance-node" color="white" />}
-                className="top-nav-new-black-instance"
-                isMobile={false}
-                override={<SolidArrowRightSm1 className="icon-instance-node" color="white" />}
-                style="one"
-              />
-              {/* Sign-out Button (20% smaller & centered) */}
-              {isAuthenticated && (<div className="button-container">
-                <button className="sign-out-button" onClick={handleSignOut}>
-                  <span>Sign Out</span>
-                </button>
-              </div>)}
+    <div className="member-page">
+      <Navbar />
 
-    <div className="homepage-desktop-wrapper">
-        <div className="homepage-desktop">
-          <div className="hero-section">
-            <div className="overlap">
-              <img className="BG" alt="Bg" src="/img/bg.png" />
-
-
-              {/* "Reversing Autoimmunity" Section */}
-              {!isAuthenticated && (
-              <div className="frame-wrapper">
-                <div className="frame-28">
-                  <div className="frame-29">
-                    <div className="where-AI-meets-wrapper">
-                      <div className="where-AI-meets">
-                        Reversing Autoimmunity, Together
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              )}
-
-
-              {isAuthenticated && authToken && (
-                <div className="member-content">
-
-                  <div className="iframe-wrapper">
-                  <iframe
-                    id="react-app-frame"
-                    src={`${frontendBaseUrl}/?token=${encodeURIComponent(authToken)}`}
-                    style={{
-                      width: "100%",
-                      height: "150%",
-                      border: "none",
-                      marginTop: "10px",
-                      backgroundColor: "white",
-                      
-                    }}
-                    allow="camera; microphone"
-                    
+      <main className="member-container">
+        {!isAuthenticated ? (
+          <div className="form-container">
+            <h2>{isSignUp ? "Sign Up" : "Sign In"}</h2>
+            <form
+              className="auth-form"
+              onSubmit={isSignUp ? handleSignUp : handleSignIn}
+            >
+              {isSignUp && (
+                <>
+                  <input
+                    type="text"
+                    placeholder="First Name"
+                    value={firstName}
+                    onChange={(e) => setFirstName(e.target.value)}
+                    required
                   />
-                  </div>
-                </div>
+                  <input
+                    type="text"
+                    placeholder="Last Name"
+                    value={lastName}
+                    onChange={(e) => setLastName(e.target.value)}
+                    required
+                  />
+                </>
               )}
+              <input
+                type="email"
+                placeholder="Email Address"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                required
+              />
+              <input
+                type="password"
+                placeholder="Password"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                required
+              />
+              {!isSignUp && (
+                <label className="remember-me">
+                  <input
+                    type="checkbox"
+                    checked={rememberMe}
+                    onChange={(e) => setRememberMe(e.target.checked)}
+                  />
+                  Remember me
+                </label>
+              )}
+              <button className="quiz-btn auth-btn" type="submit">
+                {isSignUp ? "Sign Up" : "Sign In"}
+              </button>
+            </form>
 
-              {/* Sign-In Form Container */}
+            {!isSignUp && (
+              <div className="forgot-password">Forgot Password?</div>
+            )}
 
-
-              {!isAuthenticated && (              
-              <div className="container">
-                <div className="content-10">
-                  <div className="frame-30">
-                    <div className="sign-in-to">Sign In to Thymos</div>
-                  </div>
-                </div>
-
-                <div className="content-11">
-                  <div className="frame-31">
-                    <div className="input-container">
-                      {/* Email Input */}
-                      <div className="input-text">
-                        <label className="text-wrapper">Email Address</label>
-                        <div className="input-box">
-                          <MonotoneEmail className="icon" color="#313A34" />
-                          <input
-                            type="email"
-                            className="input-field"
-                            placeholder="Enter your email"
-                            value={email}
-                            onChange={(e) => setEmail(e.target.value)}
-                          />
-                        </div>
-                      </div>
-
-                      {/* Password Input */}
-                      <div className="input-text">
-                        <label className="text-wrapper">Password</label>
-                        <div className="input-box">
-                          <MonotoneEmail3 className="icon" />
-                          <input
-                            type="password"
-                            className="input-field"
-                            placeholder="Enter your password"
-                            value={password}
-                            onChange={(e) => setPassword(e.target.value)}
-                          />
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Checkbox + Remember Me */}
-                    {/* <div className="remember-me-container">
-                      <input
-                        type="checkbox"
-                        className="checkbox size-lg"
-                        checked={rememberMe}
-                        onChange={() => setRememberMe(!rememberMe)}
-                      />
-                      <span className="remember-text">Remember for 30 days</span>
-                    </div> */}
-
-                    {/* Sign-In Button (20% smaller & centered) */}
-                    <div className="button-container">
-                      <button className="sign-in-button" onClick={handleSignIn}>
-                        <span>Sign In</span>
-                      </button>
-                    </div>
-
-                    {/* Forgot Password */}
-                    <div className="forgot-password">Forgot Password?</div>
-
-                    {/* Align "Don't have an account?" and "Sign Up" in the same line */}
-                    <div className="sign-up-container">
-                      <span className="text-wrapper">Don’t have an account?</span>
-                      <span className="sign-up-link">Sign Up</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              )}              
-              {/* End of Sign-In Container */}
-
-
-            </div>
+            <p className="auth-toggle">
+              {isSignUp ? "Already have an account?" : "Don't have an account?"}{" "}
+              <button
+                className="link-toggle"
+                onClick={() => setIsSignUp(!isSignUp)}
+              >
+                {isSignUp ? "Sign In" : "Sign Up"}
+              </button>
+            </p>
           </div>
+        ) : (
+          <div className="member-frame-wrapper">
+            <button className="sign-out-btn" onClick={handleSignOut}>
+              Sign Out
+            </button>
+            <iframe
+                id="react-app-frame"
+                src={`${frontendBaseUrl}/?token=${encodeURIComponent(authToken || "")}`}
+                allow="camera; microphone"
+                scrolling="no"
+                title="Belai Member App"
+                style={{
+                    width: "100%",
+                    minHeight: "100vh",
+                    border: "none",
+                    marginTop: "20px",
+                    backgroundColor: "white",
+                    overflow: "hidden",
+                }}
+            />
+          </div>
+        )}
+      </main>
 
-          {/* Footer */}
-          <FooterMain
-            button={<SolidDownload className="footer-icon" solidDownload="/img/monotone-arrow-right-sm.png" />}
-            button1={<SolidDownload className="footer-icon" solidDownload="/img/monotone-arrow-right-sm.png" />}
-            buttonTypePrimarySizeXlClassName="footer-main-6"
-            buttonTypePrimarySizeXlClassNameOverride="footer-main-7"
-            className="footer-main-instance"
-            divClassName="footer-main-5"
-            isMobile={false}
-            ourMissionIsToClassName="footer-text"
-            overlapGroupClassName="footer-main-2"
-            override={<ThymosWhite className="footer-logo" />}
-            rowClassName="footer-main-3"
-            rowClassNameOverride="footer-main-4"
-            socialMediaIconsCompanyFacebook="/img/social-media-icons-20.png"
-            style="one"
-            text="Reversing Autoimmunity, Together."
-          />
-        </div>
-      </div>
+      <Footer />
     </div>
   );
 };
-
-export default MemberArea;

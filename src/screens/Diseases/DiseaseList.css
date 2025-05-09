@@ -1,0 +1,102 @@
+.disease-hero {
+  background-color: #fff;
+  padding: 60px 20px 20px;
+  text-align: center;
+}
+
+.hero-heading {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #111;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.disease-list-page {
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  .disease-list-container {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .disease-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+  
+  .disease-search {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 40px;
+  }
+  
+  .disease-groups {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  
+  .disease-group h2 {
+    font-size: 28px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 6px;
+  }
+  
+  .disease-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .disease-item {
+    display: flex;
+    align-items: center;
+  }
+  
+  .disease-link {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .disease-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .disease-image {
+    width: 64px;
+    height: 64px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  
+  .disease-name {
+    font-size: 18px;
+    font-weight: 500;
+  }
+  
+  @media (max-width: 600px) {
+    .disease-card {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .disease-image {
+      width: 100%;
+      height: auto;
+    }
+  }
+  

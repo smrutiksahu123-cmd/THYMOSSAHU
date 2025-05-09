@@ -1,8 +1,12 @@
+
 import React, { useState } from "react";
 import "./Homepage.css";
+import { Navbar } from "../../components/Navbar/Navbar";
+import { Footer } from "../../components/Footer/Footer";
+
 
 export const HomepageDesktop = (): React.JSX.Element => {
-  const [menuOpen, setMenuOpen] = useState(false);
+
   const [currentIndex, setCurrentIndex] = useState(0);
   const testimonials = [
     {
@@ -26,55 +30,10 @@ export const HomepageDesktop = (): React.JSX.Element => {
         "Thymos helped me discover the underlying causes of my symptoms and took the time to explain everything in detail and also answer lots of questions. They laid out a simple plan for addressing the causes with dietary changes without prescribing expensive medication."
     }
   ];
-  
-  
+
   return (
     <div className="homepage">
-      <nav className="nav">
-      <a href="https://thymoshealth.com" className="logo">
-        <img src="/img/thymos-logo-flames.png" alt="Thymos Logo" className="logo-icon" />
-      <span className="logo-text">Thymos Health</span>
-      </a>
-        {menuOpen ? (
-        <div className="close-icon" onClick={() => setMenuOpen(false)}>
-          ✕
-        </div>
-      ) : (
-        <div className="hamburger" onClick={() => setMenuOpen(true)}>
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-      )}
-        {/* Desktop Menu */}
-        <div className="nav-left">
-          <a href="#services">Our Services</a>
-          {/* <a href="#">Science</a>
-          <a href="#">About</a> */}
-        </div>
-
-        {/* Mobile Menu */}
-        <div className={`mobile-nav ${menuOpen ? "open" : ""}`}>
-          <a href="#services">Our Services</a>
-          {/* <a href="#">Science</a>
-          <a href="#">About</a> */}
-          <a href="#">Sign In</a>
-          <button 
-            className="quiz-btn"
-            onClick={() => window.open("https://form.jotform.com/250676778229169", "_blank")}
-            >Get Started</button>
-        </div>
-
-        {/* Desktop Right Side */}
-        <div className="nav-right">
-          <a href="#">Sign In</a>
-          <button 
-            className="quiz-btn"
-            onClick={() => window.open("https://form.jotform.com/250676778229169", "_blank")}
-            >Get Started</button>
-        </div>
-      </nav>
-            
+      <Navbar />
       {/* Hero Section */}
       <header className="hero">
         <div className="hero-text">
@@ -131,21 +90,38 @@ export const HomepageDesktop = (): React.JSX.Element => {
             <div className="success-box"><strong>4.</strong> Enjoy 24/7 access to autoimmune specialists from the comfort of your couch</div>
           </div>
           <div className="success-stats">
-            <h3 className="stats-title">Our Statistics:</h3>
-            <ul className="stats-list">
-              <li>
-                <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
-                10K+ Patients Successfully Treated
-              </li>
-              <li>
-                <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
-                80% Symptom Reduction in 3 Months
-              </li>
-              <li>
-                <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
-                80% Reduction in Health Burden in 1 Year
-              </li>
-            </ul>
+          <div className="stats-cards">
+              {[
+                {
+                  title: "Symptoms",
+                  subtitle: "Patient Results",
+                  value: "80%",
+                  note: "within 3 months"
+                },
+                {
+                  title: "Inflammation",
+                  subtitle: "Patient Results",
+                  value: "67%",
+                  note: "within 6 months"
+                },
+                {
+                  title: "Health Burden",
+                  subtitle: "Patient Results",
+                  value: "80%",
+                  note: "within 1 year"
+                }
+              ].map((stat, i) => (
+                <div className="stat-card" key={i}>
+                  <h3 className="stat-title">{stat.title}</h3>
+                  <p className="stat-subtitle">{stat.subtitle}</p>
+                  <div className="stat-metric">
+                    <span className="down-arrow">↓</span>
+                    <span className="stat-value">{stat.value}</span>
+                  </div>
+                  <p className="stat-note">{stat.note}</p>
+                </div>
+              ))}
+          </div>
             <button
             className="quiz-btn get-started-btn"
             onClick={() => window.open("https://form.jotform.com/250676778229169", "_blank")}
@@ -159,7 +135,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
       {/* Section 2 - Our Servces */}
       <section id="services" className="services-section">
-        <h2 className="services-title">Our Services</h2>
+        <h2 className="services-title">Our Approach</h2>
         <div className="services-grid">
           {[
             {
@@ -194,7 +170,6 @@ export const HomepageDesktop = (): React.JSX.Element => {
             },
           ].map((service, index) => (
             <div className="service-box" key={index}>
-              <div className="service-number">{String(index + 1).padStart(2, "0")}</div>
               <div className="service-icon">
                 <img src={`/img/${service.icon}`} alt={`Service ${index + 1}`} />
               </div>
@@ -204,6 +179,10 @@ export const HomepageDesktop = (): React.JSX.Element => {
               </div>
             </div>
           ))}
+              <a className="learn-more-link" href="/our-approach">
+                Learn More →
+              </a>
+
         </div>
         <div className="services-cta-wrapper">
           {/* <button className="services-cta">See All Services →</button> */}
@@ -236,6 +215,9 @@ export const HomepageDesktop = (): React.JSX.Element => {
                 <div className="journey-text">{step}</div>
               </div>
             ))}
+              <a className="learn-more-link" href="/how-we-work">
+                Learn More →
+              </a>
           </div>
           <div className="journey-image">
             <img src="/img/thymos-happy-woman-journey.png" alt="Happy Woman Journey" />
@@ -311,11 +293,9 @@ export const HomepageDesktop = (): React.JSX.Element => {
     Get Started
   </button>
 </section>      
-
-{/* Footer */}
-      <footer className="footer">
-        <p>&copy; 2025 Thymos Health. All rights reserved.</p>
-      </footer>
+<Footer />
     </div>
   );
 };
+
+export default HomepageDesktop;

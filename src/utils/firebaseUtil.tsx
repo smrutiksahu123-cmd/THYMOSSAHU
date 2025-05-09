@@ -1,11 +1,18 @@
 import { initializeApp } from "firebase/app";
-import { 
-  getAuth, 
-  signInWithEmailAndPassword, 
-//   createUserWithEmailAndPassword, 
-  onAuthStateChanged, 
-  signOut, 
-  User 
+import { sendEmailVerification } from "firebase/auth";
+
+import {
+  getAuth,
+  signInWithEmailAndPassword,
+  createUserWithEmailAndPassword,
+  onAuthStateChanged,
+  signOut,
+  sendPasswordResetEmail,
+  updateProfile,
+  setPersistence,
+  browserLocalPersistence,
+  browserSessionPersistence,
+  User
 } from "firebase/auth";
 
 // Firebase configuration
@@ -23,19 +30,48 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
 // Function to sign in a user
-export const signIn = async (email: string, password: string): Promise<User> => {
+export const signIn = async (
+  email: string,
+  password: string,
+  rememberMe: boolean
+): Promise<User> => {
   try {
+    await setPersistence(auth, rememberMe ? browserLocalPersistence : browserSessionPersistence);
     const userCredential = await signInWithEmailAndPassword(auth, email, password);
     const user = userCredential.user;
-    console.log("User signed in:", user);
+
+    if (!user.emailVerified) {
+      throw new Error("Please verify your email before signing in.");
+    }
+
     localStorage.setItem("authToken", await user.getIdToken());
     return user;
   } catch (error: unknown) {
-    if (error instanceof Error) {
-      console.error("Login failed:", error.message);
-      throw new Error(error.message);
-    }
+    if (error instanceof Error) throw new Error(error.message);
     throw new Error("An unknown error occurred during sign-in.");
+  }
+};
+
+// Function to sign up a user and send verification email
+export const signUp = async (
+  email: string,
+  password: string,
+  firstName: string,
+  lastName: string
+): Promise<User> => {
+  try {
+    const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+    const user = userCredential.user;
+
+    await updateProfile(user, {
+      displayName: `${firstName} ${lastName}`,
+    });
+
+    await sendEmailVerification(user);
+    return user;
+  } catch (error: unknown) {
+    if (error instanceof Error) throw new Error(error.message);
+    throw new Error("An unknown error occurred during sign-up.");
   }
 };
 
@@ -44,17 +80,23 @@ export const signOutUser = async (): Promise<void> => {
   try {
     await signOut(auth);
     localStorage.removeItem("authToken");
-    console.log("User signed out successfully.");
   } catch (error: unknown) {
-    if (error instanceof Error) {
-      console.error("Sign out failed:", error.message);
-      throw new Error(error.message);
-    }
+    if (error instanceof Error) throw new Error(error.message);
     throw new Error("An unknown error occurred during sign-out.");
   }
 };
 
-// Function to listen for authentication state changes
+// Auth state listener
 export const onAuthStateChangedListener = (callback: (user: User | null) => void) => {
   return onAuthStateChanged(auth, callback);
+};
+
+// Password reset function
+export const resetPassword = async (email: string): Promise<void> => {
+  try {
+    await sendPasswordResetEmail(auth, email);
+  } catch (error: unknown) {
+    if (error instanceof Error) throw new Error(error.message);
+    throw new Error("An unknown error occurred while sending reset email.");
+  }
 };

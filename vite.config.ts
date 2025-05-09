@@ -3,6 +3,6 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  base: './', //Relative paths for assets
+  base: '/', // ✅ Absolute path ensures all routes load assets correctly
   plugins: [react(), tailwindcss()],
 });

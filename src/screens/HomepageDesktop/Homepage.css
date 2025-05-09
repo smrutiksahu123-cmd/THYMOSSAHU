@@ -14,119 +14,6 @@ body, html {
   overflow-x: hidden;
 }
 
-/* Nav Layout */
-.nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 24px 40px;
-  background: #fff;
-  border-bottom: 1px solid #ddd;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  font-weight: bold;
-  font-size: 20px;
-  color: #1a1a1a;
-  white-space: nowrap;
-  gap: 8px; /* spacing between icon and text */
-  padding-left: 8px; /* ✅ add more left margin on mobile */
-  text-decoration: none;
-  color:inherit
-}
-
-.logo-icon {
-  height: 60px;
-  width: auto;
-  margin-right: 2px;
-}
-
-.logo-text {
-  font-family: 'Montserrat', sans-serif;
-}
-
-.nav-left {
-  display: flex;
-  gap: 24px;
-}
-
-.nav-right {
-  display: flex;
-  align-items: center; /* ✅ aligns Sign In vertically */
-  gap: 16px;
-  height: 100%; /* optional: ensures full height alignment */
-}
-
-.nav-right a {
-  display: flex;
-  align-items: center; /* ✅ make "Sign In" align like the button */
-  height: 100%;
-}
-
-.nav-left a,
-.nav-right a {
-  text-decoration: none;
-  color: #333;
-}
-
-/* Quiz Button */
-.quiz-btn {
-  padding: 8px 16px;
-  background: #ea6047;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-}
-
-/* Hamburger Icon */
-.hamburger {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 5px;
-  cursor: pointer;
-  width: 30px;
-  height: 24px;
-}
-
-.hamburger span {
-  width: 24px;
-  height: 3px;
-  background: #333;
-  border-radius: 2px;
-}
-
-.close-icon {
-  font-size: 28px;
-  font-weight: bold;
-  cursor: pointer;
-  padding: 10px;
-  line-height: 1;
-}
-
-/* Hide hamburger on desktop */
-.hamburger,
-.close-icon {
-  display: none;
-}
-
-/* Mobile Nav */
-.mobile-nav {
-  display: none;
-  flex-direction: column;
-  gap: 12px;
-  margin-top: 12px;
-}
-
-.mobile-nav.open {
-  display: flex;
-}
 
 /* Hero Section */
 .hero {
@@ -376,6 +263,79 @@ body, html {
     width: 18px;
     height: 18px;
   }
+
+  .stats-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+  }
+  
+  .stat-card {
+    background: #d1d1cc;
+    border-radius: 16px;
+    padding: 24px;
+    flex: 1 1 calc(33.333% - 20px);
+    min-width: 300px;
+    max-width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    text-align: left;
+  }
+  
+  .stat-card:hover {
+    transform: scale(1.08);
+  }
+  .stat-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 4px;
+  }
+  
+  .stat-subtitle {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 16px;
+  }
+  
+  .stat-metric {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #a63f2d;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .down-arrow {
+    color: #3aaf3c;
+    font-size: 1.8rem;
+    transform: translateY(-2px);
+  }
+  
+  .stat-note {
+    font-size: 0.95rem;
+    color: #555;
+  }
+ 
+
+  
+  .learn-more-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.95rem;
+  color: #ea6047;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.learn-more-link:hover {
+  color: #c14930;
+}
+
 
   .services-section {
     padding: 60px 40px;
@@ -755,6 +715,14 @@ body, html {
   .journey-section {
     flex-direction: column;
     align-items: center;
+  }
+
+  .stats-cards {
+    flex-direction: column;
+  }
+
+  .stat-card {
+    flex: 1 1 100%;
   }
 }
 

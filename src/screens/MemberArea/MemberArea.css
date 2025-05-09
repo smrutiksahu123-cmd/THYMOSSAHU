@@ -1,259 +1,183 @@
-/* Fullscreen background & container adjustments */
-.member-area {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  width: 100%;
-  overflow: hidden;
-}
-
-.member-area .homepage-desktop {
-  align-items: flex-start;
-  background-color: var(--osler-graywhite);
-  border-radius: 64px;
-  display: inline-flex;
-  gap: 20px;
-  position: relative;
-}
-
-.member-area .overlap {
-  height: auto;
-  left: 24px;
-  position: relative;
-  width: 1416px;
-}
-
-/* .member-area .BG {
-  height: 1000px;
-  left: 175px;
-  object-fit: cover;
-  position: absolute;
-  top: 0;
-  width: 1241px;
-} */
-
-.member-area .top-nav-new-black-instance {
-  left: 24px !important;
-  position: absolute !important;
-  display: block;
-  top: 24px !important;
-  z-index: 1;
-}
-
-.member-area .icon-instance-node {
-  height: 24px !important;
-  left: 20px !important;
-  position: absolute !important;
-  top: 20px !important;
-  width: 24px !important;
-}
-
-/* Reversing Autoimmunity section */
-.member-area .frame-wrapper {
-  align-items: flex-start;
-  display: inline-flex;
-  flex-direction: column;
-  gap: 40px;
-  left: 117px;
-  position: absolute;
-  top: 314px;
-}
-
-.member-area .frame-28 {
-  align-items: flex-start;
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  width: 458px;
-}
-
-.member-area .frame-29 {
-  align-items: center;
-  display: flex;
-  gap: 10px;
-  justify-content: center;
-  width: 100%;
-}
-
-.member-area .where-AI-meets-wrapper {
-  align-items: center;
-  display: flex;
-  flex: 1;
-  gap: 10px;
-  justify-content: center;
-}
-
-.member-area .where-AI-meets {
-  color: var(--osler-gray80);
-  font-family: var(--heading-xl-extrabold-font-family);
-  font-size: var(--heading-xl-extrabold-font-size);
-  font-style: var(--heading-xl-extrabold-font-style);
-  font-weight: var(--heading-xl-extrabold-font-weight);
-  height: 272px;
-  letter-spacing: var(--heading-xl-extrabold-letter-spacing);
-  line-height: var(--heading-xl-extrabold-line-height);
-  margin-top: -1px;
-  width: 458px;
-}
-
-/* Sign In container */
-.member-area .container {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  left: 50%;
-  position: absolute;
-  top: 10vh;
-  width: 40%;
-  transform: translateX(-10%);
-}
-
-.member-area .content-10,
-.member-area .frame-30 {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-}
-
-.member-area .sign-in-to {
-  color: var(--osler-graywhite);
-  font-family: var(--heading-md-extrabold-font-family);
-  font-size: var(--heading-md-extrabold-font-size);
-  font-style: var(--heading-md-extrabold-font-style);
-  font-weight: var(--heading-md-extrabold-font-weight);
-  letter-spacing: var(--heading-md-extrabold-letter-spacing);
-  line-height: var(--heading-md-extrabold-line-height);
-  text-align: center;
-}
-
-/* Email & Password */
-.member-area .content-11,
-.member-area .frame-31,
-.member-area .input-container {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
-  width: 100%;
-  align-items: center;
-}
-
-.member-area .input-text {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  width: 100%;
-  max-width: 400px;
-}
-
-.member-area .input-box {
-  display: flex;
-  align-items: center;
-  width: 100%;
-  padding: 10px;
-  border: 2px solid #ccc;
-  border-radius: 8px;
-  background-color: #fff;
-}
-
-.member-area .input-field {
-  border: none;
-  outline: none;
-  flex-grow: 1;
-  font-size: 16px;
-  color: black;
-  width: 100%;
-  user-select: all;
-}
-
-.member-area .icon {
-  margin-right: 10px;
-}
-
-/* Sign In button */
-.member-area .button-container {
-  display: flex;
-  justify-content: center;
-  width: 100%;
-}
-
-.member-area .sign-in-button {
-  width: 180px;
-  height: 60px;
-  font-size: 18px;
-  margin-top: 20px;
-  background-color: #84CC16;
-  color: white;
-  font-weight: bold;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-/* Sign Out Button */
-.member-area .sign-out-button {
-  width: 180px;
-  height: 60px;
-  font-size: 18px;
-  background-color: var(--remote-red70);
-  color: white;
-  font-weight: bold;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: absolute;
-  top: 28px;
-  left: 1125px;
-  z-index: 1;
-}
-
-/* Forgot Password */
-.member-area .forgot-password {
-  text-align: right;
-  color: #84CC16;
-  cursor: pointer;
-  font-size: 14px;
-  margin-top: 10px;
-}
-
-/* Sign Up Link */
-.member-area .sign-up-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  margin-top: 16px;
-  font-size: 14px;
-}
-
-.member-area .sign-up-link {
-  color: #84CC16;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.iframe-wrapper {
-  position: relative;
-  width: 100%;
-  min-width: 600px;
-  height: 100vh;
-  min-height: 2000px;
-  overflow-y: scroll;
-  background-color: white;
-  margin-top: 100px;
-}
-
-#react-app-frame {
-  width: 100%;
-  height:auto;
+body, html {
+    background-color: white !important;
+  }
   
-  border: none;
-  background-color: white;
-  position: relative;
-  margin-top: 100px;
-
+  .member-page {
+    background-color: white;
+  }
+  
+  
+input:focus {
+outline: none;
+border: 2px solid #ea6047;
+background-color: #ffffff;
+transition: border 0.3s ease, background-color 0.3s ease;
 }
+    
+
+button {
+    user-select: none;
+    -webkit-user-select: none; /* for Safari */
+  }
+
+.member-page {
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  .member-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    min-height: 100vh;
+  }
+
+  .member-frame-wrapper {
+    width: 80vw;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+    background-color: white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    border-radius: 16px;
+    padding: 20px;
+    overflow: hidden;
+  }
+  .member-frame-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+  }
+
+  iframe#iframe-app {
+    min-height: 100vh !important;
+  }
+  
+  .sign-out-btn {
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #ea6047;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+
+  .sign-out-btn:hover {
+    background-color: #d44c2e;
+    transform: scale(1.05);
+  }
+  
+  .form-container {
+    background-color: #f9f9f9;
+    border-radius: 24px;
+    padding: 50px 40px;
+    max-width: 480px;
+    width: 100%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .form-container h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 32px;
+  }
+  
+  .auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .auth-form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    width: 100%;
+  }
+
+  .auth-form input:hover {
+    border: 1px solid #ea6047;
+  }
+
+  .auth-btn {
+    margin-top: 20px;
+    width: 100%;
+  }
+
+  .auth-btn:hover {
+    background-color: #d44c2e;
+    transform: scale(1.02);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+
+  .options-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+  }
+  
+  .remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .remember-me input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+    cursor: pointer;
+  }
+  
+  .forgot-password {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #777;
+    text-align: right;
+    cursor: pointer;
+  }
+  
+  .auth-toggle {
+    margin-top: 24px;
+    font-size: 14px;
+  }
+  
+  .link-toggle {
+    background: none;
+    color: #ea6047;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  /* Responsive */
+  @media (max-width: 480px) {
+    .form-container {
+      padding: 32px 20px;
+    }
+    
+    .options-row {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      margin-top: 8px;
+    }
+  
+    .forgot-password {
+      text-align: left;
+      margin-top: 8px;
+    }
+  }
+  

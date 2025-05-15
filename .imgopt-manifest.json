@@ -1,0 +1,506 @@
+{
+  "cardiologist-diagnosis-patient.png": {
+    "originalSize": 13501343,
+    "originalDims": "4096x2296",
+    "optimized": {
+      "webp": {
+        "path": "public/img/cardiologist-diagnosis-patient.webp",
+        "size": 184270,
+        "dims": "1600x897",
+        "date": "2025-05-13T00:39:19.276Z"
+      },
+      "avif": {
+        "path": "public/img/cardiologist-diagnosis-patient.avif",
+        "size": 367783,
+        "dims": "1600x897",
+        "date": "2025-05-13T00:39:21.560Z"
+      }
+    }
+  },
+  "frame-4.png": {
+    "originalSize": 27797,
+    "originalDims": "491x595",
+    "optimized": {
+      "webp": {
+        "path": "public/img/frame-4.webp",
+        "size": 6142,
+        "dims": "491x595",
+        "date": "2025-05-13T00:39:21.608Z"
+      },
+      "avif": {
+        "path": "public/img/frame-4.avif",
+        "size": 10202,
+        "dims": "491x595",
+        "date": "2025-05-13T00:39:21.801Z"
+      }
+    }
+  },
+  "hero-image-patient-doc.png": {
+    "originalSize": 2022959,
+    "originalDims": "1536x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/hero-image-patient-doc.webp",
+        "size": 52262,
+        "dims": "1536x1024",
+        "date": "2025-05-13T00:39:21.960Z"
+      },
+      "avif": {
+        "path": "public/img/hero-image-patient-doc.avif",
+        "size": 58493,
+        "dims": "1536x1024",
+        "date": "2025-05-13T00:39:22.806Z"
+      }
+    }
+  },
+  "howitworks-data-analysis.png": {
+    "originalSize": 2199589,
+    "originalDims": "1536x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/howitworks-data-analysis.webp",
+        "size": 78658,
+        "dims": "1536x1024",
+        "date": "2025-05-13T00:39:22.971Z"
+      },
+      "avif": {
+        "path": "public/img/howitworks-data-analysis.avif",
+        "size": 93202,
+        "dims": "1536x1024",
+        "date": "2025-05-13T00:39:24.117Z"
+      }
+    }
+  },
+  "journey-step-1.png": {
+    "originalSize": 1890472,
+    "originalDims": "1024x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/journey-step-1.webp",
+        "size": 94978,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:24.249Z"
+      },
+      "avif": {
+        "path": "public/img/journey-step-1.avif",
+        "size": 140700,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:25.414Z"
+      }
+    }
+  },
+  "journey-step-2.png": {
+    "originalSize": 1382089,
+    "originalDims": "1024x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/journey-step-2.webp",
+        "size": 33544,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:25.531Z"
+      },
+      "avif": {
+        "path": "public/img/journey-step-2.avif",
+        "size": 35472,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:26.170Z"
+      }
+    }
+  },
+  "journey-step-3.png": {
+    "originalSize": 1334937,
+    "originalDims": "1024x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/journey-step-3.webp",
+        "size": 28842,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:26.287Z"
+      },
+      "avif": {
+        "path": "public/img/journey-step-3.avif",
+        "size": 31366,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:26.994Z"
+      }
+    }
+  },
+  "journey-step-4.png": {
+    "originalSize": 1746445,
+    "originalDims": "1024x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/journey-step-4.webp",
+        "size": 90344,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:27.128Z"
+      },
+      "avif": {
+        "path": "public/img/journey-step-4.avif",
+        "size": 137323,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:28.178Z"
+      }
+    }
+  },
+  "journey-step-5.png": {
+    "originalSize": 1877873,
+    "originalDims": "1024x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/journey-step-5.webp",
+        "size": 127374,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:28.353Z"
+      },
+      "avif": {
+        "path": "public/img/journey-step-5.avif",
+        "size": 207325,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:29.839Z"
+      }
+    }
+  },
+  "thymos-aboutus-abhi.jpg": {
+    "originalSize": 5580586,
+    "originalDims": "2318x2897",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-aboutus-abhi.webp",
+        "size": 497674,
+        "dims": "1600x2000",
+        "date": "2025-05-13T00:39:30.606Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-aboutus-abhi.avif",
+        "size": 750576,
+        "dims": "1600x2000",
+        "date": "2025-05-13T00:39:34.641Z"
+      }
+    }
+  },
+  "thymos-aboutus-nilesh.png": {
+    "originalSize": 237598,
+    "originalDims": "378x384",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-aboutus-nilesh.webp",
+        "size": 9344,
+        "dims": "378x384",
+        "date": "2025-05-13T00:39:34.679Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-aboutus-nilesh.avif",
+        "size": 13545,
+        "dims": "378x384",
+        "date": "2025-05-13T00:39:34.898Z"
+      }
+    }
+  },
+  "thymos-aboutus-payal1.jpg": {
+    "originalSize": 871887,
+    "originalDims": "2500x3750",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-aboutus-payal1.webp",
+        "size": 165928,
+        "dims": "1600x2400",
+        "date": "2025-05-13T00:39:36.144Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-aboutus-payal1.avif",
+        "size": 249791,
+        "dims": "1600x2400",
+        "date": "2025-05-13T00:39:40.509Z"
+      }
+    }
+  },
+  "thymos-background-collage.png": {
+    "originalSize": 4389160,
+    "originalDims": "2468x1000",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-background-collage.webp",
+        "size": 149382,
+        "dims": "1600x648",
+        "date": "2025-05-13T00:39:40.955Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-background-collage.avif",
+        "size": 183396,
+        "dims": "1600x648",
+        "date": "2025-05-13T00:39:42.774Z"
+      }
+    }
+  },
+  "thymos-green-checkmark.png": {
+    "originalSize": 20631,
+    "originalDims": "512x512",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-green-checkmark.webp",
+        "size": 7248,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:42.832Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-green-checkmark.avif",
+        "size": 8888,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:43.005Z"
+      }
+    }
+  },
+  "thymos-happy-runner.png": {
+    "originalSize": 2574716,
+    "originalDims": "1024x1536",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-happy-runner.webp",
+        "size": 107074,
+        "dims": "1024x1536",
+        "date": "2025-05-13T00:39:43.526Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-happy-runner.avif",
+        "size": 165722,
+        "dims": "1024x1536",
+        "date": "2025-05-13T00:39:45.713Z"
+      }
+    }
+  },
+  "thymos-happy-woman-journey.png": {
+    "originalSize": 2667712,
+    "originalDims": "1024x1536",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-happy-woman-journey.webp",
+        "size": 147474,
+        "dims": "1024x1536",
+        "date": "2025-05-13T00:39:46.059Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-happy-woman-journey.avif",
+        "size": 189463,
+        "dims": "1024x1536",
+        "date": "2025-05-13T00:39:48.100Z"
+      }
+    }
+  },
+  "thymos-howwework-testimonial.png": {
+    "originalSize": 1942992,
+    "originalDims": "1024x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-howwework-testimonial.webp",
+        "size": 127896,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:48.284Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-howwework-testimonial.avif",
+        "size": 180632,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:49.749Z"
+      }
+    }
+  },
+  "thymos-indian-male-doctor.png": {
+    "originalSize": 2105694,
+    "originalDims": "1536x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-indian-male-doctor.webp",
+        "size": 62458,
+        "dims": "1536x1024",
+        "date": "2025-05-13T00:39:49.980Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-indian-male-doctor.avif",
+        "size": 86665,
+        "dims": "1536x1024",
+        "date": "2025-05-13T00:39:52.180Z"
+      }
+    }
+  },
+  "thymos-journey-footprint.png": {
+    "originalSize": 40940,
+    "originalDims": "512x512",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-journey-footprint.webp",
+        "size": 14790,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:52.246Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-journey-footprint.avif",
+        "size": 12526,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:52.439Z"
+      }
+    }
+  },
+  "thymos-logo-flames.png": {
+    "originalSize": 269117,
+    "originalDims": "1024x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-logo-flames.webp",
+        "size": 45828,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:52.607Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-logo-flames.avif",
+        "size": 26526,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:53.116Z"
+      }
+    }
+  },
+  "thymos-ourapproach-testimonial.png": {
+    "originalSize": 1946148,
+    "originalDims": "1024x1024",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-ourapproach-testimonial.webp",
+        "size": 125870,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:53.305Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-ourapproach-testimonial.avif",
+        "size": 183043,
+        "dims": "1024x1024",
+        "date": "2025-05-13T00:39:55.189Z"
+      }
+    }
+  },
+  "thymos-services-icon-1.png": {
+    "originalSize": 46132,
+    "originalDims": "512x512",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-services-icon-1.webp",
+        "size": 15748,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:55.252Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-services-icon-1.avif",
+        "size": 15797,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:55.558Z"
+      }
+    }
+  },
+  "thymos-services-icon-2.png": {
+    "originalSize": 33925,
+    "originalDims": "512x512",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-services-icon-2.webp",
+        "size": 15114,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:55.629Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-services-icon-2.avif",
+        "size": 19135,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:55.911Z"
+      }
+    }
+  },
+  "thymos-services-icon-3.png": {
+    "originalSize": 39455,
+    "originalDims": "512x512",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-services-icon-3.webp",
+        "size": 15324,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:55.980Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-services-icon-3.avif",
+        "size": 15290,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:56.333Z"
+      }
+    }
+  },
+  "thymos-services-icon-4.png": {
+    "originalSize": 61441,
+    "originalDims": "512x512",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-services-icon-4.webp",
+        "size": 15982,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:56.393Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-services-icon-4.avif",
+        "size": 19000,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:56.681Z"
+      }
+    }
+  },
+  "thymos-services-icon-5.png": {
+    "originalSize": 55373,
+    "originalDims": "512x512",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-services-icon-5.webp",
+        "size": 14904,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:56.739Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-services-icon-5.avif",
+        "size": 14848,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:57.058Z"
+      }
+    }
+  },
+  "thymos-services-icon-6.png": {
+    "originalSize": 28091,
+    "originalDims": "512x512",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-services-icon-6.webp",
+        "size": 8558,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:57.107Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-services-icon-6.avif",
+        "size": 8162,
+        "dims": "512x512",
+        "date": "2025-05-13T00:39:57.354Z"
+      }
+    }
+  },
+  "thymos-white-female-doctor-4.png": {
+    "originalSize": 2683697,
+    "originalDims": "1024x1536",
+    "optimized": {
+      "webp": {
+        "path": "public/img/thymos-white-female-doctor-4.webp",
+        "size": 241222,
+        "dims": "1024x1536",
+        "date": "2025-05-13T00:39:58.005Z"
+      },
+      "avif": {
+        "path": "public/img/thymos-white-female-doctor-4.avif",
+        "size": 108455,
+        "dims": "1024x1536",
+        "date": "2025-05-13T00:39:59.764Z"
+      }
+    }
+  }
+}

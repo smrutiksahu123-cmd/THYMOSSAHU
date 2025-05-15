@@ -1,1 +1,0 @@
-export { SolidDownload } from "./SolidDownload";

@@ -11,11 +11,15 @@ export const OurApproach = (): React.JSX.Element => {
       {/* Hero Section */}
       <section className="hero-section">
         <div className="hero-mask">
-          <img
+          <picture>
+        <source srcSet="/img/thymos-background-collage.avif" type="image/avif" />
+        <source srcSet="/img/thymos-background-collage.webp" type="image/webp" />
+        <img
             src="/img/thymos-background-collage.png"
             alt="Collage of faces"
             className="hero-background"
           />
+      </picture>
           <div className="hero-overlay">
             <h1 className="hero-title">Proven Results</h1>
           </div>
@@ -116,11 +120,15 @@ export const OurApproach = (): React.JSX.Element => {
       <section className="image-testimonial-section">
         <div className="image-testimonial-container">
           <div className="testimonial-image-wrapper">
-            <img
+            <picture>
+        <source srcSet="/img/thymos-ourapproach-testimonial.avif" type="image/avif" />
+        <source srcSet="/img/thymos-ourapproach-testimonial.webp" type="image/webp" />
+        <img
               src="/img/thymos-ourapproach-testimonial.png"
               alt="Testimonial from Linda"
               className="testimonial-image"
             />
+      </picture>
           </div>
           <div className="testimonial-quote-wrapper">
             <div className="quote-mark">“</div>

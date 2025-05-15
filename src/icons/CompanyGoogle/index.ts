@@ -1,1 +1,0 @@
-export { CompanyGoogle } from "./CompanyGoogle";

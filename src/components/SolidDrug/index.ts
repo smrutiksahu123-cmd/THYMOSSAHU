@@ -1,1 +1,0 @@
-export { SolidDrug } from "./SolidDrug";

@@ -1,1 +1,0 @@
-export { HomeHealthMetrics } from "./HomeHealthMetrics";

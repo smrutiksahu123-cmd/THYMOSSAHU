@@ -1,1 +1,0 @@
-export { SolidEmail } from "./SolidEmail";

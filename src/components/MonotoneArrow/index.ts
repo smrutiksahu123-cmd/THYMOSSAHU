@@ -1,1 +1,0 @@
-export { MonotoneArrow } from "./MonotoneArrow";

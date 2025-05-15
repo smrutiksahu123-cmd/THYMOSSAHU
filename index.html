@@ -1,13 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
+    <link rel="preload" as="font" href="/fonts/montserrat/montserrat-v29-latin-500.woff2" type="font/woff2" crossorigin="anonymous">
+    <meta name="description" content="Root-cause autoimmune care with expert clinicians. Reversal-focused, virtual & data-driven.">    <meta charset="utf-8" />
+    <link rel="canonical" href="https://thymoshealth.com/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thymos Health</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+    <!-- Preload font stylesheet -->
+    <!-- <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" onload="this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap">
+    </noscript>
+
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;1,400;1,500&display=swap" onload="this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;1,400;1,500&display=swap">
+    </noscript>     -->
     <link rel="icon" type="image/png" href="/img/favicon3.png" />
+    <link rel="preload" as="image" href="/img/hero-image-patient-doc.avif" type="image/avif" />
     <style>
       @import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
       * {
@@ -29,6 +39,81 @@
       }
     </style>
     <link href="styleguide.css" rel="stylesheet" />
+    <style>
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 40px 40px;
+        gap: 60px;
+        background: #fff;
+      }
+    
+      .hero-text {
+        flex: 1;
+      }
+    
+      .hero-text h1 {
+        font-size: 3rem;
+        font-weight: 800;
+        line-height: 1.2;
+        margin-bottom: 24px;
+        color: #212121;
+      }
+    
+      .hero-subtext {
+        font-size: 1.6rem;
+        font-weight: 500;
+        font-style: italic;
+        color: #444;
+        margin-bottom: 16px;
+      }
+    
+      .hero-text p {
+        font-size: 1.6rem;
+        font-weight: 500;
+        max-width: 640px;
+        color: #444;
+      }
+    
+      .hero-image-wrapper {
+        flex: 1;
+        display: flex;
+        justify-content: flex-end;
+      }
+    
+      .hero-image {
+        max-width: 100%;
+        height: auto;
+        border-radius: 20px;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+        object-fit: cover;
+      }
+    
+      .get-started-btn {
+        margin-top: 16px;
+      }
+    </style>    
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "Thymos Health",
+        "url": "https://thymoshealth.com",
+        "logo": "https://thymoshealth.com/img/favicon3.png",
+        "description": "Specialty virtual autoimmune care focused on root cause reversal.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "US"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Customer Support",
+          "email": "support@thymoshealth.com"
+        }
+      }
+      </script>
+  
   </head>
   <body>
     <div id="app"></div>

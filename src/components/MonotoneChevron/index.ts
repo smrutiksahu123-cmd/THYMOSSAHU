@@ -1,1 +1,0 @@
-export { MonotoneChevron } from "./MonotoneChevron";

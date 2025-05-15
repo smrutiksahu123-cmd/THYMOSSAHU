@@ -192,6 +192,7 @@
     max-width: 1200px;
     margin: 0 auto;
   }
+
   
   .leader-profile {
     background: #f9f9f9;
@@ -202,6 +203,13 @@
     max-width: 360px;
     text-align: center;
   }
+
+  .leader-profile:hover {
+    background-color: #d8fcd8; /* light green */
+    transform: scale(1.15);
+    border-color: #b0e6b0;
+  }
+  
   
   .leader-profile img {
     width: 120px;

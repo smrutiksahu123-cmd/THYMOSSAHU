@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thymoshealth.com/sitemap.xml

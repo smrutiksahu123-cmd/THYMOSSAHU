@@ -1,0 +1,2 @@
+find public/img -type f -iname "*.webp" -mtime -1 -delete
+find public/img -type f -iname "*.avif" -mtime -1 -delete

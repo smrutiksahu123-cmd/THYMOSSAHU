@@ -1,1 +1,0 @@
-export { SolidCheck } from "./SolidCheck";

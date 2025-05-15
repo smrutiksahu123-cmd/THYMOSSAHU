@@ -1,1 +1,0 @@
-export { SolidLightBulb } from "./SolidLightBulb";

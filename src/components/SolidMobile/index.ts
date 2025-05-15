@@ -1,1 +1,0 @@
-export { SolidMobile } from "./SolidMobile";

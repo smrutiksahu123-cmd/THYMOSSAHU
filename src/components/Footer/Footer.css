@@ -7,6 +7,10 @@
 
 .footer-nav {
   margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
 }
 
 .footer-link {
@@ -17,4 +21,9 @@
 
 .footer-link:hover {
   text-decoration: underline;
+}
+
+.footer-separator {
+  color: #aaa;
+  font-weight: 400;
 }

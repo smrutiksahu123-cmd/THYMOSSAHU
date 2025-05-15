@@ -1,1 +1,0 @@
-export { CompanyKult } from "./CompanyKult";

@@ -1,1 +1,0 @@
-export { CompanyTelegram } from "./CompanyTelegram";

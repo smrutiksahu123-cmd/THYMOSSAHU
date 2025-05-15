@@ -1,1 +1,0 @@
-export { Monotone } from "./Monotone";

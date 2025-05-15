@@ -1,1 +1,0 @@
-export { SolidArrowRight } from "./SolidArrowRight";

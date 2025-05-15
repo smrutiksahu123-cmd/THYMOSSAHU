@@ -1,1 +1,0 @@
-export { CompanyPinterest } from "./CompanyPinterest";

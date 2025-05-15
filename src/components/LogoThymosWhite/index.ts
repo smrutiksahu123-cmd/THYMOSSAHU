@@ -1,1 +1,0 @@
-export { LogoThymosWhite } from "./LogoThymosWhite";

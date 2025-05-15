@@ -84,7 +84,11 @@ export const AboutUs = (): React.JSX.Element => {
 
       <section className="founder-section">
         <div className="founder-image">
-          <img src="/img/thymos-aboutus-payal1.jpg" alt="Dr. Payal Bhandari" />
+          <picture>
+        <source srcSet="/img/thymos-aboutus-payal1.avif" type="image/avif" />
+        <source srcSet="/img/thymos-aboutus-payal1.webp" type="image/webp" />
+        <img src="/img/thymos-aboutus-payal1.jpg" alt="Dr. Payal Bhandari" />
+      </picture>
         </div>
         <div className="founder-text">
           <h2>Dr. Payal Bhandari, MD</h2>
@@ -147,7 +151,11 @@ export const AboutUs = (): React.JSX.Element => {
         <h2>Our Leadership</h2>
         <div className="leaders-grid">
           <div className="leader-profile">
-            <img src="/img/thymos-aboutus-payal1.jpg" alt="Dr. Payal Bhandari" />
+            <picture>
+        <source srcSet="/img/thymos-aboutus-payal1.avif" type="image/avif" />
+        <source srcSet="/img/thymos-aboutus-payal1.webp" type="image/webp" />
+        <img src="/img/thymos-aboutus-payal1.jpg" alt="Dr. Payal Bhandari" />
+      </picture>
             <h3>Dr. Payal Bhandari, MD</h3>
             <p>Co-Founder, CEO</p>
             <ul>
@@ -158,7 +166,11 @@ export const AboutUs = (): React.JSX.Element => {
             </ul>
           </div>
           <div className="leader-profile">
-            <img src="/img/thymos-aboutus-abhi.jpg" alt="Abhi Jha" />
+            <picture>
+        <source srcSet="/img/thymos-aboutus-abhi.avif" type="image/avif" />
+        <source srcSet="/img/thymos-aboutus-abhi.webp" type="image/webp" />
+        <img src="/img/thymos-aboutus-abhi.jpg" alt="Abhi Jha" />
+      </picture>
             <h3>Abhi Jha</h3>
             <p>Co-Founder, CTO</p>
             <ul>
@@ -169,7 +181,11 @@ export const AboutUs = (): React.JSX.Element => {
             </ul>
           </div>
           <div className="leader-profile">
-            <img src="/img/thymos-aboutus-nilesh.png" alt="Nilesh Bhandari" />
+            <picture>
+        <source srcSet="/img/thymos-aboutus-nilesh.avif" type="image/avif" />
+        <source srcSet="/img/thymos-aboutus-nilesh.webp" type="image/webp" />
+        <img src="/img/thymos-aboutus-nilesh.png" alt="Nilesh Bhandari" />
+      </picture>
             <h3>Nilesh Bhandari</h3>
             <p>Co-Founder, COO</p>
             <ul>

@@ -9,7 +9,7 @@ import {
 } from "../../utils/firebaseUtil";
 import "./MemberArea.css";
 
-export const MemberArea = (): React.JSX.Element => {
+const MemberArea = (): React.JSX.Element => {
   const [isSignUp, setIsSignUp] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -199,3 +199,5 @@ export const MemberArea = (): React.JSX.Element => {
     </div>
   );
 };
+
+export default MemberArea;

@@ -1,1 +1,0 @@
-export { HomepageBenefits } from "./HomepageBenefits";

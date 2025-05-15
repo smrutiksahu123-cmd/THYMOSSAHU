@@ -1,1 +1,0 @@
-export { SolidMenu } from "./SolidMenu";

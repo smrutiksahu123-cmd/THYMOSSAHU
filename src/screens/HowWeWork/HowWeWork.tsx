@@ -96,11 +96,15 @@ export const HowWeWork = (): React.JSX.Element => {
         </div>
 
         <div className="hero-image-wrapper">
-          <img
+          <picture>
+        <source srcSet="/img/howitworks-data-analysis.avif" type="image/avif" />
+        <source srcSet="/img/howitworks-data-analysis.webp" type="image/webp" />
+        <img
             src="/img/howitworks-data-analysis.png"
             alt="Data and Science"
             className="hero-image"
           />
+      </picture>
         </div>
       </header>
 
@@ -113,7 +117,11 @@ export const HowWeWork = (): React.JSX.Element => {
             <div className="step-block">
                 <div className="step-title">Step 1: Get Started</div>
                 <div className="step-row">
-                  <img className="step-image" src="/img/journey-step-1.png" alt="Step 1" />
+                  <picture>
+        <source srcSet="/img/journey-step-1.avif" type="image/avif" />
+        <source srcSet="/img/journey-step-1.webp" type="image/webp" />
+        <img className="step-image" src="/img/journey-step-1.png" alt="Step 1" />
+      </picture>
                   <div className="success-box step-text">
                     Sign up, download the app, and complete your onboarding. Inputting your health data — including medical history, current symptoms, and any relevant diagnostic data — is essential for understanding the breadth of your health issues.
                   </div>
@@ -122,7 +130,11 @@ export const HowWeWork = (): React.JSX.Element => {
             <div className="step-block">
                 <div className="step-title">Step 2: Get Labs Drawn</div>
                 <div className="step-row">
-                  <img className="step-image" src="/img/journey-step-2.png" alt="Step 2" />
+                  <picture>
+        <source srcSet="/img/journey-step-2.avif" type="image/avif" />
+        <source srcSet="/img/journey-step-2.webp" type="image/webp" />
+        <img className="step-image" src="/img/journey-step-2.png" alt="Step 2" />
+      </picture>
                   <div className="success-box step-text">
                   Appropriate labs will be ordered and assistance provided on getting the tests fulfilled at a local laboratory or have a phlebotomist come to you.  These labs are critical for Thymos Health specialists to drive to diagnoses and understand your overall health.
                   </div>
@@ -131,7 +143,11 @@ export const HowWeWork = (): React.JSX.Element => {
             <div className="step-block">
                 <div className="step-title">Step 3: Schedule First Virtual Visit</div>
                 <div className="step-row">
-                  <img className="step-image" src="/img/journey-step-3.png" alt="Step 3" />
+                  <picture>
+        <source srcSet="/img/journey-step-3.avif" type="image/avif" />
+        <source srcSet="/img/journey-step-3.webp" type="image/webp" />
+        <img className="step-image" src="/img/journey-step-3.png" alt="Step 3" />
+      </picture>
                   <div className="success-box step-text">
                   Your Thymos Health specialist analyzes hundreds of underlying causes and develops a personalized care plan based on your health goals, preferences, and unique biology and epigenetics. Your treatment includes medication management, environmental toxicology exposure, nutrition, sleep hygiene, physical activity, stress management, and much more. 
                   </div>
@@ -140,7 +156,11 @@ export const HowWeWork = (): React.JSX.Element => {
             <div className="step-block">
                 <div className="step-title">Step 4: Reduce Symptoms And Make Progress</div>
                 <div className="step-row">
-                  <img className="step-image" src="/img/journey-step-4.png" alt="Step 4" />
+                  <picture>
+        <source srcSet="/img/journey-step-4.avif" type="image/avif" />
+        <source srcSet="/img/journey-step-4.webp" type="image/webp" />
+        <img className="step-image" src="/img/journey-step-4.png" alt="Step 4" />
+      </picture>
                   <div className="success-box step-text">
                   You’ll have regular video visits and 24x7 messaging support with Thymos specialists to review progress and make treatment adjustments. Patients like you experience dramatic symptom reduction within 3 months.
                   </div>
@@ -149,7 +169,11 @@ export const HowWeWork = (): React.JSX.Element => {
             <div className="step-block">
                 <div className="step-title">Step 5: Live Your Best Life</div>
                 <div className="step-row">
-                  <img className="step-image" src="/img/journey-step-5.png" alt="Step 5" />
+                  <picture>
+        <source srcSet="/img/journey-step-5.avif" type="image/avif" />
+        <source srcSet="/img/journey-step-5.webp" type="image/webp" />
+        <img className="step-image" src="/img/journey-step-5.png" alt="Step 5" />
+      </picture>
                   <div className="success-box step-text">
                   Patients like you experience transformative health improvement backed by the data, feel confident in the continued success, enjoy more energy, and participate in activities they love. 
                   </div>
@@ -188,31 +212,59 @@ export const HowWeWork = (): React.JSX.Element => {
             </div>
             <ul className="stats-list">
               <li>
-                <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+                <picture>
+        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
+        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
+        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+      </picture>
                 Symptom reduction within weeks
               </li>
               <li>
-                <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+                <picture>
+        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
+        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
+        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+      </picture>
                 80% Symptom reduction within 3 months 
               </li>
               <li>
-                <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+                <picture>
+        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
+        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
+        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+      </picture>
                 82% Digestive issue reduction within 3 months  
               </li>
               <li>
-                <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+                <picture>
+        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
+        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
+        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+      </picture>
                 67% Inflammation reduction within 6 months  
               </li>
               <li>
-                <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+                <picture>
+        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
+        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
+        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+      </picture>
                 50% Premature cell death (apoptosis) reduction within 6 months  
               </li>
               <li>
-                <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+                <picture>
+        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
+        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
+        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+      </picture>
                 65% Neuroinflammation reduction within 1 year  
               </li>
               <li>
-                <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+                <picture>
+        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
+        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
+        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+      </picture>
                 80% Total Health Burden reduction within 1 year  
               </li>
             </ul>
@@ -238,11 +290,15 @@ export const HowWeWork = (): React.JSX.Element => {
       <section className="image-testimonial-section">
         <div className="image-testimonial-container">
           <div className="testimonial-image-wrapper">
-            <img
+            <picture>
+        <source srcSet="/img/thymos-howwework-testimonial.avif" type="image/avif" />
+        <source srcSet="/img/thymos-howwework-testimonial.webp" type="image/webp" />
+        <img
               src="/img/thymos-howwework-testimonial.png"
               alt="Testimonial from Linda"
               className="testimonial-image"
             />
+      </picture>
           </div>
           <div className="testimonial-quote-wrapper">
             <div className="quote-mark">“</div>

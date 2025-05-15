@@ -1,1 +1,0 @@
-export { CompanyDev } from "./CompanyDev";

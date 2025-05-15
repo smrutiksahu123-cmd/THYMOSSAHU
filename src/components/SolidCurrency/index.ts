@@ -1,1 +1,0 @@
-export { SolidCurrency } from "./SolidCurrency";

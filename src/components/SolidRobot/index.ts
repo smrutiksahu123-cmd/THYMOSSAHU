@@ -1,1 +1,0 @@
-export { SolidRobot } from "./SolidRobot";

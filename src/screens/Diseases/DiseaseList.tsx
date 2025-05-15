@@ -10,7 +10,7 @@ interface Disease {
   slug: string;
 }
 
-export const DiseaseList = (): React.JSX.Element => {
+const DiseaseList = (): React.JSX.Element => {
   const [searchTerm, setSearchTerm] = useState("");
   const [diseases, setDiseases] = useState<Disease[]>([]);
   const [filteredDiseases, setFilteredDiseases] = useState<Disease[]>([]);
@@ -102,3 +102,5 @@ export const DiseaseList = (): React.JSX.Element => {
     </div>
   );
 };
+
+export default DiseaseList;

@@ -1,1 +1,0 @@
-export { CompanyFigma } from "./CompanyFigma";

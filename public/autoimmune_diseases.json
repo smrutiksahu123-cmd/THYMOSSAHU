@@ -4874,5 +4874,39 @@
         "year": "2020"
       }
     ]
+  },
+  {
+    "name": "Autoimmune hypoparathyroidism",
+    "slug": "autoimmune-hypoparathyroidism",
+    "description": "A condition in which T-lymphocytes or autoantibodies attack and destroy the parathyroid glands, leading to reduced or absent levels of parathyroid hormone (PTH) and dysregulated blood calcium, phosphate, magnesium, and vitamin D levels.",
+    "image": "/img/diseases/autoimmune-hypoparathyroidism.png",
+    "details": {
+      "Common Symptoms": "Muscle cramps, tingling, seizure, irritability, confusion, anxiety, depression, irregular heart rhythm, hair loss, and brittle bones and nails.",
+      "Coexisting Diseases and Conditions": "Adrenal insufficiency, autoimmune thyroid disease, diabetes, anemia, vitiligo, cataracts, osteoporosis, celiac disease, hypogonadism, autoimmune hepatitis, and malabsorption or intestinal dysfunction.",
+      "Risk Factors and Prevalence": "Autoimmune hypoparathyroidism is more likely to develop in children or adolescence. Its prevalence is one in 90,000 to 200,000 people worldwide. Female sex is more frequently affected. Research has also indicated that family history of the disease is a risk factor. Autoimmune hypoparathyroidism is generally more common amongst Finnish, Sardinian, and Jewish populations, which have a high prevalence of the disease."
+    },
+    "research": [
+      {
+        "title": "Etiology and Pathophysiology of Hypoparathyroidism: A Narrative Review",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10364481/",
+        "year": "2023"
+      },
+      {
+        "title": "Hypoparathyroidism: Genetics and Diagnosis",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/jbmr.4667",
+        "year": "2022"
+      },
+      {
+        "title": "Diagnosis and classification of autoimmune parathyroid disease",
+        "link": "https://www.sciencedirect.com/science/article/abs/pii/S1568997214000561",
+        "year": "2014"
+      },
+      {
+        "title": "Hypoparathyroidism in the Adult: Epidemiology, Diagnosis, Pathophysiology, Target-Organ Involvement, Treatment, and Challenges for Future Research",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3405491/",
+        "year": "2012"
+      }
+    ]
   }
+  
 ]

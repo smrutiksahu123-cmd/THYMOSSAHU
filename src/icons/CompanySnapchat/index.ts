@@ -1,1 +1,0 @@
-export { CompanySnapchat } from "./CompanySnapchat";

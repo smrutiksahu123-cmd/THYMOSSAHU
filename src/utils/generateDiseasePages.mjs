@@ -30,10 +30,10 @@ data.forEach(disease => {
   const filePath = path.join(outputDir, filename);
 
   // Skip if file exists => uncomment to generate only specific new ones
-  // if (fs.existsSync(filePath)) {
-  //   console.log(`Skipping existing file: ${filename}`);
-  //   return;
-  // }
+  if (fs.existsSync(filePath)) {
+    console.log(`Skipping existing file: ${filename}`);
+    return;
+  }
 
   const detailsBlock = Object.entries(details)
     .map(

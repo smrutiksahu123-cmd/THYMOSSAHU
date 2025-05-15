@@ -1,1 +1,0 @@
-export { CompanyGitlab } from "./CompanyGitlab";

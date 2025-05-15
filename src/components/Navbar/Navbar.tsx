@@ -6,8 +6,12 @@ export const Navbar = () => {
 
   return (
     <nav className="nav">
-    <a href="https://thymoshealth.com" className="logo">
-      <img src="/img/thymos-logo-flames.png" alt="Thymos Logo" className="logo-icon" />
+    <a href="/" className="logo">
+      <picture>
+        <source srcSet="/img/thymos-logo-flames.avif" type="image/avif" />
+        <source srcSet="/img/thymos-logo-flames.webp" type="image/webp" />
+        <img src="/img/thymos-logo-flames.png" alt="Thymos Logo" className="logo-icon" />
+      </picture>
     <span className="logo-text">Thymos Health</span>
     </a>
       {menuOpen ? (

@@ -1,1 +1,0 @@
-export { SolidMobileWrapper } from "./SolidMobileWrapper";

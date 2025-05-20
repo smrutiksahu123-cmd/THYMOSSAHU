@@ -1,0 +1,129 @@
+/* src/screens/Admin/CreateNewPage.css */
+
+.admin-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  
+  .editor-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  
+  .editor-form {
+    flex: 1;
+    min-width: 220px;
+  }
+  
+  .editor-form label {
+    display: block;
+    margin-top: 16px;
+    font-weight: 600;
+  }
+  
+  .editor-form input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .editor-form button {
+    margin-right: 10px;
+    margin-top: 20px;
+  }
+  
+  .button-row {
+    display: flex;
+    gap: 16px;
+    margin-top: 24px;
+  }
+  
+  .btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    
+  }
+  
+  .btn-primary {
+    background-color: #ea6047;
+    color: white;
+    height: 80px;
+  }
+  
+  .btn-secondary {
+    background-color: #55b29d;
+    color: white;
+    max-height: 80px;
+    vertical-align: top;
+  }
+    
+
+  .preview-pane {
+    flex: 1;
+    min-width: 640px;
+  }
+  
+  .preview-pane h3 {
+    margin-bottom: 10px;
+  }
+  
+  .hero-preview-frame {
+    width: 640px;
+    height: auto;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+  }
+  .hero-preview-frame .hero-block {
+    width: 1280px;
+    height: 720px;
+    transform: scale(0.2);
+    transform-origin: top left;
+  }
+  
+  
+  .text-with-color {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .color-swatch {
+    width: 50px !important;
+    height: 50px !important;
+    border: none;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  
+  .preview-pane {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 0;
+    margin-top: 40px;
+  }
+  
+  /* Full layout scaled down */
+  .page-preview-wrapper {
+    width: 1280px; /* Your design width */
+    transform: scale(0.5); /* Adjust zoom as needed (e.g., 0.3 or 0.5) */
+    transform-origin: top left;
+    pointer-events: none;
+  }
+  

@@ -27,15 +27,15 @@ export const Navbar = () => {
     )}
       {/* Desktop Menu */}
       <div className="nav-left">
-        <a href="/our-approach">Our Approach</a>
         <a href="/how-we-work">How We Work</a>
+        <a href="/our-approach">Proven Approach</a>
         <a href="/conditions">Conditions Treated</a>
       </div>
 
       {/* Mobile Menu */}
       <div className={`mobile-nav ${menuOpen ? "open" : ""}`}>
-      <a href="/our-approach">Our Approach</a>
         <a href="/how-we-work">How We Work</a>
+        <a href="/our-approach">Proven Approach</a>
         <a href="/conditions">Conditions Treated</a>
         <a href="#">Sign In</a>
         <button 

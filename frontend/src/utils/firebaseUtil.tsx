@@ -1,5 +1,6 @@
 import { initializeApp } from "firebase/app";
 import { sendEmailVerification } from "firebase/auth";
+import { getFirestore } from "firebase/firestore";
 
 import {
   getAuth,
@@ -16,18 +17,33 @@ import {
 } from "firebase/auth";
 
 // Firebase configuration
+// Belai - for Member Pages
+// const firebaseConfig = {
+//   apiKey: "AIzaSyB8zPT_PNef7Ih5eFSFqz9qurF88jJbkXk",
+//   authDomain: "belai-website.firebaseapp.com",
+//   projectId: "belai-website",
+//   storageBucket: "belai-website.firebasestorage.app",
+//   messagingSenderId: "619619078026",
+//   appId: "1:619619078026:web:1c09c68c1bd899a5584273",
+// };
+
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyB8zPT_PNef7Ih5eFSFqz9qurF88jJbkXk",
-  authDomain: "belai-website.firebaseapp.com",
-  projectId: "belai-website",
-  storageBucket: "belai-website.firebasestorage.app",
-  messagingSenderId: "619619078026",
-  appId: "1:619619078026:web:1c09c68c1bd899a5584273",
+  apiKey: "AIzaSyCulxe746JiAUni8dfVdDeucQfa6jW7LNU",
+  authDomain: "thymos-webapp.firebaseapp.com",
+  projectId: "thymos-webapp",
+  storageBucket: "thymos-webapp.firebasestorage.app",
+  messagingSenderId: "1050188262416",
+  appId: "1:1050188262416:web:0e48ebc1b0166ea7c96e95",
+  measurementId: "G-NTRSKCFEB5"
 };
+
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
+export const auth = getAuth(app);
+
+export const db = getFirestore(app);
 
 // Function to sign in a user
 export const signIn = async (

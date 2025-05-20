@@ -1,0 +1,78 @@
+.marketing-admin-container {
+    max-width: 960px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  
+  .marketing-admin-container h1 {
+    margin-bottom: 20px;
+  }
+  
+  .btn.btn-primary {
+    display: inline-block;
+    margin-bottom: 20px;
+    background-color: #ea6047;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .btn.btn-primary:hover {
+    background-color: #c44d36;
+  }
+  
+  .marketing-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .marketing-table th,
+  .marketing-table td {
+    text-align: left;
+    padding: 12px 16px;
+    border-bottom: 1px solid #ddd;
+    vertical-align: top;
+    white-space: nowrap;
+  }
+  
+  .marketing-table th {
+    background-color: #f5f5f5;
+  }
+  
+  .marketing-table td a {
+    margin-right: 8px;
+    color: #4169e1;
+    text-decoration: none;
+  }
+  
+  .marketing-table td a:hover {
+    text-decoration: underline;
+  }
+  
+  .delete-link {
+    color: red;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    padding: 0;
+    font-size: 1rem;
+  }
+
+  .ellipsis-cell {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .ellipsis-cell[title] {
+    cursor: help;
+  }
+  

@@ -1,0 +1,52 @@
+/* === Base styles (mobile-first) === */
+.dynamic-landing-container .cta-block h1 {
+    font-size: 1.5rem; /* Reduced by ~20% from 1.75rem */
+  }
+  
+  .dynamic-landing-container .cta-block p {
+    font-size: 0.875rem; /* Reduced */
+  }
+  
+  .dynamic-landing-container .cta-button {
+    font-size: 1rem;
+    padding: 12px 24px;
+  }
+  
+
+  /* Mobile: Reduce size by ~20% */
+@media (max-width: 767px) {
+    .dynamic-landing-container .cta-button {
+      font-size: 0.8rem;          /* 1rem × 0.8 */
+      padding: 7px 19.2px;      /* 12px × 0.8 and 24px × 0.8 */
+    }
+  }
+  /* === Tablet (≥768px) — Increase by ~40% */
+  @media (min-width: 768px) and (max-width: 1199px) {
+    .dynamic-landing-container .cta-block h1 {
+      font-size: 2.45rem; /* 1.75rem × 1.4 */
+    }
+  
+    .dynamic-landing-container .cta-block p {
+      font-size: 1.4rem; /* 1rem × 1.4 */
+    }
+  
+    .dynamic-landing-container .cta-button {
+      font-size: 1.05rem; /* 0.75rem × 1.4 */
+    }
+  }
+  
+  /* === Desktop (≥1200px) — Increase by ~50% */
+  @media (min-width: 1200px) {
+    .dynamic-landing-container .cta-block h1 {
+      font-size: 4rem; /* 1.75rem × 1.5 */
+    }
+  
+    .dynamic-landing-container .cta-block p {
+      font-size: 2.5rem; /* 1rem × 1.5 */
+    }
+  
+    .dynamic-landing-container .cta-button {
+      font-size: 1.7rem; /* 0.75rem × 1.5 */
+    }
+  }
+  

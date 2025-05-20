@@ -1,0 +1,51 @@
+/* src/components/Blocks/TextImageBlock.css */
+
+.text-image-block {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+  }
+  
+  .text-image-block.right {
+    flex-direction: row-reverse;
+  }
+  
+  .image-container img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 8px;
+  }
+  
+  .text-container {
+    max-width: 600px;
+  }
+  
+  .text-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .text-container p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .cta-button {
+    display: inline-block;
+    background-color: #ea6047;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s ease;
+  }
+  
+  .cta-button:hover {
+    background-color: #c44d36;
+  }
+  

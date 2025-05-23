@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const Cancer = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -27,7 +27,7 @@ export const Cancer = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>THE TOP CANCERS WHICH STRIKE WOMEN TODAY ARE:</h2>
+          <h2>The Top Cancers Which Strike Women Today Are:</h2>
           <p>#1.  Breast Cancer – 26% of all cancers.</p>
 <p>#2.  Lung Cancer – 14% of all cancers.</p>
 <p>#3.  Colon Cancer – 10% of all cancers.</p>
@@ -39,7 +39,7 @@ export const Cancer = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>TOP ENVIRONMENTAL FACTORS WHICH INCREASE THE RISK OF CANCER</h2>
+          <h2>Top Environmental Factors Which Increase the Risk of Cancer</h2>
           <p>Certain environmental factors directly impact the integrity of the immune system.  If the immune system becomes weakened over a long period of time, cancer cells accumulate and eventually cause cancer. The top environmental factors tied to causing cancer are:</p>
 <ul><li>Diet</li>
 <li>Tobacco use or secondhand exposure to smoke, radon gas, arsenic, soot, or tar</li>
@@ -52,7 +52,7 @@ export const Cancer = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>treatment</h2>
+          <h2>Treatment</h2>
           <p>Diet is one of the biggest contributors to causing abnormal hormonal changes, nutritional deficiencies and pathological overgrowth of microbiomes responsible for most cancers. Lifestyle choices are also increasing our risk of developing cancer.  Most cancers can be avoided successfully.  Unfortunately conventional Western medicine does not focus on the root causes of cancer and instead, uses treatments which add a great deal of stress to an already weak body. They often cause patients to suffer deadly side effects, such as extreme fatigue, depression, loss of muscle mass and strength, neuropathy, memory and cognitive complications, compromised immune system, hormone alterations, hair loss, and osteoporosis to name just a few.</p>
 <p>Extensive scientific research has consistently shown that integrative oncology is essential for understanding cancer at the root level and making sure to support every organ. By utilizing time-tested, scientifically-proven, natural, non-toxic therapies which include nutrition and lifestyle counseling and optimization of vitamins, supplements and other immune boosters, a person is better supported and able to more effectively treat cancer.</p>
 <p>Integrative oncology is based on better understanding cancer on a cellular level and making sure every vital organ is well supported. By focusing on caring for the whole person, Dr. Payal Bhandari, M.D. has helped hundreds of patients at risk or with cancer experience better health outcomes.</p>

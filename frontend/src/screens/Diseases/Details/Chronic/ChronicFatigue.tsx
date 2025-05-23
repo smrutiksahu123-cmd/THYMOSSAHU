@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const ChronicFatigue = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -25,7 +25,7 @@ export const ChronicFatigue = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>What is Adrenal Insufficiency?</h2>
+          <h2>What Is Adrenal Insufficiency?</h2>
           <p>Adrenal insufficiency occurs when a person has been under chronic stress, overstimulating and over-tiring the adrenal glands as well as the rest of the endocrine system. The glands are no longer able to produce enough stress hormones, such as cortisol and aldosterone, to support the body and mind’s demand.</p>
 <p>Primary adrenal insufficiency (commonly known as Addison’s disease)is an extremely rare autoimmune disorder where the outer layer of the adrenal gland (the adrenal cortex) is slowly destroyed by the body’s immune system over several months to years. It can present with any of the following symptoms:</p>
 <ul><li>Muscle weakness and fatigue</li>

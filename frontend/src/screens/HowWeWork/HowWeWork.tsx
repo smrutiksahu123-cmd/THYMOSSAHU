@@ -63,14 +63,47 @@ export const HowWeWork = (): React.JSX.Element => {
         "Get started with our onboarding process to ensure the most efficient care possible."
     }
   ];
-  
+
+  const steps = [
+    {
+      step: "Step 1",
+      heading: "Get Started",
+      image: "/img/journey-step-1.png",
+      text: "Sign up, download the app, and complete your onboarding. Inputting your health data — including medical history, current symptoms, and any relevant diagnostic data — is essential for understanding the breadth of your health issues."
+    },
+    {
+      step: "Step 2",
+      heading: "Get Labs Drawn",
+      image: "/img/journey-step-2.png",
+      text: "Appropriate labs will be ordered and assistance provided on getting the tests fulfilled at a local laboratory or have a phlebotomist come to you. These labs are critical for Thymos Health specialists to drive to diagnoses and understand your overall health."
+    },
+    {
+      step: "Step 3",
+      heading: "Schedule First Virtual Visit",
+      image: "/img/journey-step-3.png",
+      text: "Your Thymos Health specialist analyzes hundreds of underlying causes and develops a personalized care plan based on your health goals, preferences, and unique biology and epigenetics. Your treatment includes medication management, environmental toxicology exposure, nutrition, sleep hygiene, physical activity, stress management, and much more."
+    },
+    {
+      step: "Step 4",
+      heading: "Reduce Symptoms And Make Progress",
+      image: "/img/journey-step-4.png",
+      text: "You’ll have regular video visits and 24x7 messaging support with Thymos specialists to review progress and make treatment adjustments. Patients like you experience dramatic symptom reduction within 3 months."
+    },
+    {
+      step: "Step 5",
+      heading: "Live Your Best Life",
+      image: "/img/journey-step-5.png",
+      text: "Patients like you experience transformative health improvement backed by the data, feel confident in the continued success, enjoy more energy, and participate in activities they love."
+    }
+  ];
+
   return (
     <div className="homepage">
       <Navbar />
       {/* Hero Section */}
       <header className="hero">
         <div className="hero-text">
-          <h1>Dedicated autoimmune care to make lasting change</h1>
+          <h1>Dedicated Autoimmune Care For Lasting Change</h1>
 
           <p className="hero-subtext">
             <em>
@@ -110,183 +143,96 @@ export const HowWeWork = (): React.JSX.Element => {
 
       {/* Section 1 - Proven success */}
       <section className="success-section">
-        <h2 className="success-title">The Thymos Health Journey</h2>
-        <p className="success-subtext">Thymos Health supports you with the insights required to improve your health and make lasting changes. Your science-based care plan is tailored to your unique needs, so that we can help you achieve your health goals.        </p>
-        <div className="success-content">
-          <div className="success-steps">
-            <div className="step-block">
-                <div className="step-title">Step 1: Get Started</div>
-                <div className="step-row">
-                  <picture>
-        <source srcSet="/img/journey-step-1.avif" type="image/avif" />
-        <source srcSet="/img/journey-step-1.webp" type="image/webp" />
-        <img className="step-image" src="/img/journey-step-1.png" alt="Step 1" />
-      </picture>
-                  <div className="success-box step-text">
-                    Sign up, download the app, and complete your onboarding. Inputting your health data — including medical history, current symptoms, and any relevant diagnostic data — is essential for understanding the breadth of your health issues.
-                  </div>
-                </div>
-            </div>          
-            <div className="step-block">
-                <div className="step-title">Step 2: Get Labs Drawn</div>
-                <div className="step-row">
-                  <picture>
-        <source srcSet="/img/journey-step-2.avif" type="image/avif" />
-        <source srcSet="/img/journey-step-2.webp" type="image/webp" />
-        <img className="step-image" src="/img/journey-step-2.png" alt="Step 2" />
-      </picture>
-                  <div className="success-box step-text">
-                  Appropriate labs will be ordered and assistance provided on getting the tests fulfilled at a local laboratory or have a phlebotomist come to you.  These labs are critical for Thymos Health specialists to drive to diagnoses and understand your overall health.
-                  </div>
-                </div>
-            </div>          
-            <div className="step-block">
-                <div className="step-title">Step 3: Schedule First Virtual Visit</div>
-                <div className="step-row">
-                  <picture>
-        <source srcSet="/img/journey-step-3.avif" type="image/avif" />
-        <source srcSet="/img/journey-step-3.webp" type="image/webp" />
-        <img className="step-image" src="/img/journey-step-3.png" alt="Step 3" />
-      </picture>
-                  <div className="success-box step-text">
-                  Your Thymos Health specialist analyzes hundreds of underlying causes and develops a personalized care plan based on your health goals, preferences, and unique biology and epigenetics. Your treatment includes medication management, environmental toxicology exposure, nutrition, sleep hygiene, physical activity, stress management, and much more. 
-                  </div>
-                </div>
-            </div>          
-            <div className="step-block">
-                <div className="step-title">Step 4: Reduce Symptoms And Make Progress</div>
-                <div className="step-row">
-                  <picture>
-        <source srcSet="/img/journey-step-4.avif" type="image/avif" />
-        <source srcSet="/img/journey-step-4.webp" type="image/webp" />
-        <img className="step-image" src="/img/journey-step-4.png" alt="Step 4" />
-      </picture>
-                  <div className="success-box step-text">
-                  You’ll have regular video visits and 24x7 messaging support with Thymos specialists to review progress and make treatment adjustments. Patients like you experience dramatic symptom reduction within 3 months.
-                  </div>
-                </div>
-            </div>          
-            <div className="step-block">
-                <div className="step-title">Step 5: Live Your Best Life</div>
-                <div className="step-row">
-                  <picture>
-        <source srcSet="/img/journey-step-5.avif" type="image/avif" />
-        <source srcSet="/img/journey-step-5.webp" type="image/webp" />
-        <img className="step-image" src="/img/journey-step-5.png" alt="Step 5" />
-      </picture>
-                  <div className="success-box step-text">
-                  Patients like you experience transformative health improvement backed by the data, feel confident in the continued success, enjoy more energy, and participate in activities they love. 
-                  </div>
-                </div>
-            </div>          
-
-          </div>
-          <div className="success-stats">
-            <h3 className="stats-title">Is this relevant to me?</h3>
-            <div className="step-text">
-              <p>
-                Convenient, personalized medical care for all 150+ autoimmune disorders and associated complex diseases by addressing their root causes.
-              </p>
-              <p>
-                80% of our patients came after dealing with unexplained symptoms and 'doing everything right' yet still struggling with their health, despite seeing multiple conventional, holistic, and functional providers without results.
-              </p>
-              <p>
-                100% of our patients finally feel seen, heard, and guided on their health journey.
-              </p>
-            </div>            
-            <div>
-            <a
-              className="learn-more-link"
-              href="/conditions"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Conditions Treated →
-            </a>
+  <h2 className="success-title">The Thymos Health Journey</h2>
+  <p className="success-subtext">
+    Thymos Health supports you with the insights required to improve your health and make lasting changes. Your science-based care plan is tailored to your unique needs, so that we can help you achieve your health goals.
+  </p>
+  <div className="success-content">
+    <div className="success-steps">
+      {steps.map((stepObj, index) => (
+        <div className="step-block" key={index}>
+          <div className="step-title">{stepObj.step}</div>
+          <div className="step-heading">{stepObj.heading}</div>
+          <div className="step-row">
+            <picture>
+              <source srcSet={stepObj.image.replace('.png', '.avif')} type="image/avif" />
+              <source srcSet={stepObj.image.replace('.png', '.webp')} type="image/webp" />
+              <img className="step-image" src={stepObj.image} alt={stepObj.step} />
+            </picture>
+            <div className="step-text-wrapper">
+              <div className="success-box step-text">
+                {stepObj.text}
+              </div>
             </div>
-
-          </div>
-          <div className="success-stats">
-            <h3 className="stats-title">Does this really work?</h3>
-            <div className="step-title">Yes, Thymos specialists diagnosed and helped 10,000+ patients achieve:   
-            </div>
-            <ul className="stats-list">
-              <li>
-                <picture>
-        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
-        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
-        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
-      </picture>
-                Symptom reduction within weeks
-              </li>
-              <li>
-                <picture>
-        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
-        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
-        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
-      </picture>
-                80% Symptom reduction within 3 months 
-              </li>
-              <li>
-                <picture>
-        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
-        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
-        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
-      </picture>
-                82% Digestive issue reduction within 3 months  
-              </li>
-              <li>
-                <picture>
-        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
-        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
-        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
-      </picture>
-                67% Inflammation reduction within 6 months  
-              </li>
-              <li>
-                <picture>
-        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
-        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
-        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
-      </picture>
-                50% Premature cell death (apoptosis) reduction within 6 months  
-              </li>
-              <li>
-                <picture>
-        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
-        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
-        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
-      </picture>
-                65% Neuroinflammation reduction within 1 year  
-              </li>
-              <li>
-                <picture>
-        <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
-        <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
-        <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
-      </picture>
-                80% Total Health Burden reduction within 1 year  
-              </li>
-            </ul>
-            <div>
-            <a
-              className="learn-more-link"
-              href="/our-approach"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learn More →
-            </a>
-            </div>
-            <button
-            className="quiz-btn get-started-btn"
-            onClick={() => window.open("https://form.jotform.com/250676778229169", "_blank")}
-          >
-            Get Started
-          </button>
           </div>
         </div>
-      </section>
+      ))}
+    </div>
+  </div>
+</section>
+
+{/* ✅ Is this relevant to me? Section */}
+<section className="stats-section stats-relevant">
+  <div className="stats-text step-text">
+    <h3 className="stats-title">Is this relevant to me?</h3>
+    <p>
+      Convenient, personalized medical care for all 150+ autoimmune disorders and associated complex diseases by addressing their root causes.
+    </p>
+    <p>
+      80% of our patients came after dealing with unexplained symptoms and 'doing everything right' yet still struggling with their health, despite seeing multiple conventional, holistic, and functional providers without results.
+    </p>
+    <p>
+      100% of our patients finally feel seen, heard, and guided on their health journey.
+    </p>
+    <a className="stats-button" href="/conditions" target="_blank" rel="noopener noreferrer">
+      Conditions Treated →
+    </a>
+  </div>
+</section>
+
+{/* ✅ Does this really work? Section */}
+<section className="stats-section stats-proof">
+  <div className="stats-text step-text">
+    <h3 className="stats-title">Does this really work?</h3>
+    <div className="step-title">
+      Yes, Thymos specialists diagnosed and helped 10,000+ patients achieve:
+    </div>
+    <ul className="stats-list">
+      {[
+        "Symptom reduction within weeks",
+        "80% Symptom reduction within 3 months",
+        "82% Digestive issue reduction within 3 months",
+        "67% Inflammation reduction within 6 months",
+        "50% Premature cell death (apoptosis) reduction within 6 months",
+        "65% Neuroinflammation reduction within 1 year",
+        "80% Total Health Burden reduction within 1 year",
+      ].map((item, idx) => (
+        <li key={idx}>
+          <picture>
+            <source srcSet="/img/thymos-green-checkmark.avif" type="image/avif" />
+            <source srcSet="/img/thymos-green-checkmark.webp" type="image/webp" />
+            <img src="/img/thymos-green-checkmark.png" alt="checkmark" className="check-icon" />
+          </picture>
+          {item}
+        </li>
+      ))}
+    </ul>
+    <a className="stats-button" href="/our-approach" target="_blank" rel="noopener noreferrer">
+      Learn More
+    </a>
+  </div>
+
+  <div className="success-video-wrapper">
+    <video
+      className="success-video"
+      src="/img/3188954-hd_1920_1080_25fps.mp4"
+      autoPlay
+      muted
+      loop
+      playsInline
+    />
+  </div>
+</section>
       <section className="image-testimonial-section">
         <div className="image-testimonial-container">
           <div className="testimonial-image-wrapper">
@@ -311,16 +257,20 @@ export const HowWeWork = (): React.JSX.Element => {
         </div>
       </section>
       <section className="faq-section">
-        <h2 className="faq-title">FAQ</h2>
+        <h2 className="faq-title">Top 10 FAQs</h2>
         <div className="faq-list">
           {faqData.map((faq, index) => (
             <details key={index} className="faq-item">
-              <summary>{faq.question}</summary>
+              <summary>
+                <span className="faq-toggle" aria-hidden="true" /> {/* + or - symbol */}
+                <span className="faq-question">{faq.question}</span>
+              </summary>
               <p>{faq.answer}</p>
             </details>
           ))}
         </div>
       </section>
+
 
 <Footer />
     </div>

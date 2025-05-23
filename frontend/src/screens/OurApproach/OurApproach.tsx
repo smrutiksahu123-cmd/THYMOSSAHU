@@ -94,7 +94,7 @@ export const OurApproach = (): React.JSX.Element => {
             </div>
           ))}
         </div>
-        <h3 className="intro-text-section">
+        {/* <h3 className="intro-text-section">
         Whether you’re waiting for answers or looking for effective solutions, Thymos can help you.  
           <br />
           <br />
@@ -102,8 +102,31 @@ export const OurApproach = (): React.JSX.Element => {
           <br />
           <br />
           Expensive, FDA-approved medications used by conventional specialists are effective in less than 35/100 of patients.  Thymos specialists-guided care is effective in 99/100 of patients. 
-          </h3>
+          </h3> */}
         <div>
+      <section className="outcomes-comparison-section">
+        <div className="outcomes-comparison-wrapper">
+          <div className="outcomes-text">
+            <p>
+              Whether you’re waiting for answers or looking for effective solutions, Thymos can help you.
+            </p>
+            <p>
+              On average, patients see 4.8 specialists and struggle for more than 4.5 years to get a diagnosis. Thymos does it immediately.
+            </p>
+            <p>
+              Expensive, FDA-approved medications used by conventional specialists are effective in less than 35/100 of patients.
+              Thymos specialists-guided care is effective in 99/100 of patients.
+            </p>
+          </div>
+          <div className="outcomes-image">
+          <img
+            src="/img/thymos-frustrated-woman.png"
+            alt="Frustrated woman looking for answers"
+            className="outcomes-image-actual"
+          />
+          </div>
+        </div>
+      </section>
 
         </div>
         <div className="services-cta-wrapper">
@@ -209,13 +232,14 @@ export const OurApproach = (): React.JSX.Element => {
                 </div>
               ))}
           </div>
+          <div className="results-button-wrapper">
             <button
             className="quiz-btn get-started-btn"
             onClick={() => window.open("https://form.jotform.com/250676778229169", "_blank")}
           >
             Get Started
           </button>
-
+          </div>
           </div>
         </div>
       </section>

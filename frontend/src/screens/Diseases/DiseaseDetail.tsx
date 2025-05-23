@@ -29,13 +29,21 @@ const DiseaseDetail: React.FC<DiseaseDetailProps> = ({
 }) => {
   const [imageError, setImageError] = useState(false);
 
+  function toTitleCase(str: string): string {
+    return str
+      .toLowerCase()
+      .replace(/\b\w/g, (char) => char.toUpperCase());
+  }
+  
+  
+
   return (
     <div className="disease-detail-page">
       <Navbar />
       <main className="disease-detail-main">
         <section className="disease-hero">
-          <h1>{name}</h1>
-          {image && !imageError && (
+        <h1>{toTitleCase(name)}</h1>
+        {image && !imageError && (
             <img
                 src={image}
                 alt={name}

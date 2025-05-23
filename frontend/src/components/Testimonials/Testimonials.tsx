@@ -80,7 +80,7 @@ const Testimonials = (): React.JSX.Element => {
           window.open("https://form.jotform.com/250676778229169", "_blank")
         }
       >
-        Get Started
+        Join The Waitlist
       </button>
     </section>
   );

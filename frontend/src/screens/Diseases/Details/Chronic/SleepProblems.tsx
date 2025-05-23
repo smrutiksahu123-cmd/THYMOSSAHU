@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const SleepProblems = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -25,7 +25,7 @@ export const SleepProblems = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>Common Causes of Sleep Problems include:</h2>
+          <h2>Common Causes of Sleep Problems Include:</h2>
           <ul><li>Stress –Being apprehensive about work, school, health, or family can take a toll on your mental health.</li>
 <li>Anxiety –Anxieties, either the everyday type or more serious ones, can rattle the sleep cycle. Constantly worrying about being able to fall asleep can make it that much harder as well.</li>
 <li>Depression –Depression, as well as other mood disorders, can make sleeping difficult.</li>
@@ -39,7 +39,7 @@ export const SleepProblems = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>Common Symptoms of Insomnia include:</h2>
+          <h2>Common Symptoms of Insomnia Include:</h2>
           <ul><li>Trouble falling sleep (i.e., taking more than 30 minutes to fall asleep)</li>
 <li>Trouble staying asleep and getting only 6 or less hours of sleep 3 or more times per week for over 1 + months.</li>
 <li>Waking up too early</li>
@@ -54,8 +54,8 @@ export const SleepProblems = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>GUARANTEED RESULTS</h2>
-          <p>If you are struggling with sleep issues, work with the nation’s leading expert on integrative functional medicine. By caring for the whole person, rather than a series of isolated organ systems, Dr. Bhandari understands the root causes of diseases and provides personalized treatment plans which drive quick and effective results.</p>
+          <h2>Guaranteed Results</h2>
+          <p>To learn exactly what you need to do to prevent and reverse complications associated with your condition, work with Thymos Health, the nation’s leading experts in integrative functional medicine. We combine the best in Eastern and Western Medicine to understand the root causes of diseases and provide personalized treatment plans that drive quick and effective results. By caring for the whole person, rather than a series of isolated organ systems, we help you heal and improve your healthspan (quality of life) and lifespan (quantity of life).</p>
         </section>
       
       </main>

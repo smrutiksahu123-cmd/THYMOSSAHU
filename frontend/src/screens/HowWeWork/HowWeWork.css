@@ -22,7 +22,8 @@ body, html {
   justify-content: space-between;
   padding: 40px 40px;
   gap: 60px;
-  background: #fff;
+  background: #034152; /* 🔷 Dark blue background */
+  color: #f2f2f2; /* Light font by default */
 }
 
 .hero-text {
@@ -34,6 +35,7 @@ body, html {
   font-weight: 800;
   line-height: 1.2;
   margin-bottom: 24px;
+  color: #ffffff;
 }
 
 .hero-text p {
@@ -70,7 +72,7 @@ body, html {
   font-size: 1.6rem;
   font-weight: 500;
   font-style: italic;
-  color: #444;
+  color: #d1d1d1 !important; /* Light grey for subtext */
   max-width: 640px;
   margin-bottom: 16px;
 }
@@ -94,13 +96,13 @@ body, html {
   font-weight: bold;
   font-size: 0.95rem;
   gap: 8px;
-  color: #444;
+  color: #f0f0f0; /* Light color for badge text */
 }
 
 /* === Proven Success Section === */
 .success-section {
   padding: 60px 40px;
-  background-color: #f6f1f1;
+  background-color: #ffffff;
 }
 
 .success-title {
@@ -192,6 +194,7 @@ body, html {
   box-shadow: 0 4px 12px rgba(0,0,0,0.06);
   transition: transform 0.2s ease-in-out;
   min-height: 80px; /* 👈 Ensures all boxes are same height */
+  height: auto;
 }
 
 .success-box strong {
@@ -224,45 +227,104 @@ body, html {
   color: #222;
 }
 
-.step-row {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  margin-bottom: 32px;
-}
-
-.step-image {
-  width: 300px;
-  height: 300px;
-  object-fit: cover;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-}
 
 
 .step-block {
-  margin-bottom: 40px;
+  margin-bottom: 60px;
 }
 
 .step-title {
-  font-size: 20px;
-  font-weight: 600;
-  margin-bottom: 12px;
-  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.step-heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 16px;
 }
 
 
 .step-text {
-  flex: 1;
-  font-size: 16px;
-  line-height: 2;
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.75;
+  max-width: 100%;
+}
+
+.step-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* ✅ change this */
+  gap: 40px;
+  flex-wrap: nowrap;
+  margin-bottom: 32px;
+}
+
+.step-image {
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.step-text-wrapper {
+  padding: 0px;
+  max-width: 45%;
+  align-self: center;
+}
+
+.step-row picture {
+  flex: 1 1 0;
+  max-width: 45%;
+  border-radius: 16px;
+}
+
+
+/* .step-image,
+.step-text-wrapper {
+  flex: 1 1 0;
+  max-width: 50%;
+} */
+
+
+.step-block:nth-child(even) .step-row {
+  flex-direction: row-reverse;
+
 }
 
   /* Statistics Section */
   .success-stats {
-    margin-top: 32px;
+    background-color: #dfe8e8;
+    margin-top: 40px;
+    border-radius: 20px;
     padding-left: 16px;
   }
+
+  .success-stats .step-text p {
+    margin-bottom: 20px; /* or 24px for even more separation */
+    line-height: 1.8;
+  }
+
+  .stats-button {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #034152;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+  }
+  
+  .stats-button:hover {
+    background-color: #022f3a;
+  }
+  
   
   .stats-heading {
     font-size: 1.2rem;
@@ -292,6 +354,76 @@ body, html {
     font-weight: 500;
   }
   
+  .stats-section {
+    padding: 60px 40px;
+    border-radius: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    align-items: flex-start;
+  }
+  
+  .stats-relevant {
+    background-color: #dfe8e8ff;
+  }
+  
+  .stats-proof {
+    background-color: #f8f5f0ff;
+    justify-content: space-between;
+  }
+  
+  .stats-text {
+    flex: 1 1 400px;
+    max-width: 600px;
+  }
+  
+  .stats-text p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+  }
+  
+  .stats-list {
+    margin: 16px 0;
+    padding-left: 20px;
+  }
+  
+  .stats-list li {
+    margin-bottom: 12px;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  
+  .stats-button {
+    display: inline-block;
+    margin-top: 24px;
+    background-color: #ea6047;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+  }
+  
+  .stats-button:hover {
+    background-color: #d4533c;
+  }
+  
+  .success-video-wrapper {
+    flex: 1 1 300px;
+    max-width: 600px;
+    padding-top: 100px;
+  }
+  
+  .success-video {
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+  }
+  
+
   
   .check-icon {
     width: 18px;
@@ -485,7 +617,7 @@ body, html {
 
 
 /* Testimonials Section*/
-ıimage-testimonial-section {
+.image-testimonial-section {
   padding: 60px 40px;
   background-color: #fff8f2;
 }
@@ -588,6 +720,41 @@ body, html {
   color: #555;
   line-height: 1.6;
 }
+
+.faq-item summary {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+  padding-left: 0;
+}
+
+.faq-toggle {
+  display: inline-block;
+  font-weight: bold;
+  font-size: 1.2rem;
+  width: 20px;
+  text-align: center;
+  content: "+";
+}
+
+.faq-item[open] .faq-toggle::before {
+  content: "–";
+}
+
+.faq-item:not([open]) .faq-toggle::before {
+  content: "+";
+}
+
+.faq-question {
+  flex: 1;
+}
+
 
 
 /* Responsive Behavior */
@@ -723,26 +890,54 @@ body, html {
   .service-icon {
     margin: 12px 0;
   }
-  .step-row {
-    flex-direction: column;
-    align-items: center; /* center everything horizontally */
-    text-align: center;
-  }
 
+  .success-box {
+    height: auto;
+  }  
+  .success-box.step-text {
+    font-size: 0.95rem;
+    padding: 16px;
+    width: 100%;
+  }
   
   .step-title {
     text-align: center;
   }
 
 
-  .step-image {
-    margin-bottom: 12px;
-  }
-
   .step-text {
     text-align: left;
-    max-width: 90%;
+    max-width: auto;
   }
+
+  .step-row {
+    flex-direction: column !important;
+    gap: 24px;
+    align-items: center;
+  }
+
+  .step-text-wrapper {
+    max-width: 100%;
+    padding: 0 16px;
+    text-align: left;
+  }
+
+
+  .step-image {
+    margin-bottom: 20px;
+  }
+  .step-row picture {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .success-video-wrapper {
+    flex: 1 1 300px;
+    max-width: 600px;
+    padding-top: 50px;
+  }
+
+  
 }
 
 @media (max-width: 600px) {

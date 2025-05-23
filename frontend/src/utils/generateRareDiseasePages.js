@@ -22,6 +22,27 @@ const formatComponentName = (slug) =>
 const normalizeBullet = (line) =>
   line.replace(/^[\*\•‣➤●▪‒–]+/, "-").trim();
 
+// === Helper: convert to smart title case with acronym + short-word handling ===
+const toSmartTitleCase = (str) => {
+  const smallWords = new Set([
+    "a", "an", "and", "as", "at", "but", "by", "for",
+    "in", "nor", "of", "on", "or", "so", "the", "to", "up", "yet", "vs"
+  ]);
+
+  return str
+    .toLowerCase()
+    .split(" ")
+    .map((word, index) => {
+      const isAcronym = /^[A-Z]{2,}$/.test(word); // all caps like MS, FDA
+      if (isAcronym) return word;
+
+      if (index !== 0 && smallWords.has(word)) return word;
+
+      return word.charAt(0).toUpperCase() + word.slice(1);
+    })
+    .join(" ");
+};
+
 // === Renderer: convert content string to JSX-safe HTML ===
 const renderContentBlock = (content) => {
   const seen = new Set();
@@ -73,7 +94,7 @@ json.forEach((entry) => {
     .map(
       ([heading, content]) => `
         <section className="disease-section">
-          <h2>${heading}</h2>
+          <h2>${toSmartTitleCase(heading)}</h2>
           ${renderContentBlock(content)}
         </section>
       `
@@ -87,9 +108,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const ${ComponentName} = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">

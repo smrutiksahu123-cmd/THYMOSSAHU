@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const AutoimmuneDisorders = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -19,7 +19,7 @@ export const AutoimmuneDisorders = (): React.JSX.Element => {
 
         
         <section className="disease-section">
-          <h2>What is an Autoimmune Disease?</h2>
+          <h2>What Is an Autoimmune Disease?</h2>
           <p>The body’s immune system is made up of cells, tissues, and organs that protects us from disease and infection. When the digestive tract, which holds 85 to 90% of the immune system become terribly weakened by invaders and foods it can no longer digest, toxins and microbes usually contained inside its walls begin to leak out into the bloodstream. These immune system attacks these foreigners as a mean of getting rid of them but in the process attacks normal tissue. This leaves the body focused on fighting a war inside of the body. In other words, has an autoimmune disorder.</p>
 <p>There are more than 100 types of autoimmune diseases affecting different parts of the body. They are often diagnosed by the particular organ that is affected versus not being recognized as a disorder of the entire immune system. Individuals with autoimmune diseases will often see a specialist who only focuses on one organ system. For example, those with joint pain will see a rheumatologist. Those with skin inflammation such as eczema and psoriasis will see a dermatologist. Those with non-alcoholic hepatitis, celiac disease, and inflammatory bowel disease will see a gastroenterologist. It becomes very confusing and frustrating for these patients since these specialists often only look at a particular organ and not the whole body. They often just treat suppression of chronic inflammation, not strengthening the immune system.</p>
 <p>Some common examples of autoimmune diseases are:</p>
@@ -61,7 +61,7 @@ export const AutoimmuneDisorders = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>Commonsymptoms of many autoimmune diseases can include:</h2>
+          <h2>Commonsymptoms of Many Autoimmune Diseases Can Include:</h2>
           <ul><li>Fatigue</li>
 <li>Achy muscles</li>
 <li>Swelling and redness</li>

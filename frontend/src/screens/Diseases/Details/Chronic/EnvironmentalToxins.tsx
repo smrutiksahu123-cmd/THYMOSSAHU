@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const EnvironmentalToxins = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -19,7 +19,7 @@ export const EnvironmentalToxins = (): React.JSX.Element => {
 
         
         <section className="disease-section">
-          <h2>Symptoms of high toxin load</h2>
+          <h2>Symptoms of High Toxin Load</h2>
           <p>The most common symptoms which represent excess consumption of toxic foods and beverages associated with a high toxin load and the inability to detoxify include any of the following:</p>
 <ul><li>Fatigue</li>
 <li>Migraines/headaches</li>

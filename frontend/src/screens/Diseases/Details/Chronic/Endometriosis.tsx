@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const Endometriosis = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -19,13 +19,13 @@ export const Endometriosis = (): React.JSX.Element => {
 
         
         <section className="disease-section">
-          <h2>WHAT IS ENDOMETRIOSIS?</h2>
+          <h2>What Is Endometriosis?</h2>
           <p>Endometriosis is characterized by abnormal uterine cell growth (endometrium) found outside of the uterus - around the pelvic organs, bowels, ovaries and/or fallopian tubes. Endometrium naturally responds to changing hormone levels that occur during menstruation, causes bleeding. Unlike normal menstrual blood which flows through the cervix and vagina, endometrial tissue found outside of the uterus has nowhere to escape and thus remains trapped inside the body.</p>
         </section>
       
 
         <section className="disease-section">
-          <h2>WHAT CAUSES ENDOMETRIOSIS?</h2>
+          <h2>What Causes Endometriosis?</h2>
           <p>Conventional Western medicine is somewhat perplexed by endometriosis. Various theories exist instead of definite answers, yet it is almost certain that high levels of estrogen are responsible for the physiological changes that take place and cause endometriosis. Some of the most commonly accepted theories are:</p>
 <ul><li>Retrograde menstruation</li>
 <li>Uterine cell-containing menstrual blood may flow back into the fallopian tubes and pelvis, where the cells attach to the outer layer of the organs, creating endometrial cells outside of the uterus.</li>
@@ -51,7 +51,7 @@ export const Endometriosis = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>INTEGRATIVE HEALTH TREATMENTS FOR ENDOMETRIOSIS</h2>
+          <h2>Integrative Health Treatments for Endometriosis</h2>
           <p>It is extremely important to understand your body, menstrual cycle, and discover its unique patterns and traits. This way when unusual changes and disruptions occur, we can be prepared and ready to begin to find our way back to the restoration of our health.</p>
         </section>
       

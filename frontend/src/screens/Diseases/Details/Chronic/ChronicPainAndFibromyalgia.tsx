@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const ChronicPainAndFibromyalgia = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -19,7 +19,7 @@ export const ChronicPainAndFibromyalgia = (): React.JSX.Element => {
 
         
         <section className="disease-section">
-          <h2>What causes chronic pain?</h2>
+          <h2>What Causes Chronic Pain?</h2>
           <p>Chronic pain can be triggered by many factors such as nerve damage, chronic inflammation in the blood, poorly healed prior injuries, or wear-and-tear of bones, joints, and tissues from the natural aging process.</p>
 <p>One of the most common forms of chronic pain is back, neck, or shoulder pain. It can stem from many different conditions including:</p>
 <ul><li>Years of poor posture and sedentary lifestyle</li>
@@ -33,7 +33,7 @@ export const ChronicPainAndFibromyalgia = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>What are the symptoms of chronic pain?</h2>
+          <h2>What Are the Symptoms of Chronic Pain?</h2>
           <p>Chronic pain symptoms can vary from person to person. Some of the most common symptoms of chronic pain are:</p>
 <ul><li>Mild to severe persistent pain</li>
 <li>Shooting, burning, aching, sore, stiff, or sharp pain in the affected area</li>

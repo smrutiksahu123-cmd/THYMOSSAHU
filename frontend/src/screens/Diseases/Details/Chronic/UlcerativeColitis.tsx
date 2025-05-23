@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const UlcerativeColitis = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -43,7 +43,7 @@ export const UlcerativeColitis = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>Ulcerative Colitis (UC)</h2>
+          <h2>Ulcerative Colitis (uc)</h2>
           <p>Ulcerative colitis is an inflammatory bowel disease (IBD) that causes ulcers to form in the colon and rectum. Many people find that they have IBD after eating foods that are rich in animal products, sugar, and other typically poorly digested food, and after overeating. A person may suffer from abdominal cramps that leave them feeling miserable. If the underlying issue has been present for years, it will eventually cause bleeding ulcers where present as stool mixed with blood when undigested food moves through the rectum.</p>
 <p>IBD patients can also suffer from frequent diarrhea and/or constipation. Other symptoms can include fatigue due to the long-standing malnourished cells prematurely dying and the body unable to replenish blood as quickly as it loses it.</p>
 <p>Patients with UC have an increased risk of developing other autoimmune disorders and cancer of the colon and rectum.</p>
@@ -64,7 +64,7 @@ export const UlcerativeColitis = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>The exponential Rise of Autoimmune Diseases and Intestinal dysbiosis since 1996</h2>
+          <h2>The Exponential Rise of Autoimmune Diseases and Intestinal Dysbiosis Since 1996</h2>
           <p>Autoimmune conditions have been on the rise with the introduction of genetically-modified crops (GMO) resistant to pesticides, such as glyphosate (RoundUp) in 1996. These crops (i.e., wheat, corn, soy) were introduced into agriculture on a mass scale and heavily used in animal husbandry, to make beer, most processed ready-made food, bread, and other wheat, corn, and soy products. . It has been known throughout that GMO crops and Roundup are carcinogenic since they kill all cell function in both plants, animals, and humans.</p>
 <p>The molecular structure of many GMO crops (especially wheat) and casein (in dairy products) "look" very similar, never of which can be easily digested. In an attempt to prevent you from harm, the stomach neutralizes the threat from these unsafe proteins and prevent them from passing through the rest of the digestive tract. If a person continues to consume these “toxic” foods, it eventually damages the intestinal lining and causes undigested proteins to pass into the bloodstream. This triggers the immune system to produce antibodies against these unsafe foods and attack them. Over time, the immune system begins accidentally attacking the body’s tissues as foreign and gives birth to autoimmunity. As the case of "mistaken identity" continues (again, due to consuming the same food that initiated the damage), the immune system becomes destructive in its attack.</p>
 <p>At the same time, there is overfeeding of pathogenic microbes in the the gut and insufficient growth of beneficial strains of bacteria responsible for many critical cell function. Let’s take for example gram negative bacteria, considered to be “bad bugs” when their growth exceeds “good bugs”.</p>
@@ -74,8 +74,8 @@ export const UlcerativeColitis = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>GUARANTEED RESULTS</h2>
-          <p>If you suspect you have a food intolerance or have been recently diagnosed with an inflammatory digestive disorder, such as Crohn’s, Ulcerative Colitis, or Celiac Disease, reach out to Dr. Payal Bhandari M.D.. As the nation’s leading expert in integrative and functional medicine, she combines the best in Eastern and Western Medicine to understand the root causes of diseases and provides personalized treatment plans that drive quick and effective results. Dr. Bhandari has helped thousands of patients suffering from gut disorders heal from the inside out.</p>
+          <h2>Guaranteed Results</h2>
+          <p>To learn exactly what you need to do to prevent and reverse complications associated with your condition, work with Thymos Health, the nation’s leading experts in integrative functional medicine. We combine the best in Eastern and Western Medicine to understand the root causes of diseases and provide personalized treatment plans that drive quick and effective results. By caring for the whole person, rather than a series of isolated organ systems, we help you heal and improve your healthspan (quality of life) and lifespan (quantity of life).</p>
         </section>
       
       </main>

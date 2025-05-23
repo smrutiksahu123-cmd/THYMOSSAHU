@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const GerdAcidReflux = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -19,7 +19,7 @@ export const GerdAcidReflux = (): React.JSX.Element => {
 
         
         <section className="disease-section">
-          <h2>WHAT ARE THE MOST COMMON GERD (dyspepsia) SYMPTOMS?</h2>
+          <h2>What Are the Most Common Gerd (dyspepsia) Symptoms?</h2>
           <ul><li>heartburn: mild to severe painful burning sensation in the chest</li>
 <li>dry cough</li>
 <li>sore throat</li>
@@ -51,8 +51,8 @@ export const GerdAcidReflux = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>Guarantees results</h2>
-          <p>Gastroesophageal reflux disease can be diagnosed relatively quickly, based on your symptoms and in relation to the whole body, rather than a series of isolated systems Integrative functional medicine physician Dr. Bhandari does not view symptoms associated with dyspepsia as a purely digestive ailment, but rather a response to a more general imbalance in the body. By understanding the root causes of GERD, Dr. Bhandari combines the best in Eastern and Western Medicine and provides personalized treatment plans that drive quick and effective results.</p>
+          <h2>Guaranteed Results</h2>
+          <p>Gastroesophageal reflux disease can be diagnosed relatively quickly, based on your symptoms and in relation to the whole body, rather than a series of isolated systems. The specialists at Thymos Health do not view symptoms associated with indigestion as a purely digestive ailment, but rather a response to a more general imbalance in the body. We combine the best in Eastern and Western Medicine to understand the root cause and provide personalized treatment plans that drive quick and effective results. Our goal is to help you heal and decrease the risk of worsening your healthspan (quality of life) and lifespan (quantity of life).</p>
         </section>
       
       </main>

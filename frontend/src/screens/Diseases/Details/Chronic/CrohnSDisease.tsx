@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const CrohnSDisease = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -19,7 +19,7 @@ export const CrohnSDisease = (): React.JSX.Element => {
 
         
         <section className="disease-section">
-          <h2>WHAT ARE THE MOST COMMON CROHN'S DISEASE SYMPTOMS?</h2>
+          <h2>What Are the Most Common Crohn's Disease Symptoms?</h2>
           <p>We are often eager to enjoy a vast variety of foods, usually not giving a second thought to how they affect our health and, specifically, the digestive system. Stomach aches, bowel problems, and other, uncomfortable symptoms may come and go without us ever seriously considering the need to alter our daily diet. It usually takes a prolonged time of serious discomfort for us to entertain the idea that something might be wrong.</p>
 <p>Crohn's disease symptoms are known to stay in remission and cause no physical problems for certain periods of time, just to be triggered and flare up again, leading to severe discomfort, usually unexpectedly.</p>
 <p>Since inflammation of the lining can occur anywhere in the digestive tract, symptoms may vary. The most typical signs observed are:</p>
@@ -42,7 +42,7 @@ export const CrohnSDisease = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>HOW IS CROHN'S DISEASE DIAGNOSED?</h2>
+          <h2>How Is Crohn's Disease Diagnosed?</h2>
           <p>Diagnosing Crohn's disease may often prove to be a complicated task, given the complexity of symptoms, the varying degree of their severity, and the fact that the signs may not manifest the same way for all patients. It is likely that several different types of tests are needed, after considering your symptoms, their frequency, and seriousness. These examinations may include:</p>
 <ul><li>laboratory tests, showing internal bleeding, inflammation, infection, anemia, and nutritional deficiencies</li>
 <li>imaging technologies, such as X-ray, CT-scan, colonoscopy, and endoscopy</li></ul>
@@ -51,7 +51,7 @@ export const CrohnSDisease = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>WHY IS IT IMPORTANT TO WORK WITH Dr. Payal Bhandari?</h2>
+          <h2>Why Is It Important to Work With Dr. Payal Bhandari?</h2>
           <p>As one of the nation’s top integrative functional medicine physicians, Dr. Bhandari will examine all areas of your lifestyle to be manage your inflammatory bowel disease (IBD).</p>
 <p>While science still has not discovered the exact cause of Crohn's disease, with the help of various scientifically proven allopathic and complementary medicinal methods Dr. Bhandari has been able to help thousands of patients with IBD go into remission for extended periods of time. The goal of treatment, therefore, will always be:</p>
 <ul><li>to control the inflammatory processes, most often with the help of anti-inflammatory drugs</li>

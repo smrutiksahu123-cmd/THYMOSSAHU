@@ -9,24 +9,24 @@ const Journey = (): React.JSX.Element => {
         <div className="journey-steps">
           {[
             "Sign up and complete forms",
-            "Get Labs Drawn",
-            "Schedule First Virtual Visit and get a personalized plan tailored to you",
-            "Reduce Symptoms with regular virtual visits and support from Thymos specialists",
-            "Reverse Autoimmunity and Live Your Best Life",
+            "Get labs drawn",
+            "Schedule first consult and get a personalized plan",
+            "Reduce symptoms with 1:1 consults and support from Thymos specialists",
+            "Reverse Autoimmunity and live your best life",
           ].map((step, index) => (
             <div className="journey-step" key={index}>
-              <picture>
+              {/* <picture>
                 <source srcSet="/img/thymos-journey-footprint.avif" type="image/avif" />
                 <source srcSet="/img/thymos-journey-footprint.webp" type="image/webp" />
                 <img src="/img/thymos-journey-footprint.png" alt="Footprint" className="journey-icon" />
-              </picture>
+              </picture> */}
               <div className="journey-label">Step {index + 1}</div>
               <div className="journey-text">{step}</div>
             </div>
           ))}
-          <a className="learn-more-link" href="/how-we-work">
+          {/* <a className="learn-more-link" href="/how-we-work">
             Learn More →
-          </a>
+          </a> */}
         </div>
         <div className="journey-image">
           <picture>
@@ -36,12 +36,10 @@ const Journey = (): React.JSX.Element => {
           </picture>
         </div>
       </div>
-      <button
-        className="quiz-btn get-started-btn"
-        onClick={() => window.open("https://form.jotform.com/250676778229169", "_blank")}
-      >
-        Get Started
-      </button>
+      <div className="journey-buttons">
+        <a href="/our-approach" className="btn journey-btn">Learn More</a>
+        <a href="https://form.jotform.com/250676778229169" target="_blank" className="btn journey-btn">Get Started</a>
+      </div>
     </section>
   );
 };

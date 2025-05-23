@@ -15,113 +15,125 @@ export const HomepageDesktop = (): React.JSX.Element => {
     <div className="homepage">
       <Navbar />
       {/* Hero Section */}
-      <header className="hero">
-        <div className="hero-text">
-          <h1>Specialty Autoimmune Care,<br />Without Compromise</h1>
+      <header className="hero-video-banner">
+  <video
+    className="hero-bg-video"
+    src="/img/thymos-intro.webm"
+    autoPlay
+    muted
+    loop
+    playsInline
+    preload="auto"
+  />
 
-          <p className="hero-subtext">
-            <em>
-              Convenient and collaborative care for all 150+ autoimmune disorders and mysterious diseases.
-            </em>
-          </p>
+  <div className="hero-overlay" />
 
-          <p>
-            Our data-driven, whole-person approach treats the root cause of autoimmune disorders and optimizes your physical, emotional, and psychological well-being.
-          </p>
+  <div className="hero-video-content">
+  <h1>Specialty Autoimmune Care,<br />Without Compromise</h1>
 
-          <button
-            className="quiz-btn get-started-btn"
-            onClick={() => window.open("https://form.jotform.com/250676778229169", "_blank")}
-          >
-            Get Started
-          </button>
+  <p className="hero-subtext">
+    <em>
+      Convenient and collaborative care for all 150+ autoimmune disorders and mysterious diseases.
+    </em>
+  </p>
 
-          <div className="hero-badges">
-            <div className="badge">
-              <span role="img" aria-label="trusted">👤</span> <strong>Trusted by Thousands</strong>
-            </div>
-            <div className="badge">
-              <span role="img" aria-label="fsa">💲</span> <strong>HSA/FSA-Eligible</strong>
-            </div>
-          </div>
-        </div>
+  <button
+    className="quiz-btn get-started-btn"
+    onClick={() => window.open("https://form.jotform.com/250676778229169", "_blank")}
+  >
+    Join The Waitlist
+  </button>
+</div>
+</header>
 
-        <div className="hero-image-wrapper">
-          <picture>
-        <source srcSet="/img/hero-image-patient-doc.avif" type="image/avif" />
-        <source srcSet="/img/hero-image-patient-doc.webp" type="image/webp" />
-        <img
-          src="/img/hero-image-patient-doc.png"
-          alt="Doctor and patient"
-          className="hero-image"
-          width="760"
-          height="507"
-        />      
-        </picture>
-        </div>
-      </header>
+<section className="hero-followup-section">
+  <div className="hero-followup-container">
+    <p className="hero-followup-text">
+      Our data-driven, whole-person approach treats the root cause of autoimmune disorders and optimizes your physical, emotional, and psychological well-being.
+    </p>
+
+    <div className="hero-badges">
+      <div className="badge">
+        <span role="img" aria-label="trusted">👤</span> <strong>Trusted by Thousands</strong>
+      </div>
+      <div className="badge">
+        <span role="img" aria-label="fsa">💲</span> <strong>HSA/FSA-Eligible</strong>
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* Section 1 - Proven success */}
       <section className="success-section">
-        <h2 className="success-title">Proven Success</h2>
-        <p className="success-subtext">Achieve Long Lasting Results in your Autoimmune Journey</p>
-        <div className="success-content">
-          <div className="success-left">
-            <picture>
+  <div className="success-content">
+    <div className="success-left">
+      <picture>
         <source srcSet="/img/thymos-happy-runner.avif" type="image/avif" />
         <source srcSet="/img/thymos-happy-runner.webp" type="image/webp" />
-        <img src="/img/thymos-happy-runner.png" alt="Happy Runner" />
+        <img src="/img/thymos-happy-runner.png" alt="Happy Runner" className="success-image-large" />
       </picture>
-          </div>
-          <div className="success-right">
-            <div className="success-box"><strong>1.</strong> Receive comprehensive diagnoses and root cause analysis</div>
-            <div className="success-box"><strong>2.</strong> Get personalized treatments based on clinical, psychological, emotional, and epigenetic factors</div>
-            <div className="success-box"><strong>3.</strong> Have regular 1-on-1 virtual sessions with your autoimmune specialists to fine-tune treatment and reversal</div>
-            <div className="success-box"><strong>4.</strong> Enjoy 24/7 access to autoimmune specialists from the comfort of your couch</div>
-          </div>
-          <div className="success-stats">
-          <div className="stats-cards">
-              {[
-                {
-                  title: "Symptoms",
-                  subtitle: "Patient Results",
-                  value: "80%",
-                  note: "within 3 months"
-                },
-                {
-                  title: "Inflammation",
-                  subtitle: "Patient Results",
-                  value: "67%",
-                  note: "within 6 months"
-                },
-                {
-                  title: "Health Burden",
-                  subtitle: "Patient Results",
-                  value: "80%",
-                  note: "within 1 year"
-                }
-              ].map((stat, i) => (
-                <div className="stat-card" key={i}>
-                  <h3 className="stat-title">{stat.title}</h3>
-                  <p className="stat-subtitle">{stat.subtitle}</p>
-                  <div className="stat-metric">
-                    <span className="down-arrow">↓</span>
-                    <span className="stat-value">{stat.value}</span>
-                  </div>
-                  <p className="stat-note">{stat.note}</p>
-                </div>
-              ))}
-          </div>
-            <button
-            className="quiz-btn get-started-btn"
-            onClick={() => window.open("https://form.jotform.com/250676778229169", "_blank")}
-          >
-            Get Started
-          </button>
+    </div>
 
+    <div className="success-right">
+      <div className="success-heading">
+        <h2 className="success-title">Proven Success</h2>
+        <p className="success-subtext">Achieve Long Lasting Results in your Autoimmune Journey</p>
+      </div>
+      <div className="success-box"><strong>1.</strong> Receive comprehensive diagnoses and root cause analysis</div>
+      <div className="success-box"><strong>2.</strong> Get personalized treatments based on clinical, psychological, emotional, and epigenetic factors</div>
+      <div className="success-box"><strong>3.</strong> Have regular 1-on-1 consults with your autoimmune specialists to fine-tune treatment and reversal</div>
+      <div className="success-box"><strong>4.</strong> Enjoy 24/7 access to autoimmune specialists from the comfort of your couch</div>
+    </div>
+
+    <div className="outcomes-section">
+      <h3 className="outcomes-subtitle">
+        Experience what 5,000+ other patients have achieved:
+      </h3>
+
+      <div className="stats-cards">
+        {[
+          {
+            title: "Symptoms",
+            subtitle: "Patient Results",
+            value: "80%",
+            note: "within 3 months",
+          },
+          {
+            title: "Inflammation",
+            subtitle: "Patient Results",
+            value: "67%",
+            note: "within 6 months",
+          },
+          {
+            title: "Health Burden",
+            subtitle: "Patient Results",
+            value: "80%",
+            note: "within 1 year",
+          },
+        ].map((stat, i) => (
+          <div className="stat-card" key={i}>
+            <h3 className="stat-title">{stat.title}</h3>
+            {/* <p className="stat-subtitle">{stat.subtitle}</p> */}
+            <div className="stat-metric">
+              <span className="down-arrow">↓</span>
+              <span className="stat-value">{stat.value}</span>
+            </div>
+            <p className="stat-note">{stat.note}</p>
           </div>
-        </div>
-      </section>
+        ))}
+      </div>
+
+      <button
+        className="quiz-btn get-started-btn"
+        onClick={() =>
+          window.open("https://form.jotform.com/250676778229169", "_blank")
+        }
+      >
+        Join The Waitlist
+      </button>
+    </div>
+  </div>
+</section>
 
       {/* Section 2 - Our Servces */}
       <section id="services" className="services-section">
@@ -149,7 +161,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
               icon: "thymos-services-icon-4.png",
             },
             {
-              title: "Regular Virtual Check-Ins with Autoimmune Specialists",
+              title: "Regular Check-Ins with Autoimmune Specialists",
               desc: "1-on-1 visits with our autoimmune specialists to drive optimal disease reversal",
               icon: "thymos-services-icon-5.png",
             },
@@ -169,20 +181,16 @@ export const HomepageDesktop = (): React.JSX.Element => {
               </div>
             </div>
           ))}
-              <a className="learn-more-link" href="/our-approach">
+              {/* <a className="learn-more-link" href="/our-approach">
                 Learn More →
-              </a>
+              </a> */}
 
         </div>
         <div className="services-cta-wrapper">
           {/* <button className="services-cta">See All Services →</button> */}
-          <button
-            className="quiz-btn get-started-btn"
-            onClick={() => window.open("https://form.jotform.com/250676778229169", "_blank")}
-          >
-            Get Started
-          </button>
-
+          <a href="/our-approach" className="learn-more-btn">
+            Learn More
+          </a>
         </div>
       </section>
 

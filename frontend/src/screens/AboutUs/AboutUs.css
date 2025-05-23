@@ -9,44 +9,64 @@
   
   /* Hero Section */
   .hero-aboutus {
+    position: relative;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-    padding: 60px 40px;
-    background-color: #f9f9f9;
+    padding: 80px 40px;
     gap: 40px;
+    text-align: center;
+    background: url("/img/thymos-about-us-banner.jpeg") center center / cover no-repeat;
+    color: #f1f1f1;
+    z-index: 1;
+    overflow: hidden;
   }
+
+  .hero-aboutus::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.45); /* Adjust the darkness here */
+    z-index: -1;
+  }
+
     
   .hero-aboutus h1 {
     font-size: 2.5rem;
     font-weight: 800;
     margin-bottom: 16px;
+    color: #ffffff;
   }
   
   .hero-aboutus p {
     font-size: 1.1rem;
     max-width: 800px;
     margin: 0 auto 12px;
-    color: #444;
+    color: #eeeeee; /* Lightened for readability on dark background */
   }
   
   .subheadline-aboutus {
     font-weight: 700;
-    color: #ea6047;
+    color: #f9d49a; /* Lighter yellow-orange for contrast */
     font-size: 1.05rem;
   }
-  
+
   /* Meaning Section */
   .meaning-section {
-    padding: 60px 20px;
+    padding: 60px 40px;
     background-color: #ffffff;
     text-align: center;
   }
   
   .meaning-section h2 {
-    font-size: 2rem;
+    font-size: 2.5rem;
+    font-weight: 700;
     margin-bottom: 20px;
+    color: #EA6047;
   }
   
   .meaning-tags {
@@ -85,6 +105,8 @@
     background-color: #f6f6f6;
   }
   
+
+  
   .founder-image img {
     width: 300px;
     border-radius: 12px;
@@ -112,16 +134,49 @@
   .mission-section {
     padding: 60px 20px;
     background-color: #fff;
-    max-width: 800px;
+    max-width: 1200px;
     margin: 0 auto;
     font-size: 1.1rem;
     color: #444;
   }
   
+  .mission-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: nowrap;
+    margin-top: 40px;
+  }
+  
+  .mission-text {
+    flex: 1 1 60%;
+  }
+
+  .mission-text p {
+    margin-bottom: 24px; /* Adds spacing between paragraphs */
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #333;
+  }
+  
+  .mission-image {
+    flex: 1 1 45%;
+    text-align: center;
+  }
+  
+  .mission-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  }
+  
+
   /* Core Values Section */
   .core-values-section {
     padding: 60px 20px;
-    background-color: #e8ebd3;
+    background-color: #f2eaea;
     text-align: center;
   }
   
@@ -146,7 +201,7 @@
     justify-content: flex-start;
     background-color: #fff;
     padding: 32px;
-    border-radius: 16px;
+    border-radius: 0px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
     transition: all 0.3s ease;
     cursor: default;
@@ -195,7 +250,7 @@
 
   
   .leader-profile {
-    background: #f9f9f9;
+    background: #f2f2f2;
     padding: 24px;
     border-radius: 16px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.06);
@@ -211,12 +266,18 @@
   }
   
   
-  .leader-profile img {
+  .leader-profile picture:first-of-type img {
     width: 120px;
     height: 120px;
-    border-radius: 50%;
+    border-radius: 80%;
     object-fit: cover;
     margin-bottom: 16px;
+  }
+  
+
+  .leader-profile picture {
+    display: flex;
+    justify-content: center;
   }
   
   .leader-profile h3 {
@@ -244,36 +305,91 @@
     margin-bottom: 6px;
   }
   
+  .linkedin-link {
+    display: inline-block;
+    margin-top: 16px;
+  }
+  
+  .linkedin-icon {
+    width: 48px;         /* 👈 Adjust size as needed */
+    height: 48px;
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 0;
+    object-fit: contain;
+    display: inline-block;
+    transition: transform 0.3s ease;
+  }
+    
+  .linkedin-link:hover .linkedin-icon {
+    transform: scale(1.15);
+  }
+
   /* Vision */
   .vision-section {
     padding: 60px 20px;
-    background-color: #f2f2f2;
-    text-align: center;
-    font-size: 1.1rem;
-    color: #444;
-    max-width: 800px;
+    background-color: #ffffff;
+    color: #333;
+  }
+  
+  .vision-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 1200px;
     margin: 0 auto;
+  }
+  
+  .vision-text {
+    flex: 1 1 50%;
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+  
+  .vision-text p {
+    margin-bottom: 24px;
+  }
+  
+  .vision-image {
+    flex: 1 1 45%;
+    text-align: center;
+  }
+  
+  .vision-image img {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   }
   
   /* Join Us Section */
   .join-section {
-    padding: 60px 20px;
-    background: #f6f6f6;
+    padding: 80px 140px; /* Increased vertical & horizontal padding */
+    background: #ffffff;
     text-align: center;
-    margin-top: 60px;
+    margin-top: 80px; /* Increased spacing before this section */
   }
   
   .join-section h2 {
     font-size: 2rem;
     font-weight: 700;
-    margin-bottom: 16px;
+    margin-bottom: 20px;
   }
   
-  .waitlist-signup p {
-    font-size: 1rem;
-    margin-bottom: 12px;
+  .waitlist-signup {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 24px 32px; /* More horizontal padding inside box */
+    border-radius: 8px;
   }
   
+  .community-headline {
+    margin-top: 40px; /* More space above */
+    font-size: 1.15rem;
+    margin-bottom: 20px;
+  }
+
   .get-started-btn {
     background-color: #ea6047;
     color: #fff;
@@ -316,8 +432,40 @@
     .founder-text {
       text-align: left;
     }
+    .mission-content {
+      flex-direction: column;
+    }
+  
+    .mission-text,
+    .mission-image {
+      flex: 1 1 100%;
+      max-width: 100%;
+    }
+  
+    .mission-image {
+      margin-top: 24px;
+    }
+
     .values-grid {
         grid-template-columns: 1fr; /* ✅ 1 column for mobile */
       }  
+
+      .vision-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    
+      .vision-text,
+      .vision-image {
+        flex: 1 1 100%;
+        max-width: 100%;
+      }
+      .join-section {
+        padding: 10px 20px; /* Increased vertical & horizontal padding */
+        background: #ffffff;
+        text-align: center;
+        margin-top: 80px; /* Increased spacing before this section */
+      }
+    
     }
   

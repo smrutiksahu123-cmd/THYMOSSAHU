@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const HighBloodPressure = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -19,7 +19,7 @@ export const HighBloodPressure = (): React.JSX.Element => {
 
         
         <section className="disease-section">
-          <h2>WHAT IS HYPERTENSION?</h2>
+          <h2>What Is Hypertension?</h2>
           <p>Our heart pumps blood throughout the body to deliver nutrients and oxygen to each part of the body. The blood pressure is a measure of the force required for blood to circulate through the blood vessels and pump blood throughout the body. Hypertension is when there is too much pressure in the blood vessels. This excessive chronically high pressure damages the blood vessels and cause major health problems. Some of the complications include:</p>
 <ul><li>An enlarged or weakened heart which fails to pump enough blood through the body and eventually causes heart failure.</li>
 <li>An aneurysm, an abnormal bulge in the wall of the artery. When an aneurysm bursts, it causes severe bleeding, and possible immediate death.</li>
@@ -29,7 +29,7 @@ export const HighBloodPressure = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>CAUSES OF HYPERTENSION</h2>
+          <h2>Causes of Hypertension</h2>
           <p>Hypertension is mainly caused by lifestyle and diet choices.  Some of the most common causes of hypertension are:</p>
 <ul><li>Regular consumption of alcohol (more than 2 drinks per setting for men and 1 drink per setting for women)</li>
 <li>Regular tobacco use</li>
@@ -48,7 +48,7 @@ export const HighBloodPressure = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>DIAGNOSIS AND Treatment</h2>
+          <h2>Diagnosis and Treatment</h2>
           <p>There are two important numbers when blood pressure is taken using a sphygmomanometer: systolic pressure and diastolic pressure.</p>
 <ul><li>Systolic pressure is the first number and also the higher number. This reading is taken when the heart contracts.</li>
 <li>Diastolic pressure is the second number and also the lower number. This reading is taken when the heart relaxes and fills up with blood.</li></ul>
@@ -59,8 +59,8 @@ export const HighBloodPressure = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>GUARANTEED RESULTS</h2>
-          <p>If you suffer from high blood pressure and are worried about suffering complications, work with the nation’s leading expert on integrative functional medicine. By caring for the whole person, rather than a series of isolated organ systems, Dr. Bhandari understands the root causes of diseases and provides personalized treatment plans which drive quick and effective results.</p>
+          <h2>Guaranteed Results</h2>
+          <p>To learn exactly what you need to do to prevent and reverse complications associated with your condition, work with Thymos Health, the nation’s leading experts in integrative functional medicine. We combine the best in Eastern and Western Medicine to understand the root causes of diseases and provide personalized treatment plans that drive quick and effective results. By caring for the whole person, rather than a series of isolated organ systems, we help you heal and improve your healthspan (quality of life) and lifespan (quantity of life).</p>
         </section>
       
       </main>

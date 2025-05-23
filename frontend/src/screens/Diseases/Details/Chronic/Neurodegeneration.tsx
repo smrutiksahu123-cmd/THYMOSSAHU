@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const Neurodegeneration = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -19,9 +19,8 @@ export const Neurodegeneration = (): React.JSX.Element => {
 
         
         <section className="disease-section">
-          <h2>GUARANTEED RESULTS</h2>
-          <p>Happy people can stave off worsening of neurodegeneration five to ten-folds more effectively if they are have a positive attitude versus someone who is pessimistic. If you are a half-glass full person and are suffering from decline in cognitive function, contact Dr. Payal Bhandari M.D. She has over 20 years of experience helping thousands of patients decrease the rate of nerve cell damage.</p>
-<p>During your initial consultation Dr. Payal Bhandari, M.D. will take a thorough intake of your medical history and analyze all diagnostic tests previously done. Using these findings and state of the art diagnostic testing, she will uncover all potential causes. A personalized treatment plan is devised that focuses on decreasing the inflammation in the brain and nervous system responsible for most symptoms followed by increasing the rate of growing new, healthy brain tissue. Patients are thrilled to finally have hope that they can keep their disease at bay for years and even be cured.</p>
+          <h2>Guaranteed Results</h2>
+          <p>To learn exactly what you need to do to prevent and reverse complications associated with your condition, work with Thymos Health, the nation’s leading experts in integrative functional medicine. We combine the best in Eastern and Western Medicine to understand the root causes of diseases and provide personalized treatment plans that drive quick and effective results. By caring for the whole person, rather than a series of isolated organ systems, we help you heal and improve your healthspan (quality of life) and lifespan (quantity of life).</p>
         </section>
       
       </main>

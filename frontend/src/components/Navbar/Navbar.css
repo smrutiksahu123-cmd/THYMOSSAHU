@@ -58,6 +58,21 @@
   color: #333;
 }
 
+.nav-left a:hover,
+.nav-right a:hover,
+.mobile-nav a:hover {
+  text-decoration: underline;
+  color: #ea6047;
+  transition: color 0.2s ease;
+}
+
+.nav-left a.active,
+.nav-right a.active {
+  color: #ea6047;
+  font-weight: 600;
+}
+
+
 /* Quiz Button */
 .quiz-btn {
   padding: 8px 16px;

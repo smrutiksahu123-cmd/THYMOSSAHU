@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const HighCholesterol = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -26,7 +26,7 @@ export const HighCholesterol = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>MYTH #1: CHOLESTEROL HAS NO FUNCTION AND SHOULD BE AS NEAR TO ZERO AS POSSIBLE</h2>
+          <h2>Myth #1: Cholesterol Has No Function and Should Be as Near to Zero as Possible</h2>
           <p>Cholesterol has four primary functions which the body cannot live without:</p>
 <ul><li>To make cell membranes</li>
 <li>To produce vitamin D</li>
@@ -36,7 +36,7 @@ export const HighCholesterol = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>MYTH #2: ALL CHOLESTEROLS ARE CREATED EQUAL</h2>
+          <h2>Myth #2: All Cholesterols Are Created Equal</h2>
           <p>There are two different kinds of cholesterol. One is good for the body, and the other is bad. Here is the difference:</p>
 <ul><li>Low-density lipoprotein (LDL):This type is called the “bad cholesterol” as it causes plaque build-up in the arteries, which increases the risk of stroke and heart disease.</li>
 <li>High-density lipoprotein (HDL):This type is called the “good cholesterol.” HDL protects the arteries by lowering the amount of plaque in the bloodstream, having the opposite impact as LDL.</li></ul>
@@ -44,7 +44,7 @@ export const HighCholesterol = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>MYTH #3: CHOLESTEROL LEVELS ARE ONLY AFFECTED BY WHAT WE EAT</h2>
+          <h2>Myth #3: Cholesterol Levels Are Only Affected by What We Eat</h2>
           <p>It is true that food has an impact on our cholesterol levels, but you can follow a low-cholesterol diet and still have high cholesterol. Here is a list of other factors that can cause high cholesterol:</p>
 <ul><li>Consuming alcohol, red meat, poultry, fish, dairy products, eggs, fish, refined sugar, and processed GMO grains (e.g., wheat, corn, soy, rice)</li>
 <li>Thyroid gland dysfunction</li>
@@ -59,21 +59,21 @@ export const HighCholesterol = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>MYTH #4:  ALL FATS ARE BAD</h2>
+          <h2>Myth #4:  all Fats Are Bad</h2>
           <p>There are good fats and bad fats. Our bodies need to consume fat as it is a primary source of energy. Fat also helps absorb vitamins and minerals, prohibits blood clotting and inflammation, and strengthens muscle movement.</p>
 <p>Many low-fat and fat-free foods contain high amounts of salt and sugar to make up for the flavor and texture. High sugar will spike your insulin and triglyceride levels, and increase the risk of many diseases. Hence, low-fat and fat-free foods are not realistically good for you. It is important to know the difference between healthy and unhealthy fats and how they affect our body.</p>
         </section>
       
 
         <section className="disease-section">
-          <h2>HEALTHY FATS</h2>
+          <h2>Healthy Fats</h2>
           <p>Unsaturated fats are good for your body and lower the risk of diseases. There are two broad categories: monounsaturated and polyunsaturated fats. These fats reduce harmful LDL cholesterol and lower triglycerides. They decrease blood pressure, help prevent heart disease and stroke, and may even decrease the risk of autoimmune diseases like rheumatoid arthritis.</p>
 <p>Unsaturated fats are liquid at room temperature. Foods that contain unsaturated fats include plant oils (e.g. olive, canola, sunflower, flax, avocado, and peanut), avocados, omega-3 fatty acid foods like nuts and seeds (e.g. walnuts, and flax and chia seeds), and plant-based oils. Avoid all animal sources is considered best.</p>
         </section>
       
 
         <section className="disease-section">
-          <h2>UNHEALTHY FATS</h2>
+          <h2>Unhealthy Fats</h2>
           <p>Trans fats is a byproduct from hydrogenation, a process which turns healthy oils into solids and gives it a longer shelf life. These fats are harmful and increase the risk of heart disease, stroke, and other chronic diseases. They contribute to insulin resistance and the development of diabetes.</p>
 <p>Foods containing trans fats include fast foods, processed foods, commercially baked goods, and margarine. These foods are detrimental to your health even in small quantities and should be avoided altogether.</p>
 <p>Saturated fats from red meat, dairy products (i.e.,  milk, butter, cheese, cream, ice cream, and cottage cheese), poultry, and eggs are all harmful, especially when consumed more than once a week.</p>
@@ -81,7 +81,7 @@ export const HighCholesterol = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>Heart Disease (also referred to as CVD = cardiovascular disease)</h2>
+          <h2>Heart Disease (also Referred to as Cvd = Cardiovascular Disease)</h2>
           <p>Our cardiovascular system is an intricate network of blood vessels that continuously delivers nutrient-rich blood to and from the heart. This system is one of the core structures of human physiology. Its health and well-being is the cornerstone of the proper working and balance of our body. When optimally functioning, we are much more likely to experience vigorous physical health and energy levels, living an active and fulfilling lifestyle, even at advanced ages.</p>
 <p>A century ago illnesses like CVD, diabetes, and obesity were extremely rare. They primarily struck only the rich compared to today striking all socioeconomic classes and ethnicities. Our genes cannot transform rapidly within just a century. Now every 3rd person in the U.S. is suffering from CVD with over 600,000 Americans dead each year frompreventable cardiovascular diseases. Stroke is the leading cause of death from CVD in the U.S. and many other first-world countries. Men and women being affected equally.</p>
 <p>According to the World Health Organization’s (WHO) statistics, 60% of CVD patients are South Asians. Compared to other ethnic groups South Asians often have a lower body mass index (BMI) but more visceral fat around the abdominal organs that increases their risk of CVD.  The biggest accelerator for CVD is adapting a Western lifestyle associated with consuming a nutrient-poor, calorie-dense diet, sedentary lifestyles, poor sleeping habits, high levels of chronic stress, and other environmental factors.</p>
@@ -96,7 +96,7 @@ export const HighCholesterol = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>What Factors Put You at Risk for Having a Stroke and cvd?</h2>
+          <h2>What Factors Put You at Risk for Having a Stroke and Cvd?</h2>
           <p>A stroke usually occurs as the result of a combination of multiple health risks. It is imperative to eliminate these risks as much as possible, since the culmination of these factors increases the likelihood of experiencing a stroke.</p>
 <p>The most common risk factors include:</p>
 <ul><li>High blood pressure</li>
@@ -113,7 +113,7 @@ export const HighCholesterol = (): React.JSX.Element => {
 
         <section className="disease-section">
           <h2>Make the Change</h2>
-          <p>There’s no magic one-size-fix-all solution to cure high cholesterol and cardiovascular disease. Integrative medicine utilizes a preventive approach to diagnose patients with cardiovascular diseases and to help reverse these diseases. To learn exactly what you need to do to prevent and reverse your risk of developing major complications associated with CVD, work with the nation’s leading expert in integrative functional medicine. Dr. Payal Bhandari M.D. combines the best in Eastern and Western Medicine to understand the root causes of diseases and provides personalized treatment plans that drive quick and effective results.</p>
+          <p>To learn exactly what you need to do to prevent and reverse complications associated with your condition, work with Thymos Health, the nation’s leading experts in integrative functional medicine. We combine the best in Eastern and Western Medicine to understand the root causes of diseases and provide personalized treatment plans that drive quick and effective results. By caring for the whole person, rather than a series of isolated organ systems, we help you heal and improve your healthspan (quality of life) and lifespan (quantity of life).</p>
         </section>
       
       </main>

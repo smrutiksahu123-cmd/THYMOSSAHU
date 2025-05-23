@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const InterstitialCystitisRecurrentUtiS = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -19,7 +19,7 @@ export const InterstitialCystitisRecurrentUtiS = (): React.JSX.Element => {
 
         
         <section className="disease-section">
-          <h2>Interstitial Cystitis and Recurrent UTI's</h2>
+          <h2>Interstitial Cystitis and Recurrent Uti's</h2>
           <p>Interstitial Cystitis (IC) is a general term for chronic bladder pain and is commonly diagnosed when a patient consistently presents with UTI symptoms with or without positive urine culture. It is caused by chronic inflammation of the bladder associated with suboptimal clearance of toxic waste.</p>
 <p>A person diagnosed with IC may suffer from urgency to urinate, a frequency of urination, pelvis pain and pressure, low back pain, vaginal discomfort or any one of these symptoms.</p>
 <p>IC responds extremely well to an alkaline diet, increased water hydration, decreased stress and supplements which support the immune system.</p>

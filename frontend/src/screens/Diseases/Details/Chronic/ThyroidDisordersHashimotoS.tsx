@@ -5,9 +5,9 @@ import "../../ChronicDiseaseDetail.css";
 
 export const ThyroidDisordersHashimotoS = (): React.JSX.Element => {
   return (
-    <div className="disease-detail-page">
+    <div className="chronic-disease-page">
       <Navbar />
-      <main className="disease-detail-main">
+      <main className="chronic-disease-main">
         <section className="disease-hero">
           <div className="back-link">
             <a href="/conditions" className="back-to-list">
@@ -26,7 +26,7 @@ export const ThyroidDisordersHashimotoS = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>What is the Thyroid?</h2>
+          <h2>What Is the Thyroid?</h2>
           <p>The thyroid is a butterfly-shaped gland that is located low on the front of the neck. The thyroid produces many important hormones that govern how your body functions, from your heart to your digestive system to your mood.</p>
         </section>
       
@@ -79,8 +79,8 @@ export const ThyroidDisordersHashimotoS = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>GUARANTEED RESULTS</h2>
-          <p>If you suspect that your thyroid may not be working well or have been diagnosed with a thyroid disorder and want additional support, contact Dr. Payal Bhandari M.D. As the nation’s leading expert in integrative and functional medicine, Dr. Bhandari has helped thousands of patients suffering with autoimmune and endocrine disorders, such as Hashimoto’s, uncover the root cause of their diseases and provide personalized treatment plans which drive quick and effective results. Some patients have even been able to stop taking thyroid medication and experience remarkable improvements in their overall vitality.</p>
+          <h2>Guaranteed Results</h2>
+          <p>To learn exactly what you need to do to prevent and reverse complications associated with your condition, work with Thymos Health, the nation’s leading experts in integrative functional medicine. We combine the best in Eastern and Western Medicine to understand the root causes of diseases and provide personalized treatment plans that drive quick and effective results. By caring for the whole person, rather than a series of isolated organ systems, we help you heal and improve your healthspan (quality of life) and lifespan (quantity of life).</p>
         </section>
       
       </main>

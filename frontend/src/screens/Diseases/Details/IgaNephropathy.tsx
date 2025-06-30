@@ -54,11 +54,6 @@ family history
 of IgA is associated with 10% of reported cases.</p>
         </section>
 
-<section className="disease-section" key="Read More">
-            <h2>Read More</h2>
-            <p>Claire’s Story: Gender Bias & The Long Road to Diagnosis</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

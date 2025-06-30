@@ -34,39 +34,17 @@ Although the exact cause is unknown, fibromyalgia is believed to result from a c
 
         <section className="disease-section" key="Common Symptoms">
             <h2>Common Symptoms</h2>
-            <p>Widespread pain
-– Persistent, dull aching that affects both sides of the body and occurs above and below the waist.
-Fatigue
-– Even after adequate sleep, individuals often feel exhausted due to disrupted rest.
-Cognitive issues (“fibro fog”)
-– Difficulty concentrating, remembering, or staying focused.
-Sleep disturbances
-– Restless sleep, insomnia, or sleep disorders like restless leg syndrome.
-Sensory sensitivity
-– Increased sensitivity to light, noise, temperature, or touch.</p>
+            <p>Headaches, irritable bowel, fatigue, sleep issues, joint stiffness, brain fog (i.e., difficulty concentrating, remembering, or staying focused), tingling and numbness, anxiety, mood issues (i.e., depression, emotional sensitivity, or anxiety), generalized pain, restless leg, sensitivity to cold or heat, bladder dysfunction, painful menses, dizziness.</p>
         </section>
 
 <section className="disease-section" key="Coexisting Diseases and Conditions">
             <h2>Coexisting Diseases and Conditions</h2>
-            <p>Fibromyalgia frequently overlaps with other chronic conditions, including:
-Autoimmune & inflammatory diseases:
-Rheumatoid arthritis
-,
-lupus
-,
-Sjögren’s syndrome
-.
-Chronic pain syndromes:
-Irritable bowel syndrome (IBS), temporomandibular joint disorder (TMJ), migraines.
-Mental health conditions:
-Depression, anxiety, post-traumatic stress disorder (PTSD).
-Sleep disorders:
-Insomnia, obstructive sleep apnea, restless legs syndrome.</p>
+            <p>Fibromyalgia frequently overlaps with other chronic conditions, including: autoimmune & inflammatory diseases, such as rheumatoid arthritis, lupus , sjögren’s syndrome . chronic pain syndromes: irritable bowel syndrome (IBS), temporomandibular joint disorder (TMJ), migraines, mental health conditions (i.e., depression, anxiety, and post-traumatic stress disorder), sleep disorders (i.e., insomnia, obstructive sleep apnea, and restless legs syndrome), and interstitial cystitis/painful bladder syndrome.</p>
         </section>
 
 <section className="disease-section" key="Risk Factors and Prevalence">
             <h2>Risk Factors and Prevalence</h2>
-            <p>Women are diagnosed more often than men, suggesting a potential hormonal or genetic influence. Family history also plays a role, as individuals with relatives who have fibromyalgia are more likely to develop the condition. Some infections, including viral or bacterial illnesses, have been linked to triggering or worsening symptoms. Physical or emotional trauma, such as injuries or post-traumatic stress disorder (PTSD), is another potential trigger. Additionally, people with other chronic illnesses, such as rheumatoid arthritis or lupus, have a higher risk of developing fibromyalgia, indicating a possible connection between autoimmune conditions and central pain processing dysfunction.</p>
+            <p>The Center for Disease Control and Prevention claims that about 4 million Americans suffer from fibromyalgia. Women are diagnosed more often than men, suggesting a potential hormonal influence. Family history also plays a role, as individuals with relatives who have fibromyalgia are more likely to develop the condition. Some infections, including viral or bacterial illnesses, have been linked to triggering or worsening symptoms. Physical or emotional trauma, such as injuries or post-traumatic stress disorder (PTSD), is another potential trigger. Years of poor posture, sedentary lifestyle, the standard Western diet, being overweight, and wearing high heels can be potential contributing factors. Additionally, people with other chronic illnesses, such as rheumatoid arthritis or lupus, have a higher risk of developing fibromyalgia, indicating a possible connection between autoimmune conditions and central pain processing dysfunction.</p>
         </section>
 
         

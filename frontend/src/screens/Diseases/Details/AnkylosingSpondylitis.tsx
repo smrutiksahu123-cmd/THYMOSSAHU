@@ -58,12 +58,6 @@ psoriasis, Crohn’s disease, and ulcerative colitis may be more likely to devel
 .</p>
         </section>
 
-<section className="disease-section" key="Read More">
-            <h2>Read More</h2>
-            <p>Justin’s Story: Braving the Sacrifices That Come with Chronic Illness
-Living with an autoimmune disease is difficult, even when you have a strong support system. This autoimmune story is shared from the perspective of Justin’s mother, Katrina, who has been caring for her son since his ankylosing spondylitis diagnosis. Guided by faith and a mother’s love, Katrina continues to advocate for her son. Here, she reflects on Justin’s battle with debilitating illness, his eventual diagnosis, and the many sacrifices made along the way.</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

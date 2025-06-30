@@ -55,7 +55,7 @@ export const AboutUs = (): React.JSX.Element => {
           personalized solutions tailored to your body, mind, and spirit’s unique
           needs.
         </p>
-        <p className="subheadline-aboutus">Trusted by 10,000+ People</p>
+        <p className="subheadline-aboutus">Trusted by 5,000+ People</p>
       </section>
 
       <section className="meaning-section">
@@ -109,7 +109,7 @@ export const AboutUs = (): React.JSX.Element => {
             She combines the best in scientifically based Western and Eastern Medicine
             to understand the root cause and tailor care based on each patient’s unique
             physical, emotional, psychological, and epigenetic profile. Dr. Bhandari has
-            successfully treated more than 10,000 patients with various autoimmune
+            successfully treated more than 5,000 patients with various autoimmune
             disorders and complex, mysterious conditions.
           </p>
         </div>

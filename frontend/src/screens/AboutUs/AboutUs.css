@@ -3,7 +3,7 @@
     font-family: 'Montserrat', sans-serif;
     color: #212121;
     line-height: 1.6;
-    overflow-x: hidden;
+    overflow-x: visible;
     background-color: #fff;
   }
   
@@ -39,7 +39,7 @@
     font-size: 2.5rem;
     font-weight: 800;
     margin-bottom: 16px;
-    color: #ffffff;
+    color: #e5f3ff;
   }
   
   .hero-aboutus p {
@@ -176,7 +176,7 @@
   /* Core Values Section */
   .core-values-section {
     padding: 60px 20px;
-    background-color: #f2eaea;
+    background-color: #ede7e3 !important;
     text-align: center;
   }
   
@@ -199,7 +199,7 @@
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    background-color: #fff;
+    background-color: #f8f5f0;
     padding: 32px;
     border-radius: 0px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
@@ -218,7 +218,7 @@
     font-size: 1.1rem;
     font-weight: 700;
     margin-bottom: 12px;
-    color: #111;
+    color: #02302d;
   }
   
   .value-desc {
@@ -230,7 +230,7 @@
   .leadership-section {
     padding: 60px 20px;
     text-align: center;
-    background-color: #fff;
+    background-color: #f6f6f6;
   }
   
   .leadership-section h2 {
@@ -250,7 +250,7 @@
 
   
   .leader-profile {
-    background: #f2f2f2;
+    background: #ffffff;
     padding: 24px;
     border-radius: 16px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.06);
@@ -366,7 +366,7 @@
   /* Join Us Section */
   .join-section {
     padding: 80px 140px; /* Increased vertical & horizontal padding */
-    background: #ffffff;
+    background: #f6f6f6;
     text-align: center;
     margin-top: 80px; /* Increased spacing before this section */
   }

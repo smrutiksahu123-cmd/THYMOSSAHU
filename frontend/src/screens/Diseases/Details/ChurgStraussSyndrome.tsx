@@ -48,18 +48,6 @@ asthma or nasal allergies
 is the main risk factor for developing EGPA, and typically precedes EGPA onset by 5 to 9 years.</p>
         </section>
 
-<section className="disease-section" key="For Medical Professionals">
-            <h2>For Medical Professionals</h2>
-            <p>Tune in to
-this webcast
-to hear expert faculty as they discuss:
-EGPA diagnosis and patient assessment
-Relating EGPA pathophysiology to treatment targets
-The latest clinical trial data evaluating new and emerging therapies
-Strategies for effective multidisciplinary management
-Ask the Expert Q&A</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

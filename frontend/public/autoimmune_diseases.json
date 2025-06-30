@@ -177,9 +177,7 @@
     "details": {
       "Common Symptoms": "Inflammation, pain, and stiffness in the shoulders, hips, ribs, heels, and small joints of the hands and feet, pain, stiffness, and inflammation in other joints, difficulty taking deep breaths if the joints connecting the ribs are affected, feeling fatigued, loss of appetite and weight loss, skin rashes, and abdominal pain and loose bowel movements. In rare cases, swelling or irritation of the eye and vision changes can occur, and in even more rare cases, the lungs and heart can be affected.",
       "Coexisting Diseases and Conditions": "Psoriasis\n, osteoporosis,\nCrohn’s disease\n, and\nulcerative colitis\n.",
-      "Risk Factors and Prevalence": "If you have family members with AS, you are at a higher risk of having AS, too\n. Age, sex, and coexisting autoimmune diseases can also play a role in increasing risk. Symptoms of AS have typically been shown to develop\nbefore the age of 45\nand\naffect males more often than females\n. In addition, people who have\npsoriasis, Crohn’s disease, and ulcerative colitis may be more likely to develop the disease\n.",
-      "Read More": "Justin’s Story: Braving the Sacrifices That Come with Chronic Illness\nLiving with an autoimmune disease is difficult, even when you have a strong support system. This autoimmune story is shared from the perspective of Justin’s mother, Katrina, who has been caring for her son since his ankylosing spondylitis diagnosis. Guided by faith and a mother’s love, Katrina continues to advocate for her son. Here, she reflects on Justin’s battle with debilitating illness, his eventual diagnosis, and the many sacrifices made along the way."
-    },
+      "Risk Factors and Prevalence": "If you have family members with AS, you are at a higher risk of having AS, too\n. Age, sex, and coexisting autoimmune diseases can also play a role in increasing risk. Symptoms of AS have typically been shown to develop\nbefore the age of 45\nand\naffect males more often than females\n. In addition, people who have\npsoriasis, Crohn’s disease, and ulcerative colitis may be more likely to develop the disease\n."    },
     "research": [
       {
         "title": "Role of the microbiome and its metabolites in ankylosing spondylitis",
@@ -1198,15 +1196,14 @@
     ]
   },
   {
-    "name": "Celiac disease",
+    "name": "Celiac Disease",
     "slug": "celiac-disease",
-    "description": "Also known as celiac sprue or gluten-sensitive enteropathy, celiac disease causes damage to the small intestine in response to gluten consumption. Gluten is a protein found in wheat, barley, and rye products. Over time the damage to the small intestine’s lining often causes systemic symptoms and damage.\nSometimes an individual experiences no symptoms, which is known as asymptomatic celiac disease.",
+    "description": "Celiac disease is also known as celiac sprue or gluten-sensitive enteropathy. It occurs when the gut is unable to break down the protein gluten, commonly found in grains such as wheat, barley, and rye. Undigested food particles damage the gut lining, leak into the bloodstream, and trigger inflammation.",
     "image": "/img/diseases/celiac-disease.png",
     "details": {
-      "Common Symptoms": "The symptoms and signs can be categorized as digestive-related or non-digestive-related. Furthermore,\nthe experiences of adults with celiac disease may be somewhat different from those of children.\nDiarrhea,\nconstipation – chronic or intermittent,\nbloating,\npain (abdominal, intractable, severe, chronic),\nnausea,\nvomiting,\nweight loss/\ninability to gain weight, nutritional\nmalabsorption,\nswollen belly,\npale or particularly pungent stool,\nfailure to crawl on stomach at 6 months and failure to settle and difficulty sleeping (for infants), m\nouth ulcers, h\neadaches, m\nigraines, f\natigue, d\nizziness, p\nalpitations/arrhythmia, j\noint and bone pain, b\none growth issues (e.g., jaw, and/or stature),\nloss of menstruation, d\nelayed puberty, s\neizures, f\nrequency of urination, e\nmotional volatility, a\nnxiety, d\nepression, a\nnemia, failure to form t\nooth enamel, c\nhronic or frequent sinus infections, i\nncreased frequency of childhood and other diseases/illnesses, o\nsteoporosis, o\nsteomalacia, s\nkin rashes, eczema, i\nnsomnia,\nlactose intolerance, v\nision changes or decline, t\nremors,\nbalance issues,\ntingling or numbness in hands and/or feet,\ncognitive difficulties such as short and/or long-term memory loss, foggy brain, attention deficits,\npoor muscle coordination, frequent bruising (often brown in appearance), and f\nainting.",
-      "Coexisting Diseases and Conditions": "This\narticle\n, published in the peer-reviewed journal Nutrients, details a review of skin conditions seen in children with celiac disease. Some key takeaways include:\n•\nDermatitis Herpetiformis\n:\nis a skin manifestation of celiac disease that causes an itchy, burning rash. It is mostly seen in adult patients with celiac disease, with the average onset occurring between 30-40 years of age. It resolves itself with the removal of gluten from the diet, and typically only flares upon gluten ingestion.\n•\nChronic Urticaria:\nChildren with celiac disease were found to be at a significantly higher risk of developing chronic urticaria than the general pediatric population. While the relationship between the two isn’t clear, the gluten-free diet helps to induce remission in both diseases.\n•\nAtopic Dermatitis:\nDespite some conflicting data and no definitive link between the two, celiac disease testing is still encouraged if a child presents with atopic dermatitis, as it is frequently associated with environmental allergies and food allergies.\n•\nVitiligo\n:\nAn increased frequency of celiac disease has been found in children with vitiligo.\nOther coexisting diseases and conditions include\ntype 1 diabetes\n, pernicious anemia, osteoporosis (loss of bone density)/osteomalacia (bone softening), hyposplenism (limited/reduced spleen function),\nSjögren’s syndrome\n, autoimmune thyroid disorders, connective tissue disease, IgA deficiency, Postural Orthostatic Tachia Cardiac Syndrome (POTS), and liver and biliary tract disorders.",
-      "Risk Factors and Prevalence": "HLA-DQ2 or HLA-DQ8 genes, with environmental triggers of ingestion of gluten. Note that approximately 40% of the population has these genes, but only about 3% of this group has celiac disease.\nIn rare cases, it has been reported that celiac disease has been triggered by pregnancy, childbirth, or viral infection, including Covid-19.  However, in some of these cases, celiac disease or gluten intolerance was already present and the triggers worsened the disease.\nOne current school of thought holds that celiac disease may be a spectrum of gluten intolerance and that those with gluten intolerance with no evidence of intestinal villi damage have a milder form of celiac disease.\nRisk factors include related family members with celiac disease or, with lesser percentages, other autoimmune diseases such as\ndermatitis herpetiformis\n,\ntype 1 diabetes\n, Down syndrome or Turner syndrome, autoimmune thyroid disease, microscopic colitis, or\nAddison’s\n.",
-      "Wondering If You Have Celiac Disease?": "That can be a difficult question to answer, as CD can develop in childhood or adulthood, involve gastrointestinal or seemingly unrelated symptoms, or even present as asymptomatic. Symptoms such as abdominal bloating and pain, fatigue, joint pain, depression, anxiety, migraines, and seizures can easily be mistaken as signs of other issues and autoimmune conditions, including IBS, Crohn’s disease, and thyroid and hormone problems.\nThankfully, knowledge of this particular autoimmune disease has increased over the past few decades and we now have ample resources at our fingertips.\nThe Celiac Disease Foundation has compiled a\nhelpful guide\nto classical and non-classical CD, as well as common\nsymptoms of celiac disease\n, including digestive symptoms in children and non-digestive-related symptoms more commonly found in adults.\nIf you’re concerned you may have celiac disease, head over to their\nscreening and diagnosis pages\nto get more information about the next steps to take."
+      "Common Symptoms": "The symptoms and signs of Celiac disease can be categorized as digestive-related or non-digestive-related, and present differently in children versus adults. The severity of symptoms can negatively impact sleep, mood, emotional regulation, cognitive function, and daily quality of life. Recurrent digestive symptoms include diarrhea, constipation, bloating, abdominal pain, nausea, vomiting, and pale or smelly stool. Others may experience mouth ulcers, headaches/migraines, fatigue, dizziness, heart palpitations/arrhythmia, joint pain, bone discomfort, seizures, urinary frequency, tremors, poor muscle coordination / balance issues, tingling or numbness in hands and/or feet. Malabsorption of nutrients can lead to various vitamin and mineral deficiencies that can present as weight loss or inability to gain weight, failure to reach developmental milestones or form tooth enamel, loss of menstruation, abnormal bone growth (especially of jaw and stature), frequent bruising, and fainting.",
+      "Coexisting Diseases and Conditions": "Skin conditions (i.e., Dermatitis Herpetiformis, Chronic Urticaria, Atopic Dermatitis/Eczema, and Vitiligo), Type 1 or 2 Diabetes, Pernicious Anemia, bone loss (Osteoporosis), bone softening (Osteomalacia), recurrent infections due to reduced spleen and gut function, Sjögren’s Syndrome, Autoimmune Thyroid Disorders, Connective Tissue Disease, IgA Deficiency, Postural Orthostatic Tachycardia Syndrome (POTS), Liver and Biliary Tract Disorders, food intolerance or allergic reactions, vision problems, cognitive impairment (such as memory issues, foggy brain, and attention deficit), and emotional dysregulation (i.e., anxiety, depression, and heightened pain sensitivity).",
+      "Risk Factors and Prevalence": "HLA-DQ2 or HLA-DQ8 genes, with environmental triggers of ingestion of gluten. Note that approximately 40% of the population has these genes, but only about 3% of this group has Celiac disease. In rare cases, it has been reported that Celiac disease has been triggered by pregnancy, childbirth, or viral infection, including COVID-19. However, in some of these cases, Celiac disease or gluten intolerance was already present and the triggers worsened the disease. One current school of thought holds that Celiac disease may be a spectrum of gluten intolerance and that those with gluten intolerance with no evidence of intestinal villi damage have a milder form of Celiac disease. Risk factors include related family members with Celiac disease or, with lesser percentages, other autoimmune diseases such as Dermatitis Herpetiformis, Type 1 Diabetes, Down Syndrome or Turner Syndrome, Autoimmune Thyroid Disease, Microscopic Colitis, or Addison’s."
     },
     "research": [
       {
@@ -1378,9 +1375,7 @@
     "details": {
       "Common Symptoms": "Asthma, hay fever, weight loss, joint and muscle pain, fatigue, cough, benign growths in the nose (polyps), numbness and tingling, rash, abdominal pain, blood in urine or stools, and shortness of breath.",
       "Coexisting Diseases and Conditions": "Asthma, kidney disease, sinusitis, polyneuropathy, and myocarditis.",
-      "Risk Factors and Prevalence": "A history of\nasthma or nasal allergies\nis the main risk factor for developing EGPA, and typically precedes EGPA onset by 5 to 9 years.",
-      "For Medical Professionals": "Tune in to\nthis webcast\nto hear expert faculty as they discuss:\nEGPA diagnosis and patient assessment\nRelating EGPA pathophysiology to treatment targets\nThe latest clinical trial data evaluating new and emerging therapies\nStrategies for effective multidisciplinary management\nAsk the Expert Q&A"
-    },
+      "Risk Factors and Prevalence": "A history of\nasthma or nasal allergies\nis the main risk factor for developing EGPA, and typically precedes EGPA onset by 5 to 9 years."    },
     "research": [
       {
         "title": "Therapeutic Advances in Eosinophilic Granulomatosis with Polyangiitis",
@@ -1564,9 +1559,7 @@
     "details": {
       "Common Symptoms": "Changes in taste and loss of smell, polyps in the stomach, small intestine, colon, and less frequently in the esophagus, chronic or recurring watery diarrhea, abdominal discomfort, feeling of general ill health (cachexia), malnutrition, nausea and vomiting, alopecia, loss of fingernails, and hyperpigmentation (darker spots on the skin).",
       "Coexisting Diseases and Conditions": "SLE\n,\nrheumatoid arthritis\n,\nautoimmune thyroiditis\n, and\nscleroderma\n.",
-      "Risk Factors and Prevalence": "CSS affects more men than women, with\na 3:2 ratio reported\nin the literature.  In addition, the condition’s age of onset occurs in the\nearly 60’s\n.",
-      "Case Report": ""
-    },
+      "Risk Factors and Prevalence": "CSS affects more men than women, with\na 3:2 ratio reported\nin the literature.  In addition, the condition’s age of onset occurs in the\nearly 60’s\n."    },
     "research": [
       {
         "title": "The genomic landscape of Cronkhite-Canada syndrome: Possible clues for pathogenesis",
@@ -1766,10 +1759,9 @@
     "description": "Eczema involves chronic inflammation that leaves the skin covered in scaly, itchy lesions. These lesions crack and damage the skin’s outer barrier, which makes it more sensitive and prone to infection.",
     "image": "/img/diseases/eczema.png",
     "details": {
-      "Common Symptoms": "Dry skin, severe itchiness, red or brownish-gray patches on the hands, feet, ankles, wrists, neck, upper chest, eyelids, face, scalp, and inside the bend of elbows/knees, small bumps, thickened or cracked skin, and damage from scratching.",
-      "Coexisting Diseases and Conditions": "Asthma, depression, and anxiety.",
-      "Risk Factors and Prevalence": "Eczema tends to first develop in people\nbefore the age of 5\nand typically persists for years after, manifesting in periodic flare-ups.\nStudies\nhave found that having a family history of eczema, allergies, hay fever, or asthma can increase the risk of developing this condition.\nEnvironmental factors\n(such as cold, dry weather conditions, skin irritants, or allergies) can also trigger flare-ups.\nFemales\nare believed to be at a higher risk. Additionally,\nAfrican Americans\nare more at risk than other races.",
-      "For Healthcare Providers (CME/CE credit)": "Improving Equitable Care in Atopic Dermatitis: Incorporating Insights From Patients With Skin of Color\nTune into this insightful discussion in which renowned dermatologists examine the diagnosis and treatment of atopic dermatitis in patients with skin of color. These experts will share pivotal insights gained from a recent survey of patients conducted in partnership with the Allergy & Asthma Network. They will also explore differences in the presentation of AD in darker skin types, the evolving pharmacologic landscape, and strategies to improve equitable access to care. Effective approaches to engage in shared decision-making and personalize treatment among diverse patients will also be explored.\nThis activity is delivered by\nPRIME Education\n."
+      "Common Symptoms": "Our skin is a protective shield responsible for keeping harmful microbes out, regulating body temperature, and allowing the body to retain fluids and preventing dehydration. The skin is the largest and most visible organ of the body, and is the magnifying glass of what is actually going on inside your body. On the surface, the skin may show signs of inflammation in the most unpleasant ways. Symptoms may include severe itchiness, thickened or cracked skin, small bumps, or red or brownish-gray patches on multiple areas of the body. the hands, feet, ankles, wrists, neck, upper chest, eyelids, face, scalp, and inside the bend of elbows/knees, small bumps, thickened or cracked skin, and damage from scratching. Cracked lesions can even cause the skin to weep, bleed and crust over. It is reflective of damage to the skin’s outer barrier and more prone to infections. Skin infections can be caused by a virus, bacteria, or fungus. Some viral skin infections include herpes, shingles, and warts typically remain contained within a certain area. Bacterial infections, if left untreated, can spread to other parts of the body. Some examples include folliculitis, cellulitis, and tick-borne rashes. Some examples of fungal skin infections include athlete’s foot, jock itch, and ringworm.",
+      "Coexisting Diseases and Conditions": "Asthma, depression, anxiety, and other skin conditions (i.e., acne, autoimmune urticaria, pityriasis rosacea, and psoriasis).",
+      "Risk Factors and Prevalence": "One in three people in the U.S. face a chronic skin disease at any given time. Eczema and atopic dermatitis are interchangeably used to describe the same underlying issue. They tend to first develop in people before the age of 5 and typically persists for years after, manifesting in periodic flare-ups. Environmental factors, such as cold, dry weather conditions, skin irritants (like perfumes, soaps, detergent, cosmetics, dyes, animal hair, pollen, chemicals, latex, wool, synthetic fibers, or mineral oils), blocked skin pores, or allergies) can trigger flare-ups. Females are believed to be at a higher risk."
     },
     "research": [
       {
@@ -1855,8 +1847,7 @@
     "details": {
       "Common Symptoms": "Difficulty eating and swallowing, decreased appetite, vomiting, chest pain, failure to grow (in children). In some cases narrowing of the esophagus can lead to food getting stuck in the throat (food impaction).",
       "Coexisting Diseases and Conditions": "Celiac disease, Eosinophilic gastritis, enteritis, colitis, food, skin, and/or respiratory allergies, asthma, allergic rhinitis, atopic dermatitis.",
-      "Risk Factors and Prevalence": "Most patients with EoE have a history of respiratory, food, or skin allergies.\nEosinophilic esophagitis is most common in\nyoung men\n, but is seen in all ages and sexes. There is a\nstrong genetic risk factor\n. Most people with Eosinophilic Esophagitis have an\noverexpressed eotaxin-3 gene\n, though CAPN14 and TSLP genes are also thought to be involved.\nCaucasian and non-hispanic white men\nare at higher risk.",
-      "First hand account": "Read ‘The Mystery of My Burning Esophagus’\nin the\nNew York Times Magazine\n."
+      "Risk Factors and Prevalence": "Most patients with EoE have a history of respiratory, food, or skin allergies.\nEosinophilic esophagitis is most common in\nyoung men\n, but is seen in all ages and sexes. There is a\nstrong genetic risk factor\n. Most people with Eosinophilic Esophagitis have an\noverexpressed eotaxin-3 gene\n, though CAPN14 and TSLP genes are also thought to be involved.\nCaucasian and non-hispanic white men\nare at higher risk."
     },
     "research": [
       {
@@ -2029,9 +2020,9 @@
     "description": "Fibromyalgia is a chronic disorder characterized by widespread musculoskeletal pain, fatigue, cognitive issues (often called “fibro fog”), and sleep disturbances. It is classified as a central pain syndrome, meaning it affects how the brain and spinal cord process pain signals.\nAlthough the exact cause is unknown, fibromyalgia is believed to result from a combination of genetic, environmental, and neurological factors.",
     "image": "/img/diseases/fibromyalgia.png",
     "details": {
-      "Common Symptoms": "Widespread pain\n– Persistent, dull aching that affects both sides of the body and occurs above and below the waist.\nFatigue\n– Even after adequate sleep, individuals often feel exhausted due to disrupted rest.\nCognitive issues (“fibro fog”)\n– Difficulty concentrating, remembering, or staying focused.\nSleep disturbances\n– Restless sleep, insomnia, or sleep disorders like restless leg syndrome.\nSensory sensitivity\n– Increased sensitivity to light, noise, temperature, or touch.",
-      "Coexisting Diseases and Conditions": "Fibromyalgia frequently overlaps with other chronic conditions, including:\nAutoimmune & inflammatory diseases:\nRheumatoid arthritis\n,\nlupus\n,\nSjögren’s syndrome\n.\nChronic pain syndromes:\nIrritable bowel syndrome (IBS), temporomandibular joint disorder (TMJ), migraines.\nMental health conditions:\nDepression, anxiety, post-traumatic stress disorder (PTSD).\nSleep disorders:\nInsomnia, obstructive sleep apnea, restless legs syndrome.",
-      "Risk Factors and Prevalence": "Women are diagnosed more often than men, suggesting a potential hormonal or genetic influence. Family history also plays a role, as individuals with relatives who have fibromyalgia are more likely to develop the condition. Some infections, including viral or bacterial illnesses, have been linked to triggering or worsening symptoms. Physical or emotional trauma, such as injuries or post-traumatic stress disorder (PTSD), is another potential trigger. Additionally, people with other chronic illnesses, such as rheumatoid arthritis or lupus, have a higher risk of developing fibromyalgia, indicating a possible connection between autoimmune conditions and central pain processing dysfunction."
+      "Common Symptoms": "Headaches, irritable bowel, fatigue, sleep issues, joint stiffness, brain fog (i.e., difficulty concentrating, remembering, or staying focused), tingling and numbness, anxiety, mood issues (i.e., depression, emotional sensitivity, or anxiety), generalized pain, restless leg, sensitivity to cold or heat, bladder dysfunction, painful menses, dizziness.",
+      "Coexisting Diseases and Conditions": "Fibromyalgia frequently overlaps with other chronic conditions, including: autoimmune & inflammatory diseases, such as rheumatoid arthritis, lupus , sjögren’s syndrome . chronic pain syndromes: irritable bowel syndrome (IBS), temporomandibular joint disorder (TMJ), migraines, mental health conditions (i.e., depression, anxiety, and post-traumatic stress disorder), sleep disorders (i.e., insomnia, obstructive sleep apnea, and restless legs syndrome), and interstitial cystitis/painful bladder syndrome.",
+      "Risk Factors and Prevalence": "The Center for Disease Control and Prevention claims that about 4 million Americans suffer from fibromyalgia. Women are diagnosed more often than men, suggesting a potential hormonal influence. Family history also plays a role, as individuals with relatives who have fibromyalgia are more likely to develop the condition. Some infections, including viral or bacterial illnesses, have been linked to triggering or worsening symptoms. Physical or emotional trauma, such as injuries or post-traumatic stress disorder (PTSD), is another potential trigger. Years of poor posture, sedentary lifestyle, the standard Western diet, being overweight, and wearing high heels can be potential contributing factors. Additionally, people with other chronic illnesses, such as rheumatoid arthritis or lupus, have a higher risk of developing fibromyalgia, indicating a possible connection between autoimmune conditions and central pain processing dysfunction."
     },
     "research": [
       {
@@ -2178,8 +2169,7 @@
     "details": {
       "Common Symptoms": "Pink, brown, or foamy urine, hypertension, and swelling in the face, hands, feet, or abdomen.",
       "Coexisting Diseases and Conditions": "In the case of secondary GN, coexisting conditions include\nautoimmune lymphoproliferative syndrome\n(\nALPS\n),\nsystemic lupus erythematosus\n,\ndiabetes\n, or\npolyarteritis nodosa\n.",
-      "Risk Factors and Prevalence": "GN can sometimes be traced to\nhereditary causes\n, but otherwise, the cause remains unknown. Risk factors include\ninfections\n(such as post-streptococcal glomerulonephritis, bacterial endocarditis, and viral infections), coexisting\nautoimmune disease\n(such as\nlupus\n,\nGoodpasture’s syndrome\n, or\nIgA nephropathy\n), vasculitis, polyarteritis, high blood pressure, diabetic kidney disease, focal segmental glomerulosclerosis, and certain\ncancers\n(like multiple myeloma, lung cancer, and chronic lymphocytic leukemia).",
-      "Read More": "Claire’s Story: Gender Bias & The Long Road to Diagnosis"
+      "Risk Factors and Prevalence": "GN can sometimes be traced to\nhereditary causes\n, but otherwise, the cause remains unknown. Risk factors include\ninfections\n(such as post-streptococcal glomerulonephritis, bacterial endocarditis, and viral infections), coexisting\nautoimmune disease\n(such as\nlupus\n,\nGoodpasture’s syndrome\n, or\nIgA nephropathy\n), vasculitis, polyarteritis, high blood pressure, diabetic kidney disease, focal segmental glomerulosclerosis, and certain\ncancers\n(like multiple myeloma, lung cancer, and chronic lymphocytic leukemia)."
     },
     "research": [
       {
@@ -2374,9 +2364,7 @@
     "details": {
       "Common Symptoms": "Fatigue, increased sensitivity to cold, constipation, pale and dry skin, puffy face, irregular or heavy menstruation, brittle nails, hair loss, tongue enlargement, unexplained weight gain, depression, muscle aches, stiffness, and weakness, joint pain, and stiffness.",
       "Coexisting Diseases and Conditions": "Addison’s disease\n,\nautoimmune hepatitis\n,\nGraves’ disease\n,\nautoimmune gastritis\n,\nautoimmune hypophysitis\n,\njuvenile idiopathic arthritis\n,\nceliac disease\n,\nSLE\n,\npernicious anemia\n,\nrheumatoid arthritis\n,\nSjogren’s syndrome\n,\ntype 1 diabetes\n,\nvitiligo\n, depression, and anxiety.",
-      "Risk Factors and Prevalence": "Having\npre-existing autoimmune diseases\n, family members with Hashimoto’s, being\nfemale\n,\npregnant\n, and/or being over\n30\n, and exposure to environmental factors such as\nradiation\nhave all been found to increase the risk of developing Hashimoto’s thyroiditis.",
-      "Read More": "KarlaMary’s Story: Finding Yourself After an Autoimmune Diagnosis\nMonwabisi’s Story: Growing up with Vitiligo, Growing into Self-Acceptance"
-    },
+      "Risk Factors and Prevalence": "Having\npre-existing autoimmune diseases\n, family members with Hashimoto’s, being\nfemale\n,\npregnant\n, and/or being over\n30\n, and exposure to environmental factors such as\nradiation\nhave all been found to increase the risk of developing Hashimoto’s thyroiditis."    },
     "research": [
       {
         "title": "COVID-19-induced autoimmune thyroiditis: Exploring molecular mechanisms",
@@ -2418,9 +2406,7 @@
     "details": {
       "Common Symptoms": "A purplish rash on the lower legs/buttocks, stomach pain, joint pain, nausea, vomiting, bloody stool, foamy urine and/or bloody urine, h\neadache, fever, loss of appetite, cramping, painful menstruation, hives, and diarrhea.",
       "Coexisting Diseases and Conditions": "Rubella, arthritis, intussusception (part of the intestine slides into an adjacent part of the intestine), and kidney damage/failure.",
-      "Risk Factors and Prevalence": "Those between the ages of\n4 and 6\nare most commonly affected.\nMales\ntend to be more commonly affected by HSP than females.\nAfrican American children\nare less commonly affected by the condition than white or Asian children.\nEnvironmental triggers\ninclude colds, chickenpox, strep throat, measles, and hepatitis. Many recorded cases of HSP have followed\nupper respiratory infections\n. Other\ntriggers\ninclude certain medications, food, insect bites, and cold weather.",
-      "Read More": "Claire’s Story: Gender Bias & The Long Road to Diagnosis"
-    },
+      "Risk Factors and Prevalence": "Those between the ages of\n4 and 6\nare most commonly affected.\nMales\ntend to be more commonly affected by HSP than females.\nAfrican American children\nare less commonly affected by the condition than white or Asian children.\nEnvironmental triggers\ninclude colds, chickenpox, strep throat, measles, and hepatitis. Many recorded cases of HSP have followed\nupper respiratory infections\n. Other\ntriggers\ninclude certain medications, food, insect bites, and cold weather."    },
     "research": [
       {
         "title": "Viral Infections May Be Associated with Henoch-Schönlein Purpura",
@@ -2551,9 +2537,7 @@
     "details": {
       "Common Symptoms": "Darker colored urine, urine with blood, upper respiratory/other infection, foamy urine, pain in one or both sides of your back beneath the ribs, swelling of the feet or hands, and high blood pressure.",
       "Coexisting Diseases and Conditions": "High blood pressure, high cholesterol, acute kidney failure, chronic kidney disease, or nephrotic syndrome (a kidney disorder that causes your body to pass too much protein in your urine).",
-      "Risk Factors and Prevalence": "Males have been found to be affected at least\ntwice as often\nas females.\nCaucasians and Asians\nhave a higher risk than\nAfrican Americans.\nAge of highest incidence is between late teens and late 30s. A\nfamily history\nof IgA is associated with 10% of reported cases.",
-      "Read More": "Claire’s Story: Gender Bias & The Long Road to Diagnosis"
-    },
+      "Risk Factors and Prevalence": "Males have been found to be affected at least\ntwice as often\nas females.\nCaucasians and Asians\nhave a higher risk than\nAfrican Americans.\nAge of highest incidence is between late teens and late 30s. A\nfamily history\nof IgA is associated with 10% of reported cases."    },
     "research": [
       {
         "title": "Efficacy and safety of angiotensin-converting enzyme inhibitors or angiotensin receptor blockers for IgA nephropathy in children",
@@ -2710,14 +2694,14 @@
     ]
   },
   {
-    "name": "Interstitial cystitis",
+    "name": "Interstitial cystitis / Recurrent Urinary Tract Infections",
     "slug": "interstitial-cystitis",
     "description": "Interstitial cystitis is a chronic bladder condition that results in bladder pressure, bladder pain and pelvic pain. While interstitial cystitis has not yet been confirmed as an autoimmune disease,\nresearchers\nhave found indirect evidence indicating its possible autoimmune nature.",
     "image": "/img/diseases/interstitial-cystitis.png",
     "details": {
-      "Common Symptoms": "Frequent urination, pelvic pain, pain between the scrotum and anus in males, the urgent need to urinate, pain and discomfort while urinating, and pain during sexual intercourse.",
-      "Coexisting Diseases and Conditions": "Irritable bowel syndrome (IBS),\nSjogren’s syndrome\n,\nendometriosis\n, fibromyalgia syndrome,\nMyalgic encephalomyelitis (ME)/ Chronic fatigue syndrome (CFS)\n, and anxiety disorders.",
-      "Risk Factors and Prevalence": "Interstitial cystitis is\nmore prevalent in females\n. Symptoms of the disease appear\nbefore the age of 30.\nHaving fair skin and red hair\nhas also been identified as a potential risk factor."
+      "Common Symptoms": "Interstitial cystitis (IC) is a general term for chronic bladder pain and is commonly diagnosed when a person consistently presents with urinary tract infection symptoms with or without positive urine culture. In men, IC can present as frequent urination, pelvic pain, pain between the scrotum and anus, the urgent need to urinate, pain and discomfort while urinating, low back pain, and pain during sexual intercourse.",
+      "Coexisting Diseases and Conditions": "Irritable bowel syndrome (IBS), Sjogren’s syndrome , endometriosis , fibromyalgia syndrome, Myalgic encephalomyelitis (ME)/ Chronic fatigue syndrome (CFS) , and anxiety disorders.",
+      "Risk Factors and Prevalence": "Interstitial cystitis is more prevalent in females . Symptoms of the disease appear before the age of 30. Having fair skin and red hair has also been identified as a potential risk factor."
     },
     "research": [
       {
@@ -2741,7 +2725,7 @@
         "year": "2020"
       }
     ]
-  },
+  },    
   {
     "name": "Juvenile idiopathic arthritis / adult-onset Still’s disease",
     "slug": "juvenile-idiopathic-arthritis-stills",
@@ -3118,9 +3102,7 @@
     "details": {
       "Common Symptoms": "Red/reddish-brown rash patches over the knuckles, increased fatigue/mild fever,\nRaynaud’s\nphenomenon (cold/numb fingers/toes), swelling of the fingers or hands, muscle and joint pain/swelling/deformities, organs (kidneys, heart, and lungs) can be afflicted later in the progression of the disease, chest pain, stomach inflammation, dyspnea (trouble with breathing), high erythrocyte sedimentation rate, and dry mouth/eyes.",
       "Coexisting Diseases and Conditions": "Rheumatoid arthritis\n,\nSjogren’s syndrome\n,\nsystemic lupus erythematosus\n,\nscleroderma\n, and\npolymyositis\n.",
-      "Risk Factors and Prevalence": "While MCTD can develop in anyone,\nfemales under the age of 50\nare most commonly afflicted.",
-      "Read More": "Presha’s Story: Being Okay with Not Being Okay\nClaire’s Story: Gender Bias & The Long Road to Diagnosis\nRahel’s Story: MCTD, Raynaud’s, & Living with Gratitude"
-    },
+      "Risk Factors and Prevalence": "While MCTD can develop in anyone,\nfemales under the age of 50\nare most commonly afflicted."    },
     "research": [
       {
         "title": "Subacute cutaneous lupus erythematosus in a patient with mixed connective tissue disease",
@@ -3200,8 +3182,7 @@
     "details": {
       "Common Symptoms": "Muscle weakness or numbness, difficulties with balance, paralysis, paresthesia, pain, Lhermitte’s sign (electric-shock sensations that occur when bending the neck forward), sexual dysfunction, migraines, blurred or complete loss of vision, red-green color distortion, speech impediments, dizziness, hearing loss, cognitive impairments, and depression.\nIndividuals with MS can experience a broad range of symptoms that are dependent on the amount and type of nerve damage that occurs. In fact, most people with MS will likely only experience a few of the known symptoms. Relapsing-remitting cycles of MS progression are not uncommon with relapses developing over days or weeks and remission that last months or years.",
       "Coexisting Diseases and Conditions": "Depression, anxiety, bipolar disorder, cardiovascular diseases, diabetes, thyroid disease, hypertension, chronic obstructive pulmonary disease, sleep disorders (sleep-related breathing disorder, insomnia, and restless legs syndrome), hypercholesterolemia, and inflammatory bowel disease, and\ndietary intolerances/sensitivities\n.",
-      "Risk Factors and Prevalence": "Females\nand those of\ncaucasian or Northern European descent\nbetween the ages of\n20 and 40\nyears old are at the highest risk of developing MS. If you have family members with MS, you are at a higher risk of developing MS, too\n.\nViral infections (including Epstein-Barr)\nhave been linked to MS. Having autoimmune diseases such as thyroid disease, pernicious anemia,\npsoriasis\n,\ntype 1 diabetes\n, or inflammatory bowel disease increase one’s odds of developing MS.",
-      "For Healthcare Providers (CE credit)": "Developing Advanced Strategies to Promote Health Equity in Multiple Sclerosis Care\nIn this live webinar MS experts will discuss:\nPractical approaches to identify social determinants of health and provide pathways to optimal care\nIntegration of the latest clinical evidence on disease-modifying therapies and patient-specific factors into personalized care plan\nStrategies to improve equitable care through overcoming barriers in treatment initiation, management, and access\nEngagement of providers and patients in shared decision-making to address unique patient needs, preferences, and goals\nThis webinar is delivered by\nPRIME Education\nin partnership with\nACTRIMS\n."
+      "Risk Factors and Prevalence": "Females\nand those of\ncaucasian or Northern European descent\nbetween the ages of\n20 and 40\nyears old are at the highest risk of developing MS. If you have family members with MS, you are at a higher risk of developing MS, too\n.\nViral infections (including Epstein-Barr)\nhave been linked to MS. Having autoimmune diseases such as thyroid disease, pernicious anemia,\npsoriasis\n,\ntype 1 diabetes\n, or inflammatory bowel disease increase one’s odds of developing MS."
     },
     "research": [
       {
@@ -3282,8 +3263,7 @@
     "details": {
       "Common Symptoms": "Weakness of the extrinsic ocular muscles and include drooping of the eyelids, blurred or double vision, difficulty swallowing, shortness of breath, impaired speech, and weakness in the arms, hands, fingers, legs, and neck. MG can also lead to respiratory failure.",
       "Coexisting Diseases and Conditions": "Thyroiditis,\nrheumatoid arthritis\n,\nsystemic lupus erythematosus\n, neuromyelitis optica spectrum disorder, and myocarditis.",
-      "Risk Factors and Prevalence": "MG can occur at any age and can impact both males and females\n.\nEarly-onset MG is diagnosed before age 50, and occurs more commonly in females, whereas late-onset MG (over 50 years) arises mainly in males\n.",
-      "For Healthcare Providers (CME/CE credit)": "Evidence-Based Management of Generalized Myasthenia Gravis: Current Practices and Emerging Treatment Paradigms\nTune in as renowned experts discuss the underlying pathophysiology and diverse clinical manifestations of gMG, best diagnostic practices, the latest evidence on current and emerging treatments, and collaborative strategies to address the long-term, multisystemic impact of gMG.\nThis activity is delivered by\nPRIME Education\n."
+      "Risk Factors and Prevalence": "MG can occur at any age and can impact both males and females\n.\nEarly-onset MG is diagnosed before age 50, and occurs more commonly in females, whereas late-onset MG (over 50 years) arises mainly in males\n."
     },
     "research": [
       {
@@ -3354,9 +3334,7 @@
     "details": {
       "Common Symptoms": "Blindness in one or both eyes, numbness, weakness, or paralysis in the legs or arms, painful spasms, sensation loss, bladder/bowel dysfunction, and uncontrollable vomiting and hiccups. Children are more likely to develop neurological symptoms such as seizures.",
       "Coexisting Diseases and Conditions": "SLE\n,\nSjogren’s syndrome\n, and\nrheumatoid arthritis\n.",
-      "Risk Factors and Prevalence": "Devic’s disease is\nmore common in populations of Asian or African descent\nand\nsmoking cigarettes\nhas been identified as a risk factor.\nThe relapsing form of Devic’s disease is seen more often in females, whereas the monophasic form\nappears to affect both sexes equally\n. Children\nusually develop the monophasic form\nof the condition.",
-      "Read More": "Savannah’s Story: Finding My Inner Superwoman While Battling a Rare Disease\nMeshach’s Story: Believing in Yourself and Turning Burdens Into Blessings"
-    },
+      "Risk Factors and Prevalence": "Devic’s disease is\nmore common in populations of Asian or African descent\nand\nsmoking cigarettes\nhas been identified as a risk factor.\nThe relapsing form of Devic’s disease is seen more often in females, whereas the monophasic form\nappears to affect both sexes equally\n. Children\nusually develop the monophasic form\nof the condition."    },
     "research": [
       {
         "title": "Symptomatic trigeminal autonomic cephalalgias in neuromyelitis optica spectrum disorders",
@@ -4179,9 +4157,7 @@
     "details": {
       "Common Symptoms": "Common signs and symptoms for both primary and secondary Raynaud’s include affected body parts feeling numb, cold, or painful, color changes in fingers or toes, and warmth and throbbing as blood returns to affected areas following an attack. Skin sores and gangrene (decay of body tissues) may form in severe cases of secondary Raynaud’s.",
       "Coexisting Diseases and Conditions": "Raynaud’s Disease (primary) :\nCurrently, none known.\nRaynaud’s Phenomenon (secondary):\nSLE\n,\nscleroderma\n,\nSjogren’s syndrome\n,\nrheumatoid arthritis\n, Buerger disease, pulmonary hypertension, atherosclerosis, cryoglobulinemia, and thyroid disorders.",
-      "Risk Factors and Prevalence": "Raynaud’s Disease (primary) :\nFemales\nare at greater risk for developing Raynaud’s disease. Raynaud’s disease also occurs in most people\nbefore the age of 30\n. Research has also pointed to\nfamily history\nof Raynaud’s disease as being a risk factor.\nRaynaud’s Phenomenon (secondary):\nMore likely to develop\nafter the age of 30\n. Pre-existing\nautoimmune diseases\nand other conditions increase the risk of having Raynaud’s phenomenon. Studies have shown that\nenvironmental factors\nsuch as exposure to vinyl chloride are associated with developing the condition.\nSmoking\nis another risk factor for Raynaud’s phenomenon.",
-      "Read More": "Rahel’s Story: MCTD, Raynaud’s, & Living with Gratitude"
-    },
+      "Risk Factors and Prevalence": "Raynaud’s Disease (primary) :\nFemales\nare at greater risk for developing Raynaud’s disease. Raynaud’s disease also occurs in most people\nbefore the age of 30\n. Research has also pointed to\nfamily history\nof Raynaud’s disease as being a risk factor.\nRaynaud’s Phenomenon (secondary):\nMore likely to develop\nafter the age of 30\n. Pre-existing\nautoimmune diseases\nand other conditions increase the risk of having Raynaud’s phenomenon. Studies have shown that\nenvironmental factors\nsuch as exposure to vinyl chloride are associated with developing the condition.\nSmoking\nis another risk factor for Raynaud’s phenomenon."    },
     "research": [
       {
         "title": "Unilateral video-assisted thoracoscopic sympathectomy in the treatment of Raynaud’s syndrome: A case report",
@@ -4211,9 +4187,9 @@
     "description": "Formerly referred to as\nReiter’s syndrome,\nreactive arthritis causes inflammation in various joints in the body, especially the knees, feet, toes, hips and ankles. It typically develops following an infection (particularly sexually transmitted) or food poisoning.",
     "image": "/img/diseases/reactive-arthritis.png",
     "details": {
-      "Common Symptoms": "Joint pain and stiffness, pain in heels, lower back, and/or buttocks, eye inflammation, cervix inflammation, prostate gland inflammation, enthesitis (inflammation of the enthesis, which is where a tendon or ligament attaches to bone), swollen toes/fingers, increased frequency of urination, discomfort when urinating, and rashes on soles and palms and mouth sores.",
-      "Coexisting Diseases and Conditions": "Iritis (inflammation of the colored part of your eye – the iris), prostatitis (inflammation of the prostate), salpingitis (inflammation of the fallopian tubes), vulvovaginitis (inflammation of the vagina), and keratoderma blennorrhagica (skin lesions).",
-      "Risk Factors and Prevalence": "Male\nsex, ages\n20 – 40\n, exposure to sexually transmitted bacteria; specific\ngenetic markers\n(including HLA-B27)."
+      "Common Symptoms": "Arthritis is inflammation of the joints. Inflammation is known as the body’s attempt to protect itself from injury and aid with wound repair. Chronic arthritis can be harmful to multiple joints, the blood vessels, and various organs in the body. It is aggravated by lifestyle factors. \n\nEarly signs of arthritis may be mistaken as vague ghost pains or some sort of injury, strain, or overuse of the joints. It may cause pain, stiffness, redness, and/or swelling in the joints, tendon, and/or ligament attached to a bone, lower back, and/or buttocks; inflammation of the eyes, bladder, cervix (women) or prostate gland (men), and rashes on soles and palms and mouth sores. Symptoms may decrease the full range of motion of the affected region and aggravate daily quality of life.",
+      "Coexisting Diseases and Conditions": "Iritis (inflammation of the colored part of your eye – the iris), prostatitis (inflammation of the prostate), salpingitis (inflammation of the fallopian tubes), vulvovaginitis (inflammation of the vagina), and keratoderma blennorrhagica (skin lesions). Other chronic diseases like diabetes, heart disease, stroke, liver problems, cancer, dementia, fibromyalgia, and autoimmune disease like thyroid disorder, multiple sclerosis, and rheumatoid arthritis.",
+      "Risk Factors and Prevalence": "Male sex, ages 20 – 40 , exposure to sexually transmitted bacteria; specific genetic markers (including HLA-B27). According to the Centers for Disease Control and Prevention (CDC), 52.5 million people report having been diagnosed with some form of arthritis."
     },
     "research": [
       {
@@ -4238,6 +4214,7 @@
       }
     ]
   },
+
   {
     "name": "Relapsing polychondritis",
     "slug": "relapsing-polychondritis",
@@ -4456,10 +4433,7 @@
     "details": {
       "Common Symptoms": "Dry mouth, dry eyes, skin/nose dryness, dysfunction of other organs, joint pain, skin rashes, shortness of breath, numbness and tingling, swelling of glands on face and neck, vaginal dryness, and fatigue.",
       "Coexisting Diseases and Conditions": "Rheumatoid arthritis\n,\nscleroderma\n,\nsystemic lupus erythematosus\n,\ndiscoid lupus\n,\nhypothyroidism\n,\nGraves disease\n, pulmonary fibrosis, chronic adaptive hepatitis,\nprimary biliary cirrhosis\n, and\ninterstitial cystitis\n.",
-      "Risk Factors and Prevalence": "Females\nare more likely to have Sjögren’s syndrome than males. If you have\nfamily members with Sjögren’s syndrome\n, you are at a higher risk of having Sjögren’s syndrome, too.",
-      "For Healthcare Providers (CE credit)": "Optimizing Outcomes for Patients Experiencing Systemic Manifestations of Sjögren’s Disease\nPatients with Sjögren’s Disease (SjD) face a variety of complex systemic symptoms that are difficult to recognize and manage. In this engaging clinical case challenge, learn tips to identify the non-sicca features of SjD, as well as the latest recommendations for the use of systemic therapies. Test your skills and see how you stack up against other health care professionals.\nThis activity is delivered by\nPRIME Education\nin partnership with\nUnited Rheumatology\nand the\nSjögren’s Foundation\n.",
-      "Read More": "Claire’s Story: Gender Bias & The Long Road to Diagnosis"
-    },
+      "Risk Factors and Prevalence": "Females\nare more likely to have Sjögren’s syndrome than males. If you have\nfamily members with Sjögren’s syndrome\n, you are at a higher risk of having Sjögren’s syndrome, too."},
     "research": [
       {
         "title": "Interstitial Cystitis in Sjögren’s Syndrome",
@@ -4562,9 +4536,7 @@
     "details": {
       "Common Symptoms": "Skin rashes, fatigue, low fevers, pain or swelling of the joints, lung problems, kidney problems, and heart problems.",
       "Coexisting Diseases and Conditions": "Lupus nephritis\n,\nrheumatoid arthritis\n, cardiovascular disease, osteoporosis,\nSjögren’s syndrome\n, vascular disease,\nGraves’ disease\n, and\nHashimoto’s thyroiditis\n.",
-      "Risk Factors and Prevalence": "SLE has a greater risk of occurring in females, with a\n9:1 female to male ratio of disease incidence\n. Age is another risk factor, with diagnosis most commonly occurring between the ages of\n15 and 44\n. Studies have also shown a greater prevalence of SLE among\nBlacks, Hispanic/Latino, and Asian populations\n.",
-      "Read More": "Roxanne’s Story: Mindfulness & Holistic Healing with Lupus"
-    },
+      "Risk Factors and Prevalence": "SLE has a greater risk of occurring in females, with a\n9:1 female to male ratio of disease incidence\n. Age is another risk factor, with diagnosis most commonly occurring between the ages of\n15 and 44\n. Studies have also shown a greater prevalence of SLE among\nBlacks, Hispanic/Latino, and Asian populations\n."    },
     "research": [
       {
         "title": "A qualitative study of facilitators of medication adherence in systemic lupus erythematosus: Perspectives from rheumatology providers/staff and patients",
@@ -4839,9 +4811,7 @@
     "details": {
       "Common Symptoms": "Loss of hair and skin pigmentation on the face, hands, arms, feet, groin, and genitals, early whitening/graying of your hair, eyelashes, eyebrows, or beard, and lost pigmentation of the mucous membranes (specifically in the mouth and nose-lining tissues).",
       "Coexisting Diseases and Conditions": "Social or psychological distress, higher susceptibility to sunburns and skin cancers, eye problems – retina or iris inflammation, hearing loss, and other autoimmune diseases such as\nhypothyroidism\n,\nmultiple sclerosis\n, and\nrheumatoid arthritis\n.",
-      "Risk Factors and Prevalence": "A\nfamily history of vitiligo\nor other autoimmune conditions, having an\nautoimmune condition\n, experiencing a\ntrigger event\n(such as severe sunburn, emotional stress, or skin trauma like direct skin contact with a chemical), and having skin\ncancers\nsuch as melanoma, or lymphatic system cancers like non-Hodgkin lymphoma.",
-      "Read Monwabisi's Story": "Growing up with Vitiligo, Growing into Self-Acceptance"
-    },
+      "Risk Factors and Prevalence": "A\nfamily history of vitiligo\nor other autoimmune conditions, having an\nautoimmune condition\n, experiencing a\ntrigger event\n(such as severe sunburn, emotional stress, or skin trauma like direct skin contact with a chemical), and having skin\ncancers\nsuch as melanoma, or lymphatic system cancers like non-Hodgkin lymphoma."    },
     "research": [
       {
         "title": "Vitiligo: Pathogenesis and New and Emerging Treatments",

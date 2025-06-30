@@ -57,11 +57,6 @@ early 60’s
 .</p>
         </section>
 
-<section className="disease-section" key="Case Report">
-            <h2>Case Report</h2>
-            <p></p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

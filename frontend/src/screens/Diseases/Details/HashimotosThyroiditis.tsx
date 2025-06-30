@@ -83,12 +83,6 @@ radiation
 have all been found to increase the risk of developing Hashimoto’s thyroiditis.</p>
         </section>
 
-<section className="disease-section" key="Read More">
-            <h2>Read More</h2>
-            <p>KarlaMary’s Story: Finding Yourself After an Autoimmune Diagnosis
-Monwabisi’s Story: Growing up with Vitiligo, Growing into Self-Acceptance</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

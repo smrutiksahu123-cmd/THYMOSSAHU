@@ -64,24 +64,6 @@ family members with Sjögren’s syndrome
 , you are at a higher risk of having Sjögren’s syndrome, too.</p>
         </section>
 
-<section className="disease-section" key="For Healthcare Providers (CE credit)">
-            <h2>For Healthcare Providers (CE credit)</h2>
-            <p>Optimizing Outcomes for Patients Experiencing Systemic Manifestations of Sjögren’s Disease
-Patients with Sjögren’s Disease (SjD) face a variety of complex systemic symptoms that are difficult to recognize and manage. In this engaging clinical case challenge, learn tips to identify the non-sicca features of SjD, as well as the latest recommendations for the use of systemic therapies. Test your skills and see how you stack up against other health care professionals.
-This activity is delivered by
-PRIME Education
-in partnership with
-United Rheumatology
-and the
-Sjögren’s Foundation
-.</p>
-        </section>
-
-<section className="disease-section" key="Read More">
-            <h2>Read More</h2>
-            <p>Claire’s Story: Gender Bias & The Long Road to Diagnosis</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

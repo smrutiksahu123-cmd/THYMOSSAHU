@@ -60,12 +60,6 @@ usually develop the monophasic form
 of the condition.</p>
         </section>
 
-<section className="disease-section" key="Read More">
-            <h2>Read More</h2>
-            <p>Savannah’s Story: Finding My Inner Superwoman While Battling a Rare Disease
-Meshach’s Story: Believing in Yourself and Turning Burdens Into Blessings</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

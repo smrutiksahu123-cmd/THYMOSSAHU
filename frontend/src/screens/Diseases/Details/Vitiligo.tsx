@@ -60,11 +60,6 @@ cancers
 such as melanoma, or lymphatic system cancers like non-Hodgkin lymphoma.</p>
         </section>
 
-<section className="disease-section" key="Read Monwabisi's Story">
-            <h2>Read Monwabisi's Story</h2>
-            <p>Growing up with Vitiligo, Growing into Self-Acceptance</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

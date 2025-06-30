@@ -33,11 +33,9 @@ const toSmartTitleCase = (str) => {
     .toLowerCase()
     .split(" ")
     .map((word, index) => {
-      const isAcronym = /^[A-Z]{2,}$/.test(word); // all caps like MS, FDA
+      const isAcronym = /^[A-Z]{2,}$/.test(word);
       if (isAcronym) return word;
-
       if (index !== 0 && smallWords.has(word)) return word;
-
       return word.charAt(0).toUpperCase() + word.slice(1);
     })
     .join(" ");
@@ -50,7 +48,7 @@ const renderContentBlock = (content) => {
     .split("\n")
     .map((line) => normalizeBullet(line.trim()))
     .filter((line) => {
-      const key = line.replace(/^-\s*/, ""); // normalize for comparison
+      const key = line.replace(/^-\s*/, "");
       const isUnique = key && !seen.has(key);
       if (isUnique) seen.add(key);
       return isUnique;
@@ -86,9 +84,14 @@ const renderContentBlock = (content) => {
 if (!fs.existsSync(outputDir)) fs.mkdirSync(outputDir, { recursive: true });
 
 json.forEach((entry) => {
-  const { name, slug, details = {} } = entry;
+  const { name, slug, details = {}, research = [] } = entry;
   const ComponentName = formatComponentName(slug);
   const filename = path.join(outputDir, `${ComponentName}.tsx`);
+
+  if (fs.existsSync(filename)) {
+    console.log(`Skipping existing file: ${filename}`);
+    return;
+  }
 
   const renderedSections = Object.entries(details)
     .map(
@@ -100,6 +103,22 @@ json.forEach((entry) => {
       `
     )
     .join("\n");
+
+  const researchBlock = research.length
+    ? `
+        <section className="disease-section disease-research">
+          <h2>Recent Research</h2>
+          <ul>
+            ${research
+              .map(
+                ({ title, link, year }) =>
+                  `<li><a href="${link}" target="_blank" rel="noopener noreferrer">${title}</a> (${year})</li>`
+              )
+              .join("\n")}
+          </ul>
+        </section>
+      `
+    : "";
 
   const tsxContent = `import React from "react";
 import { Navbar } from "../../../../components/Navbar/Navbar";
@@ -121,6 +140,8 @@ export const ${ComponentName} = (): React.JSX.Element => {
         </section>
 
         ${renderedSections || `<p>No information available.</p>`}
+
+        ${researchBlock}
       </main>
       <Footer />
     </div>

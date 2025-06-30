@@ -8,26 +8,27 @@ export const OurApproach = (): React.JSX.Element => {
     <div className="our-approach-page">
       <Navbar />
 
-      {/* Hero Section */}
-      <section className="hero-section">
-        <div className="hero-mask">
-          <picture>
-        <source srcSet="/img/thymos-background-collage.avif" type="image/avif" />
-        <source srcSet="/img/thymos-background-collage.webp" type="image/webp" />
-        <img
-            src="/img/thymos-background-collage.png"
-            alt="Collage of faces"
-            className="hero-background"
-          />
-      </picture>
-          <div className="hero-overlay">
-            <h1 className="hero-title">Proven Results</h1>
+        {/* Hero Section */}
+        <section className="our-hero-section">
+          <div className="our-hero-mask">
+            <video
+              className="our-hero-background"
+              autoPlay
+              muted
+              loop
+              playsInline
+            >
+              <source src="/img/thymos-vs-traditional.webm" type="video/webm" />
+              
+            </video>
+            {/* <div className="our-hero-overlay">
+              <h1 className="our-hero-title">Proven Results</h1>
+            </div> */}
           </div>
-        </div>
-      </section>
+        </section>
 
       {/* Introductory Text Section */}
-      <section className="intro-text-section">
+      <section className="our-intro-text-section">
         <p>
           Thymos Health has helped thousands of patients achieve lasting results in their autoimmune journey.
         </p>
@@ -45,7 +46,7 @@ export const OurApproach = (): React.JSX.Element => {
       {/* Services Section (copied from homepage) */}
       <section id="services" className="services-section">
         <h2 className="services-title">Our Approach</h2>
-        <h3 className="intro-text-section">
+        <h3 className="our-approach-text-section">
           We give you more comprehensive information — and control — of your health.
           <br />
           Together, we transform illness to wellness.
@@ -94,7 +95,7 @@ export const OurApproach = (): React.JSX.Element => {
             </div>
           ))}
         </div>
-        {/* <h3 className="intro-text-section">
+        {/* <h3 className="our-intro-text-section">
         Whether you’re waiting for answers or looking for effective solutions, Thymos can help you.  
           <br />
           <br />
@@ -165,26 +166,26 @@ export const OurApproach = (): React.JSX.Element => {
         </div>
       </section>
       <section className="success-section">
-        <h2 className="success-title">Thymos specialists diagnosed and helped 10,000+ patients achieve: </h2>
+        <h2 className="success-title">Thymos specialists diagnosed and helped 5,000+ patients achieve: </h2>
         <div className="success-content">
           <div className="success-stats">
           <div className="stats-cards">
               {[
                 {
                   title: "Symptoms",
-                  subtitle: "Patient Results",
+                  subtitle: "",
                   value: "80%",
                   note: "within 3 months"
                 },
                 {
                   title: "Inflammation",
-                  subtitle: "Patient Results",
+                  subtitle: "",
                   value: "67%",
                   note: "within 6 months"
                 },
                 {
                   title: "Health Burden",
-                  subtitle: "Patient Results",
+                  subtitle: "",
                   value: "80%",
                   note: "within 1 year"
                 }
@@ -204,19 +205,19 @@ export const OurApproach = (): React.JSX.Element => {
               {[
                 {
                   title: "Digestive Issues",
-                  subtitle: "Patient Results",
+                  subtitle: "",
                   value: "82%",
                   note: "within 3 months"
                 },
                 {
                   title: "Premature Cell Death",
-                  subtitle: "Patient Results",
+                  subtitle: "",
                   value: "50%",
                   note: "within 6 months"
                 },
                 {
                   title: "Neuroinflammation",
-                  subtitle: "Patient Results",
+                  subtitle: "",
                   value: "65%",
                   note: "within 1 year"
                 }

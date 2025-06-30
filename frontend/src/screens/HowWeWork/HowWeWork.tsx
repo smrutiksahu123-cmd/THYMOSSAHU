@@ -1,5 +1,5 @@
 
-import React from "react";
+import React, { useState }  from "react";
 import "./HowWeWork.css";
 import { Navbar } from "../../components/Navbar/Navbar";
 import { Footer } from "../../components/Footer/Footer";
@@ -7,6 +7,7 @@ import { Footer } from "../../components/Footer/Footer";
 
 export const HowWeWork = (): React.JSX.Element => {
 
+  const [openIndex, setOpenIndex] = useState<number | null>(null);  
   const faqData = [
     {
       question: "How is Thymos different from other providers?",
@@ -98,14 +99,14 @@ export const HowWeWork = (): React.JSX.Element => {
   ];
 
   return (
-    <div className="homepage">
+    <div className="how-homepage">
       <Navbar />
       {/* Hero Section */}
-      <header className="hero">
-        <div className="hero-text">
+      <header className="how-hero">
+        <div className="how-hero-text">
           <h1>Dedicated Autoimmune Care For Lasting Change</h1>
 
-          <p className="hero-subtext">
+          <p className="how-hero-subtext">
             <em>
               Put the power of data and science to work for you and achieve your health goals.
             </em>
@@ -118,53 +119,53 @@ export const HowWeWork = (): React.JSX.Element => {
             Get Started
           </button>
 
-          <div className="hero-badges">
-            <div className="badge">
-              <span role="img" aria-label="trusted">👤</span> <strong>Trusted by Thousands</strong>
+          <div className="how-hero-badges">
+            <div className="how-badge">
+              <span role="img" aria-label="trusted">👤</span> <strong>Trusted by 5,000+</strong>
             </div>
-            <div className="badge">
-              <span role="img" aria-label="fsa">💲</span> <strong>HSA/FSA-Eligible</strong>
+            <div className="how-badge">
+              <span role="img" aria-label="fsa">$</span> <strong>HSA/FSA-Eligible</strong>
             </div>
           </div>
         </div>
 
-        <div className="hero-image-wrapper">
+        <div className="how-hero-image-wrapper">
           <picture>
         <source srcSet="/img/howitworks-data-analysis.avif" type="image/avif" />
         <source srcSet="/img/howitworks-data-analysis.webp" type="image/webp" />
         <img
             src="/img/howitworks-data-analysis.png"
             alt="Data and Science"
-            className="hero-image"
+            className="how-hero-image"
           />
       </picture>
         </div>
       </header>
 
       {/* Section 1 - Proven success */}
-      <section className="success-section">
-  <h2 className="success-title">The Thymos Health Journey</h2>
-  <p className="success-subtext">
+      <section className="how-success-section">
+  <h2 className="how-success-title">The Thymos Health Journey</h2>
+  <p className="how-success-subtext">
     Thymos Health supports you with the insights required to improve your health and make lasting changes. Your science-based care plan is tailored to your unique needs, so that we can help you achieve your health goals.
   </p>
-  <div className="success-content">
-    <div className="success-steps">
+  <div className="how-success-content">
+    <div className="how-success-steps">
       {steps.map((stepObj, index) => (
-        <div className="step-block" key={index}>
-          <div className="step-title">{stepObj.step}</div>
-          <div className="step-heading">{stepObj.heading}</div>
-          <div className="step-row">
-            <picture>
-              <source srcSet={stepObj.image.replace('.png', '.avif')} type="image/avif" />
-              <source srcSet={stepObj.image.replace('.png', '.webp')} type="image/webp" />
-              <img className="step-image" src={stepObj.image} alt={stepObj.step} />
-            </picture>
-            <div className="step-text-wrapper">
-              <div className="success-box step-text">
-                {stepObj.text}
-              </div>
-            </div>
-          </div>
+        <div className="how-step-block" key={index}>
+<div className="how-step-row">
+  <picture>
+    <source srcSet={stepObj.image.replace('.png', '.avif')} type="image/avif" />
+    <source srcSet={stepObj.image.replace('.png', '.webp')} type="image/webp" />
+    <img className="how-step-image" src={stepObj.image} alt={stepObj.step} />
+  </picture>
+  <div className="how-step-text-wrapper">
+    <div className="how-step-title">{stepObj.step}</div>
+    <div className="how-step-heading">{stepObj.heading}</div>
+    <div className="how-success-box step-text">
+      {stepObj.text}
+    </div>
+  </div>
+</div>
         </div>
       ))}
     </div>
@@ -188,14 +189,20 @@ export const HowWeWork = (): React.JSX.Element => {
       Conditions Treated →
     </a>
   </div>
-</section>
+  <div className="stats-image">
+    <img
+      src="/img/thymos_autoimmune_cloud.png"
+      alt="Autoimmune Cloud Graphic"
+    />
+  </div>
+  </section>
 
 {/* ✅ Does this really work? Section */}
 <section className="stats-section stats-proof">
   <div className="stats-text step-text">
     <h3 className="stats-title">Does this really work?</h3>
-    <div className="step-title">
-      Yes, Thymos specialists diagnosed and helped 10,000+ patients achieve:
+    <div className="how-step-title">
+      Yes, Thymos specialists diagnosed and helped 5,000+ patients achieve:
     </div>
     <ul className="stats-list">
       {[
@@ -222,9 +229,9 @@ export const HowWeWork = (): React.JSX.Element => {
     </a>
   </div>
 
-  <div className="success-video-wrapper">
+  <div className="how-success-video-wrapper">
     <video
-      className="success-video"
+      className="how-success-video"
       src="/img/3188954-hd_1920_1080_25fps.mp4"
       autoPlay
       muted
@@ -259,16 +266,31 @@ export const HowWeWork = (): React.JSX.Element => {
       <section className="faq-section">
         <h2 className="faq-title">Top 10 FAQs</h2>
         <div className="faq-list">
-          {faqData.map((faq, index) => (
-            <details key={index} className="faq-item">
-              <summary>
-                <span className="faq-toggle" aria-hidden="true" /> {/* + or - symbol */}
-                <span className="faq-question">{faq.question}</span>
-              </summary>
-              <p>{faq.answer}</p>
-            </details>
-          ))}
-        </div>
+        {faqData.map((faq, index) => (
+  <div
+    key={index}
+    className="faq-item"
+    onClick={() =>
+      setOpenIndex(openIndex === index ? null : index)
+    }
+  >
+    <summary>
+      <span className="faq-toggle" aria-hidden="true">
+        {openIndex === index ? "–" : "+"}
+      </span>
+      <span className="faq-question">{faq.question}</span>
+    </summary>
+    <div
+      className="faq-answer-wrapper"
+      style={{
+        maxHeight: openIndex === index ? "500px" : "0",
+      }}
+    >
+      <p>{faq.answer}</p>
+    </div>
+  </div>
+))}        
+</div>
       </section>
 
 

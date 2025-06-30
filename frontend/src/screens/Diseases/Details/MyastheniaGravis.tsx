@@ -53,15 +53,6 @@ Early-onset MG is diagnosed before age 50, and occurs more commonly in females, 
 .</p>
         </section>
 
-<section className="disease-section" key="For Healthcare Providers (CME/CE credit)">
-            <h2>For Healthcare Providers (CME/CE credit)</h2>
-            <p>Evidence-Based Management of Generalized Myasthenia Gravis: Current Practices and Emerging Treatment Paradigms
-Tune in as renowned experts discuss the underlying pathophysiology and diverse clinical manifestations of gMG, best diagnostic practices, the latest evidence on current and emerging treatments, and collaborative strategies to address the long-term, multisystemic impact of gMG.
-This activity is delivered by
-PRIME Education
-.</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

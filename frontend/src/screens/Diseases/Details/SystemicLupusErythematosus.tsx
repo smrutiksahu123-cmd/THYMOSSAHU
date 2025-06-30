@@ -62,11 +62,6 @@ Blacks, Hispanic/Latino, and Asian populations
 .</p>
         </section>
 
-<section className="disease-section" key="Read More">
-            <h2>Read More</h2>
-            <p>Roxanne’s Story: Mindfulness & Holistic Healing with Lupus</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

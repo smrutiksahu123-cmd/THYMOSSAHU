@@ -14,7 +14,7 @@ export const InterstitialCystitisRecurrentUtiS = (): React.JSX.Element => {
               ← Back to Disease List
             </a>
           </div>
-          <h1>Interstitial Cystitis/ Recurrent UTI's</h1>
+          <h1>Interstitial cystitis / Recurrent Urinary Tract Infections (UTI’s)</h1>
         </section>
 
         

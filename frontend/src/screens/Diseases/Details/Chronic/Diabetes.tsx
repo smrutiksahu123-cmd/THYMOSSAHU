@@ -57,7 +57,7 @@ export const Diabetes = (): React.JSX.Element => {
 
         <section className="disease-section">
           <h2>Complications of Insulin Resistance & Diabetes</h2>
-          <p>Diabetes is a serious disease.  It can cause serious health concerns such as:</p>
+          <p>Diabetes is a serious disease. It can cause serious health concerns such as:</p>
 <ul><li>Vision loss such as blindness or severe near sightedness</li>
 <li>Skin rashes and skin tags</li>
 <li>Compromised immune system with poor healing and high risk of infections</li>
@@ -83,7 +83,7 @@ export const Diabetes = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>How To know If You Have diabetes</h2>
+          <h2>How To Know If You Have Diabetes</h2>
           <p>Although there are generally no symptoms for early diabetes, there are factors that increase your likelihood of having diabetes. If you are over 40, overweight, have a family history of diabetes, or lead a sedentary lifestyle, you should consult with a doctor and get your bloodwork checked (i.e., cholesterol panel, blood sugar levels).  If you are diagnosed with early diabetes (also referred to as prediabetes/metabolic syndrome, insulin resistance, polycystic ovarian syndrome), it is important to get on the right lifestyle plan to help stop your cells from prematurely and risk suffering deadly complications associated with diabetes.</p>
         </section>
       
@@ -91,6 +91,42 @@ export const Diabetes = (): React.JSX.Element => {
         <section className="disease-section">
           <h2>Be Proactive</h2>
           <p>An estimated 3 out of 4 people with early diabetes/metabolic syndrome will eventually develop full-blown diabetes. As with any chronic illness, diabetes requires an integrative functional medicine approach to best understand the underlying culprit(s).  Early to moderate diabetes can be remarkably improved and even reversed through aggressive lifestyle counseling focused on nutrition, physical activity, sleep and stress management.</p>
+        </section>
+      
+
+        <section className="disease-section">
+          <h2>Common Symptoms</h2>
+          <p>Diabetes occurs when the body’s immune system attacks the pancreas and reduces its ability to produce hormones, such as insulin, glucagon, and somatostatin. This can occur when rising blood glucose levels causes the pancreas to secrete more insulin and support the rapid uptake of glucose from the bloodstream to cells. Glucose is essential for harvesting energy and supporting vital functions in the body.</p>
+<p>Persistently high blood glucose levels “burns out” the pancreas, resulting in insufficient insulin levels. We call this “insulin resistance” or “metabolic syndrome”, where the microbiome (the trillions of microorganisms in the gut) struggles breaking down (metabolizing) food, absorbing and transporting vital nutrients to peripheral tissues, and excreting toxic waste.  Malnourished, dehydrated cells struggle to harvest energy and become more susceptible to injury. Blood shifts towards clearing out tissue debris, repairing wounds, and forging new pathways to support vital body functions.</p>
+<p>Metabolic disorders, such as type 1 and type 2 diabetes, are commonly associated with rising blood glucose and toxin levels raising blood pressure and body temperature, and causing various symptoms, such as increased thirst, urination, and appetite, irritability/mood changes, fatigue/weakness, blurred vision, and nausea/vomiting/stomach pains. In children, new incidents of bed-wetting are also common.</p>
+<p>In Type 1 diabetes, the pancreas is unable to produce insulin. 10% of diabetic have type 1 diabetes. Daily insulin injections may be required to regulate blood sugar levels.</p>
+<p>In Type 2 diabetes, overproduction of insulin coincides with rising blood glucose and toxin levels that prevent peripheral tissues from harvesting energy and functioning properly.  90% of people diagnosed with diabetes have type 2 diabetes.  It can be effectively treated with a nutrient-dense, plant-forward diet, adequate water hydration, regular exercise, sleep hygiene, and stress management.</p>
+        </section>
+      
+
+        <section className="disease-section">
+          <h2>Coexisting Diseases and Conditions</h2>
+          <p>Celiac disease , thyroid disorders (like Hashimoto’s thyroiditis or Grave’s disease ), Addison’s disease , skin problems (ie., acne, eczema, vitiligo, skin tags, and other rashes), polyglandular autoimmune syndromes (PAS) , autoimmune gastritis , heart and blood vessel diseases (i.e., arteriosclerosis, stroke, and dementia), fatty liver disease, nerve damage (neuropathy and chronic pain), nephropathy (kidney damage), eye damage (blindness and severe near-sightedness), joint damage (arthritis), mouth conditions (gum disease), hearing loss, hormonal imbalances, mental disorders (i.e., anxiety, depression, and other psychological issues) cancer, infertility, and pregnancy complications.</p>
+        </section>
+      
+
+        <section className="disease-section">
+          <h2>Risk Factors and Prevalence</h2>
+          <p>If you have family members with diabetes and/or obesity, you are at a higher risk of having diabetes, too. The prevalence of Type 1 diabetes (T1D) is highest in Caucasians with roots in northwestern parts of Europe. While T1D can develop at any age, it typically occurs before the age of 40– primarily between the ages of 4 and 7 or 10 and 14.</p>
+        </section>
+      
+
+        
+        <section className="disease-section disease-research">
+          <h2>Recent Research</h2>
+          <ul>
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/36983604/" target="_blank" rel="noopener noreferrer">Type 1 Diabetes Mellitus and Autoimmune Diseases: A Critical Review of the Association and the Application of Personalized Medicine</a> (2023)</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37356724/" target="_blank" rel="noopener noreferrer">Type 1 diabetes and risk of heart failure: A systematic review and meta-analysis</a> (2023)</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37169308/" target="_blank" rel="noopener noreferrer">Youth with type 1 diabetes mellitus are more inactive and sedentary than apparently healthy peers: A systematic review and meta-analysis</a> (2023)</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/36700969/" target="_blank" rel="noopener noreferrer">Do sex differences in paediatric type 1 diabetes care exist? A systematic review</a> (2023)</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/36530444/" target="_blank" rel="noopener noreferrer">Fecal microbiota transplantation treatment of autoimmune-mediated type 1 diabetes: A systematic review</a> (2022)</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/35831242/" target="_blank" rel="noopener noreferrer">The global impact of COVID-19 pandemic on the incidence of pediatric new-onset type 1 diabetes and ketoacidosis: A systematic review and meta-analysis</a> (2022)</li>
+          </ul>
         </section>
       
       </main>

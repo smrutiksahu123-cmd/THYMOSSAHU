@@ -48,6 +48,11 @@ const DiseaseList = (): React.JSX.Element => {
     {}
   );
 
+  // Sort each group alphabetically by name
+  Object.keys(grouped).forEach((letter) => {
+    grouped[letter].sort((a, b) => a.name.localeCompare(b.name));
+  });
+
   return (
     <div className="disease-list-page">
       <Navbar />
@@ -57,7 +62,7 @@ const DiseaseList = (): React.JSX.Element => {
         </h1>
       </div>      
     <main className="disease-list-container">
-      <h1 className="disease-title">Autoimmune Disorders and Complex Chronic Conditions</h1>
+      {/* <h1 className="disease-title">Autoimmune Disorders and Complex Chronic Conditions</h1> */}
         <input
           type="text"
           className="disease-search"

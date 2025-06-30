@@ -63,21 +63,6 @@ type 1 diabetes
 , or inflammatory bowel disease increase one’s odds of developing MS.</p>
         </section>
 
-<section className="disease-section" key="For Healthcare Providers (CE credit)">
-            <h2>For Healthcare Providers (CE credit)</h2>
-            <p>Developing Advanced Strategies to Promote Health Equity in Multiple Sclerosis Care
-In this live webinar MS experts will discuss:
-Practical approaches to identify social determinants of health and provide pathways to optimal care
-Integration of the latest clinical evidence on disease-modifying therapies and patient-specific factors into personalized care plan
-Strategies to improve equitable care through overcoming barriers in treatment initiation, management, and access
-Engagement of providers and patients in shared decision-making to address unique patient needs, preferences, and goals
-This webinar is delivered by
-PRIME Education
-in partnership with
-ACTRIMS
-.</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

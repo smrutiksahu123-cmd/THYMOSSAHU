@@ -33,36 +33,17 @@ export const Eczema: React.FC = () => {
 
         <section className="disease-section" key="Common Symptoms">
             <h2>Common Symptoms</h2>
-            <p>Dry skin, severe itchiness, red or brownish-gray patches on the hands, feet, ankles, wrists, neck, upper chest, eyelids, face, scalp, and inside the bend of elbows/knees, small bumps, thickened or cracked skin, and damage from scratching.</p>
+            <p>Our skin is a protective shield responsible for keeping harmful microbes out, regulating body temperature, and allowing the body to retain fluids and preventing dehydration. The skin is the largest and most visible organ of the body, and is the magnifying glass of what is actually going on inside your body. On the surface, the skin may show signs of inflammation in the most unpleasant ways. Symptoms may include severe itchiness, thickened or cracked skin, small bumps, or red or brownish-gray patches on multiple areas of the body. the hands, feet, ankles, wrists, neck, upper chest, eyelids, face, scalp, and inside the bend of elbows/knees, small bumps, thickened or cracked skin, and damage from scratching. Cracked lesions can even cause the skin to weep, bleed and crust over. It is reflective of damage to the skin’s outer barrier and more prone to infections. Skin infections can be caused by a virus, bacteria, or fungus. Some viral skin infections include herpes, shingles, and warts typically remain contained within a certain area. Bacterial infections, if left untreated, can spread to other parts of the body. Some examples include folliculitis, cellulitis, and tick-borne rashes. Some examples of fungal skin infections include athlete’s foot, jock itch, and ringworm.</p>
         </section>
 
 <section className="disease-section" key="Coexisting Diseases and Conditions">
             <h2>Coexisting Diseases and Conditions</h2>
-            <p>Asthma, depression, and anxiety.</p>
+            <p>Asthma, depression, anxiety, and other skin conditions (i.e., acne, autoimmune urticaria, pityriasis rosacea, and psoriasis).</p>
         </section>
 
 <section className="disease-section" key="Risk Factors and Prevalence">
             <h2>Risk Factors and Prevalence</h2>
-            <p>Eczema tends to first develop in people
-before the age of 5
-and typically persists for years after, manifesting in periodic flare-ups.
-Studies
-have found that having a family history of eczema, allergies, hay fever, or asthma can increase the risk of developing this condition.
-Environmental factors
-(such as cold, dry weather conditions, skin irritants, or allergies) can also trigger flare-ups.
-Females
-are believed to be at a higher risk. Additionally,
-African Americans
-are more at risk than other races.</p>
-        </section>
-
-<section className="disease-section" key="For Healthcare Providers (CME/CE credit)">
-            <h2>For Healthcare Providers (CME/CE credit)</h2>
-            <p>Improving Equitable Care in Atopic Dermatitis: Incorporating Insights From Patients With Skin of Color
-Tune into this insightful discussion in which renowned dermatologists examine the diagnosis and treatment of atopic dermatitis in patients with skin of color. These experts will share pivotal insights gained from a recent survey of patients conducted in partnership with the Allergy & Asthma Network. They will also explore differences in the presentation of AD in darker skin types, the evolving pharmacologic landscape, and strategies to improve equitable access to care. Effective approaches to engage in shared decision-making and personalize treatment among diverse patients will also be explored.
-This activity is delivered by
-PRIME Education
-.</p>
+            <p>One in three people in the U.S. face a chronic skin disease at any given time. Eczema and atopic dermatitis are interchangeably used to describe the same underlying issue. They tend to first develop in people before the age of 5 and typically persists for years after, manifesting in periodic flare-ups. Environmental factors, such as cold, dry weather conditions, skin irritants (like perfumes, soaps, detergent, cosmetics, dyes, animal hair, pollen, chemicals, latex, wool, synthetic fibers, or mineral oils), blocked skin pores, or allergies) can trigger flare-ups. Females are believed to be at a higher risk.</p>
         </section>
 
         

@@ -16,7 +16,7 @@ body, html {
 
 
 /* Hero Section */
-.hero {
+.how-hero {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -26,11 +26,11 @@ body, html {
   color: #f2f2f2; /* Light font by default */
 }
 
-.hero-text {
+.how-hero-text {
   flex: 1;
 }
 
-.hero-text h1 {
+.how-hero-text h1 {
   font-size: 3rem;
   font-weight: 800;
   line-height: 1.2;
@@ -38,14 +38,14 @@ body, html {
   color: #ffffff;
 }
 
-.hero-text p {
+.how-hero-text p {
   font-size: 1.6rem;
   font-weight: 500;
   max-width: 640px;
   color: #444;
 }
 
-.hero-text it {
+.how-hero-text it {
   font-size: 1.6rem;
   font-weight: 500;
   max-width: 640px;
@@ -53,13 +53,13 @@ body, html {
   font-style:italic;
 }
 
-.hero-image-wrapper {
+.how-hero-image-wrapper {
   flex: 1;
   display: flex;
   justify-content: flex-end;
 }
 
-.hero-image {
+.how-hero-image {
   max-width: 100%;
   height: auto;
   border-radius: 20px;
@@ -68,7 +68,8 @@ body, html {
 }
 
 /* Italic subtext */
-.hero-subtext {
+.how-hero-subtext, 
+.how-hero-subtext em {
   font-size: 1.6rem;
   font-weight: 500;
   font-style: italic;
@@ -77,20 +78,21 @@ body, html {
   margin-bottom: 16px;
 }
 
+
 /* Get Started Button - reuse .quiz-btn but allow some override if needed */
 .get-started-btn {
   margin-top: 16px;
 }
 
 /* Badges below button */
-.hero-badges {
+.how-hero-badges {
   margin-top: 20px;
   display: flex;
   gap: 24px;
   flex-wrap: wrap;
 }
 
-.badge {
+.how-badge {
   display: flex;
   align-items: center;
   font-weight: bold;
@@ -100,19 +102,19 @@ body, html {
 }
 
 /* === Proven Success Section === */
-.success-section {
+.how-success-section {
   padding: 60px 40px;
   background-color: #ffffff;
 }
 
-.success-title {
+.how-success-title {
   font-weight: 700;
   font-size: 1.8rem;
   text-align: left;
   margin-bottom: 12px;
 }
 
-.success-subtext {
+.how-success-subtext {
   font-size: 1rem;
   margin-bottom: 32px;
   color: #555;
@@ -135,24 +137,24 @@ body, html {
   color: #555;
 }
 
-.success-content {
+.how-success-content {
   display: flex;
   align-items: flex-start;
   gap: 40px;
   flex-wrap: wrap;
 }
 
-.success-left {
+.how-success-left {
   flex: 0 0 30%;
 }
 
-.success-left img {
+.how-success-left img {
   width: 100%;
   border-radius: 16px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
 }
 
-.success-right {
+.how-success-right {
   flex: 0 0 65%;
   display: flex;
   flex-direction: column;
@@ -161,19 +163,19 @@ body, html {
 }
 
 
-.success-image {
+.how-success-image {
   flex: 0 0 30%;
   display: flex;
   justify-content: center;
 }
 
-.success-image img {
+.how-success-image img {
   max-width: 100%;
   border-radius: 20px;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
-/* .success-boxes {
+/* .how-success-boxes {
   flex: 0 0 70%;
   display: flex;
   flex-direction: column;
@@ -182,12 +184,12 @@ body, html {
 } */
 
 
-.success-box {
+.how-success-box {
   display: flex;
   align-items: center;
   padding: 20px;
   border-radius: 16px;
-  background: #e6f4ff;
+  background: #f4f9f9;
   font-size: 1rem;
   line-height: 1.5;
   color: #111;
@@ -197,30 +199,30 @@ body, html {
   height: auto;
 }
 
-.success-box strong {
+.how-success-box strong {
   font-weight: 700;
   margin-right: 12px;
   min-width: 1.5rem;
   text-align: left;
 }
 
-.success-box:hover {
+.how-success-box:hover {
   transform: scale(1.02);
 }
 
-/* .success-number {
+/* .how-success-number {
   font-weight: 700;
   margin-right: 12px;
   min-width: 24px;
   text-align: left;
 } */
 
-/* .success-text {
+/* .how-success-text {
   flex: 1;
   text-align: left;
 } */
 
-.success-box strong {
+.how-success-box strong {
   font-size: 1.2rem;
   margin-right: 12px;
   font-weight: 700;
@@ -229,11 +231,11 @@ body, html {
 
 
 
-.step-block {
+.how-step-block {
   margin-bottom: 60px;
 }
 
-.step-title {
+.how-step-title {
   font-size: 0.95rem;
   font-weight: 500;
   color: #888;
@@ -241,7 +243,7 @@ body, html {
   margin-bottom: 4px;
 }
 
-.step-heading {
+.how-step-heading {
   font-size: 1.8rem;
   font-weight: 700;
   color: #111;
@@ -249,14 +251,14 @@ body, html {
 }
 
 
-.step-text {
+.how-step-text {
   font-size: 1rem;
   color: #333;
   line-height: 1.75;
   max-width: 100%;
 }
 
-.step-row {
+.how-step-row {
   display: flex;
   justify-content: space-between;
   align-items: flex-start; /* ✅ change this */
@@ -265,45 +267,45 @@ body, html {
   margin-bottom: 32px;
 }
 
-.step-image {
+.how-step-image {
   border-radius: 16px;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
 }
 
-.step-text-wrapper {
+.how-step-text-wrapper {
   padding: 0px;
   max-width: 45%;
   align-self: center;
 }
 
-.step-row picture {
+.how-step-row picture {
   flex: 1 1 0;
   max-width: 45%;
   border-radius: 16px;
 }
 
 
-/* .step-image,
-.step-text-wrapper {
+/* .how-step-image,
+.how-step-text-wrapper {
   flex: 1 1 0;
   max-width: 50%;
 } */
 
 
-.step-block:nth-child(even) .step-row {
+.how-step-block:nth-child(even) .how-step-row {
   flex-direction: row-reverse;
 
 }
 
   /* Statistics Section */
-  .success-stats {
+  .how-success-stats {
     background-color: #dfe8e8;
     margin-top: 40px;
     border-radius: 20px;
     padding-left: 16px;
   }
 
-  .success-stats .step-text p {
+  .how-success-stats .how-step-text p {
     margin-bottom: 20px; /* or 24px for even more separation */
     line-height: 1.8;
   }
@@ -373,8 +375,8 @@ body, html {
   }
   
   .stats-text {
-    flex: 1 1 400px;
-    max-width: 600px;
+    flex: 1 1 60%;
+    max-width: 65%;
   }
   
   .stats-text p {
@@ -410,13 +412,29 @@ body, html {
     background-color: #d4533c;
   }
   
-  .success-video-wrapper {
+  .stats-image {
+    flex: 1 1 300px;
+    max-width: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .stats-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+  }
+  
+
+  .how-success-video-wrapper {
     flex: 1 1 300px;
     max-width: 600px;
     padding-top: 100px;
   }
   
-  .success-video {
+  .how-success-video {
     width: 100%;
     border-radius: 16px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
@@ -740,16 +758,18 @@ body, html {
   font-size: 1.2rem;
   width: 20px;
   text-align: center;
-  content: "+";
 }
 
-.faq-item[open] .faq-toggle::before {
-  content: "–";
+.faq-answer-wrapper {
+  overflow: hidden;
+  transition: 0.3s ease;
+  max-height: 0;
 }
 
-.faq-item:not([open]) .faq-toggle::before {
-  content: "+";
+.faq-item[open] .faq-answer-wrapper {
+  max-height: 500px; /* Adjust this if your answers are longer */
 }
+
 
 .faq-question {
   flex: 1;
@@ -759,39 +779,62 @@ body, html {
 
 /* Responsive Behavior */
 @media (max-width: 1024px) {
-  .success-content {
+  .how-success-content {
     flex-direction: column;
     align-items: center;
   }
 
-  .success-left,
-  .success-right {
+  .how-success-left,
+  .how-success-right {
     flex: 100%;
     width: 100%;
   }
 
-  .success-box {
+  .how-success-box {
     text-align: left;
   }
 
-  .success-box {
+  .how-success-box {
     height: 100px; /* 👈 All boxes match in height */
   }
 
   .services-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  /* .success-right {
+  /* .how-success-right {
     align-items: stretch;
   } */
-  /* .success-image,
-  .success-boxes {
+  /* .how-success-image,
+  .how-success-boxes {
     flex: 1 1 100%;
   }
-  .success-box {
+  .how-success-box {
     padding: 20px;
     font-size: 0.95rem;
   } */
+
+  .stats-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .stats-text {
+    padding: 0 16px !important;
+    text-align: left;
+  }
+
+  .stats-text p {
+    margin-bottom: 16px;
+    line-height: 1.6;
+  }
+
+  .stats-image {
+    margin-top: 24px;
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+  }
 
   .section-header h2 {
     font-size: 1.75rem;
@@ -845,35 +888,35 @@ body, html {
     padding-right: 5px;
   }
 
-  .hero {
+  .how-hero {
     flex-direction: column;
     text-align: center;
     padding: 40px 20px;
   }
 
-  .hero-text h1 {
+  .how-hero-text h1 {
     font-size: 3rem;
   }
 
-  .hero-text p {
+  .how-hero-text p {
     font-size: 1.2rem;
   }
 
-  .hero-image-wrapper {
+  .how-hero-image-wrapper {
     justify-content: center;
     margin-top: 20px;
   }
 
-  .hero-badges {
+  .how-hero-badges {
     justify-content: center;
     gap: 16px;
   }
 
-  .hero-subtext {
+  .how-hero-subtext {
     font-size: 1.2rem;
   }
 
-  .badge {
+  .how-badge {
     font-size: 0.85rem;
   }
 
@@ -891,47 +934,57 @@ body, html {
     margin: 12px 0;
   }
 
-  .success-box {
+  .how-success-box {
     height: auto;
   }  
-  .success-box.step-text {
+  .how-success-box.how-step-text {
     font-size: 0.95rem;
     padding: 16px;
     width: 100%;
   }
   
-  .step-title {
+  .how-step-title,
+  .how-step-heading {
     text-align: center;
   }
 
 
-  .step-text {
+  .how-step-text {
     text-align: left;
     max-width: auto;
   }
 
-  .step-row {
+  .how-step-row {
     flex-direction: column !important;
     gap: 24px;
     align-items: center;
   }
 
-  .step-text-wrapper {
+  .how-step-text-wrapper {
     max-width: 100%;
     padding: 0 16px;
     text-align: left;
+    margin-top: 16px;
   }
 
 
-  .step-image {
+  .how-step-image {
     margin-bottom: 20px;
   }
-  .step-row picture {
+  .how-step-row picture {
     width: 100%;
     max-width: 100%;
   }
 
-  .success-video-wrapper {
+  .stats-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .stats-image {
+    margin-top: 24px;
+  }  
+  .how-success-video-wrapper {
     flex: 1 1 300px;
     max-width: 600px;
     padding-top: 50px;
@@ -941,16 +994,16 @@ body, html {
 }
 
 @media (max-width: 600px) {
-  .success-section {
+  .how-success-section {
     padding: 40px 20px;
   }
 
-  .success-box {
+  .how-success-box {
     font-size: 0.9rem;
     padding: 16px;
   }
 
-  .success-box strong {
+  .how-success-box strong {
     font-size: 1rem;
   }
 
@@ -960,6 +1013,16 @@ body, html {
 
   .section-header .subtext {
     font-size: 1rem;
+  }
+
+  .stats-text {
+    padding: 0 12px !important;
+    text-align: left;
+  }
+
+  .stats-text p {
+    margin-bottom: 14px;
+    line-height: 1.5;
   }
 
   .testimonial-card {
@@ -973,19 +1036,19 @@ body, html {
 }
 
 @media (max-width: 480px) {
-  .hero-text h1 {
+  .how-hero-text h1 {
     font-size: 2rem; /* Shrinks from ~2.4rem */
     line-height: 1.3;
     word-break: break-word;
   }
 
-  .hero-text p {
+  .how-hero-text p {
     font-size: 1rem;
     padding: 0 12px;
     max-width: 100%;
   }
 
-  .hero {
+  .how-hero {
     padding: 32px 16px;
     gap: 32px;
   }
@@ -999,17 +1062,21 @@ body, html {
     font-size: 18px;
   }
 
-  .hero-badges {
+  .how-hero-badges {
     flex-direction: column;
     align-items: center;
     margin-top: 16px;
   }
 
-  .hero-subtext {
+  .how-hero-subtext {
     font-size: 1rem;
   }
 
-  .badge {
+  .how-step-heading {
+    font-size: 1.4rem;
+  }
+    
+  .how-badge {
     font-size: 0.8rem;
   }
 

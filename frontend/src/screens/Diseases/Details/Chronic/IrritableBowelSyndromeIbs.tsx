@@ -19,7 +19,7 @@ export const IrritableBowelSyndromeIbs = (): React.JSX.Element => {
 
         
         <section className="disease-section">
-          <h2>Irritable Bowel Syndrome (ibs)</h2>
+          <h2>Irritable Bowel Syndrome (IBS)</h2>
           <p>IBS is an extremely common digestive disorder affecting around 55 million Americans—with a high percentage being women.  Although IBS is not life-threatening, can be extremely uncomfortable and disabling. IBS is a functional health problem, meaning that your digestive system just doesn’t work properly. The pain and discomfort can get so bad that it can triple the likelihood of missing work or school. IBS can also make you more susceptible to other Gastrointestinal (GI) conditions like inflammatory bowel disease (IBD), endocrine disorders, or cancer in the gut linked with underlying nutrient deficiencies and toxin overload.</p>
 <p>IBS is associated with a hypersensitive colon where a person develops abdominal pain and irregular bowel habits which often switch between diarrhea and constipation. Heartburn, excess gas, urinary or sexual issues may also occur. IBS is triggered by certain foods, medications, stress, and/or hormonal imbalances.</p>
 <p>IBS can seriously affect your daily quality of life. Many people just kind of put up with it, but you don’t have to! There are many things you can do to reduce your symptoms and improve your comfort, health, and well-being.</p>
@@ -39,7 +39,7 @@ export const IrritableBowelSyndromeIbs = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>Effects of Stress and Anxiety on Ibs</h2>
+          <h2>Effects of Stress and Anxiety on IBS</h2>
           <p>IBS can often be triggered by increased physical and/or mental stress. To reduce stress, try exercising more and incorporatingmindfulness, meditation, or yoga into your routine.Exercise helps decrease the level of cortisol, the stress hormone, in our bodies, while increasing the production of serotonin and dopamine, the happy hormones. You can also try some of these otherintegrative medicine techniques for reducing anxiety.</p>
         </section>
       

@@ -29,7 +29,9 @@ data.forEach(disease => {
   const filename = `${componentName}.tsx`;
   const filePath = path.join(outputDir, filename);
 
-  // Skip if file exists => uncomment to generate only specific new ones
+  // Skip if file exists => to generate only specific new ones; 
+  // Comment to regenerate all, but be careful to account for some changes that should be
+  // incorporated post generation
   if (fs.existsSync(filePath)) {
     console.log(`Skipping existing file: ${filename}`);
     return;

@@ -59,14 +59,6 @@ Caucasian and non-hispanic white men
 are at higher risk.</p>
         </section>
 
-<section className="disease-section" key="First hand account">
-            <h2>First hand account</h2>
-            <p>Read ‘The Mystery of My Burning Esophagus’
-in the
-New York Times Magazine
-.</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

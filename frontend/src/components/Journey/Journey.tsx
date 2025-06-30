@@ -28,16 +28,19 @@ const Journey = (): React.JSX.Element => {
             Learn More →
           </a> */}
         </div>
-        <div className="journey-image">
-          <picture>
-            <source srcSet="/img/thymos-happy-woman-journey.avif" type="image/avif" />
-            <source srcSet="/img/thymos-happy-woman-journey.webp" type="image/webp" />
-            <img src="/img/thymos-happy-woman-journey.png" alt="Happy Woman Journey" />
-          </picture>
-        </div>
+        <div className="journey-video-wrapper">
+        <video
+          className="journey-video"
+          src="/img/thymos-woman-journey-steps.webm"
+          autoPlay
+          muted
+          loop
+          playsInline
+        />
+      </div>
       </div>
       <div className="journey-buttons">
-        <a href="/our-approach" className="btn journey-btn">Learn More</a>
+        <a href="/how-we-work" className="btn journey-btn">Learn More</a>
         <a href="https://form.jotform.com/250676778229169" target="_blank" className="btn journey-btn">Get Started</a>
       </div>
     </section>

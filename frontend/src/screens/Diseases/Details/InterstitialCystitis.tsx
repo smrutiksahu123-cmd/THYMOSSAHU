@@ -5,7 +5,7 @@ import "../DiseaseDetail.css";
 
 export const InterstitialCystitis: React.FC = () => {
   const [imageError, setImageError] = useState(false);
-  const name = "Interstitial cystitis";
+  const name = "Interstitial cystitis / Recurrent Urinary Tract Infections";
   const image = "/img/diseases/interstitial-cystitis.png";
   const description = `Interstitial cystitis is a chronic bladder condition that results in bladder pressure, bladder pain and pelvic pain. While interstitial cystitis has not yet been confirmed as an autoimmune disease,
 researchers
@@ -35,28 +35,17 @@ have found indirect evidence indicating its possible autoimmune nature.`;
 
         <section className="disease-section" key="Common Symptoms">
             <h2>Common Symptoms</h2>
-            <p>Frequent urination, pelvic pain, pain between the scrotum and anus in males, the urgent need to urinate, pain and discomfort while urinating, and pain during sexual intercourse.</p>
+            <p>Interstitial cystitis (IC) is a general term for chronic bladder pain and is commonly diagnosed when a person consistently presents with urinary tract infection symptoms with or without positive urine culture. In men, IC can present as frequent urination, pelvic pain, pain between the scrotum and anus, the urgent need to urinate, pain and discomfort while urinating, low back pain, and pain during sexual intercourse.</p>
         </section>
 
 <section className="disease-section" key="Coexisting Diseases and Conditions">
             <h2>Coexisting Diseases and Conditions</h2>
-            <p>Irritable bowel syndrome (IBS),
-Sjogren’s syndrome
-,
-endometriosis
-, fibromyalgia syndrome,
-Myalgic encephalomyelitis (ME)/ Chronic fatigue syndrome (CFS)
-, and anxiety disorders.</p>
+            <p>Irritable bowel syndrome (IBS), Sjogren’s syndrome , endometriosis , fibromyalgia syndrome, Myalgic encephalomyelitis (ME)/ Chronic fatigue syndrome (CFS) , and anxiety disorders.</p>
         </section>
 
 <section className="disease-section" key="Risk Factors and Prevalence">
             <h2>Risk Factors and Prevalence</h2>
-            <p>Interstitial cystitis is
-more prevalent in females
-. Symptoms of the disease appear
-before the age of 30.
-Having fair skin and red hair
-has also been identified as a potential risk factor.</p>
+            <p>Interstitial cystitis is more prevalent in females . Symptoms of the disease appear before the age of 30. Having fair skin and red hair has also been identified as a potential risk factor.</p>
         </section>
 
         

@@ -125,14 +125,22 @@ body, html {
 }
 
 /* Italic subtext */
-.hero-subtext,
-.hero-subtext em {
+.home-hero-subtext,
+.home-hero-subtext em {
   font-size: 1.6rem;
   font-weight: 600;
   color: #333;
   max-width: 800px;
   margin-bottom: 20px;
   line-height: 1.6;
+}
+
+.hero-link {
+  color: #100650 !important;
+  text-decoration: underline;
+}
+.hero-link:hover {
+  color: #d24f3f !important;
 }
 
 
@@ -163,7 +171,7 @@ body, html {
 
 .hero-followup-section {
   padding: 40px 20px;
-  background-color: #fdfdfd;
+  background-color: #dfe8e8;
   text-align: center;
 }
 
@@ -201,10 +209,84 @@ body, html {
   color: #444;
 }
 
+
+.condition-scroller-section {
+  padding: 60px 20px;
+  background-color: #02302d;
+  text-align: center;
+  overflow: hidden;
+}
+
+.condition-scroller-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 32px;
+  color: #f4f9f9;
+}
+
+.condition-scroller-title strong {
+  color: #ea6047;
+  font-weight: 800;
+}
+
+.orange-link {
+  color: #EA6047;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.orange-link:hover {
+  color: #47ea65; /* Reaffirm color if theme overrides */
+}
+
+
+.scroller-row {
+  overflow: hidden;
+  white-space: nowrap;
+  margin: 16px 0;
+  position: relative;
+  width: 100%;
+}
+
+.scroller-content {
+  display: inline-flex;
+  animation: scroll-left 40s linear infinite;
+}
+
+.scroller-row.right-to-left .scroller-content {
+  animation: scroll-right 40s linear infinite;
+}
+
+.condition-tag {
+  background: #dfe8e8;
+  border-radius: 30px;
+  padding: 10px 20px;
+  margin: 0 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #5c4b44;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  border: 1px solid #ddd;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes scroll-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+
 /* === Proven Success Section === */
 .success-section {
   padding: 60px 40px;
-  background-color: #f8f5f0ff;
+  background-color: #ede7e3;
   padding-bottom: 60px;
 }
 
@@ -291,7 +373,7 @@ body, html {
   align-items: center;
   padding: 20px;
   border-radius: 16px;
-  background: #ffffff;
+  background: #f8f5f0;
   font-size: 1.1rem;
   line-height: 1.5;
   color: #111;
@@ -493,17 +575,18 @@ body, html {
   
   .service-icon {
     background: #f0f0f0;
-    border-radius: 20px;
-    padding: 12px;
+    padding: 5px;
     margin-right: 16px;
     display: flex;
     align-items: center;
     justify-content: center;
+    margin-bottom: 16px;
   }
   
   .service-icon img {
-    width: 64px;
-    height: 64px;
+    width: 350px;
+    height: auto;
+    aspect-ratio: 16/9;
   }
   
   .service-text {
@@ -602,9 +685,29 @@ body, html {
 }
 
 
+.journey-video-wrapper {
+  width: 100%;
+  max-height: 900px;
+  aspect-ratio: 9 / 16; /* Vertical crop shape */
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.journey-video {
+  position: absolute;
+  top: 0;
+  left: 0%;            /* Moves video to show middle 60% horizontally */
+  width: 160%;           /* Zoom in so only middle 60% shows */
+  height: 100%;
+  object-fit: cover;
+}
+
+
 /* Step Boxes */
 .journey-step {
-  background: #ffffff; /* or #dfe8e8ff */
+  background: #dfe8e8; /* or #dfe8e8ff */
   padding: 32px 24px;   /* more vertical padding */
   border-radius: 12px;
   box-shadow: 0 6px 16px rgba(0,0,0,0.04);
@@ -976,7 +1079,7 @@ body, html {
     gap: 16px;
   }
 
-  .hero-subtext {
+  .home-hero-subtext {
     font-size: 1.2rem;
   }
 
@@ -1067,7 +1170,7 @@ body, html {
     word-break: break-word;
   }
 
-  .hero-subtext {
+  .home-hero-subtext {
     font-size: 1rem;
     font-weight: 600;
   }
@@ -1093,11 +1196,11 @@ body, html {
     margin-top: 16px;
   }
 
-  .hero-subtext,
-  .hero-subtext em {
+  .home-hero-subtext,
+  .home-hero-subtext em {
   font-size: 1.1rem;
   }
-  .hero-subtext {
+  .home-hero-subtext {
     font-size: 1rem;
   }
 

@@ -66,13 +66,6 @@ females under the age of 50
 are most commonly afflicted.</p>
         </section>
 
-<section className="disease-section" key="Read More">
-            <h2>Read More</h2>
-            <p>Presha’s Story: Being Okay with Not Being Okay
-Claire’s Story: Gender Bias & The Long Road to Diagnosis
-Rahel’s Story: MCTD, Raynaud’s, & Living with Gratitude</p>
-        </section>
-
         
         <section className="disease-section disease-research">
             <h2>Recent Research</h2>

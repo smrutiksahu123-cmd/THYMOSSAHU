@@ -14,7 +14,7 @@ export const HighBloodPressure = (): React.JSX.Element => {
               ← Back to Disease List
             </a>
           </div>
-          <h1>High Blood Pressure</h1>
+          <h1>Hypertension (High Blood Pressure)</h1>
         </section>
 
         

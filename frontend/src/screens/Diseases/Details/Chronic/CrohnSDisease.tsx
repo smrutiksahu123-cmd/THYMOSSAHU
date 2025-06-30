@@ -49,17 +49,6 @@ export const CrohnSDisease = (): React.JSX.Element => {
 <p>After careful consideration, a highly trained integrative functional medicine physician can determine the presence of Crohn's disease, its location in the digestive tract, and its state of progression. As a patient suffering from chronic inflammatory bowel disease, it is imperative to develop a close, trusting, and reliable relationship with your integrative functional medicine physician to prevent the worsening of your condition and even to restore the standard functions of the digestive system.</p>
         </section>
       
-
-        <section className="disease-section">
-          <h2>Why Is It Important to Work With Dr. Payal Bhandari?</h2>
-          <p>As one of the nation’s top integrative functional medicine physicians, Dr. Bhandari will examine all areas of your lifestyle to be manage your inflammatory bowel disease (IBD).</p>
-<p>While science still has not discovered the exact cause of Crohn's disease, with the help of various scientifically proven allopathic and complementary medicinal methods Dr. Bhandari has been able to help thousands of patients with IBD go into remission for extended periods of time. The goal of treatment, therefore, will always be:</p>
-<ul><li>to control the inflammatory processes, most often with the help of anti-inflammatory drugs</li>
-<li>to balance the immune system, by aiding its health with proper nutrition</li>
-<li>to correct any nutritional deficiencies developed, with creating a proper diet and adding appropriate supplementation</li>
-<li>to relieve all bothersome symptoms, usually with the help of natural therapies, herbal remedies, mindfulness-based stress relief, and other alternative approaches.</li></ul>
-        </section>
-      
       </main>
       <Footer />
     </div>

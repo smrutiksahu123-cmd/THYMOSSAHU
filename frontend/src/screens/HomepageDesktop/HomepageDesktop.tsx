@@ -31,11 +31,21 @@ export const HomepageDesktop = (): React.JSX.Element => {
   <div className="hero-video-content">
   <h1>Specialty Autoimmune Care,<br />Without Compromise</h1>
 
-  <p className="hero-subtext">
-    <em>
-      Convenient and collaborative care for all 150+ autoimmune disorders and mysterious diseases.
-    </em>
-  </p>
+  <p className="home-hero-subtext">
+  <em>
+    Convenient and collaborative care for{" "}
+    <a
+      href="/conditions"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="hero-link"
+    >
+      150+ autoimmune disorders
+    </a>{" "}
+    and mysterious diseases.
+  </em>
+</p>
+
 
   <button
     className="quiz-btn get-started-btn"
@@ -54,7 +64,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
 
     <div className="hero-badges">
       <div className="badge">
-        <span role="img" aria-label="trusted">👤</span> <strong>Trusted by Thousands</strong>
+        <span role="img" aria-label="trusted">👤</span> <strong>Trusted by 5,000+</strong>
       </div>
       <div className="badge">
         <span role="img" aria-label="fsa">💲</span> <strong>HSA/FSA-Eligible</strong>
@@ -62,6 +72,58 @@ export const HomepageDesktop = (): React.JSX.Element => {
     </div>
   </div>
 </section>
+
+<section className="condition-scroller-section">
+<h2 className="condition-scroller-title">
+  Thymos diagnoses, treats, and uncovers the root causes of{" "}
+  <strong>
+    <a
+      href="/conditions"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="orange-link"
+    >
+      hundreds of conditions
+    </a>
+  </strong>
+</h2>
+
+  {[
+    {
+      direction: "left-to-right",
+      conditions: [
+        "Lupus", "Rheumatoid Arthritis", "IBS", "Crohns", "Lyme", "Psoriasis",
+        "Addison’s", "Hepatitis", "Arteriosclerosis", "Hashimoto’s", "Diabetes",
+        "PCOS", "Celiac", "Glomerulonephritis", "Interstitial Cystitis", "Meniere"
+      ]
+    },
+    {
+      direction: "right-to-left",
+      conditions: [
+        "Fatigue", "Migraines", "Constipation", "Diarrhea", "Tinnitus", "Vertigo",
+        "Brain Fog", "Arthritis", "Muscle Pain", "Food Sensitivity", "Hair Loss",
+        "Gastritis", "Weight Loss", "Shortness of Breath", "Chest Pain"
+      ]
+    },
+    {
+      direction: "left-to-right",
+      conditions: [
+        "Asthma", "Raynaud’s", "Depression", "Anxiety", "Allergies", "Endometriosis",
+        "Palpitations", "Insomnia", "Recurrent infections", "Fibromyalgia", "Dry Skin"
+      ]
+    }
+  ].map((row, index) => (
+    <div key={index} className={`scroller-row ${row.direction}`}>
+      <div className="scroller-content">
+        {[...row.conditions, ...row.conditions].map((cond, i) => (
+          <span className="condition-tag" key={`${index}-${i}`}>{cond}</span>
+        ))}
+      </div>
+    </div>
+  ))}
+</section>
+
+
 
       {/* Section 1 - Proven success */}
       <section className="success-section">
@@ -143,32 +205,32 @@ export const HomepageDesktop = (): React.JSX.Element => {
             {
               title: "Compassionate Whole-Person Care",
               desc: "We provide comprehensive, integrative healthcare and drive results efficiently",
-              icon: "thymos-services-icon-1.png",
+              icon: "thymos-services-image-1.png",
             },
             {
               title: "Root Cause Analysis",
               desc: "We address the underlying causes of autoimmune disorders, other complex, chronic diseases, and corresponding symptoms.",
-              icon: "thymos-services-icon-2.png",
-            },
-            {
-              title: "Personalized Treatment",
-              desc: "Treatment is customized to your unique body, mind, emotions, and epigenetics",
-              icon: "thymos-services-icon-3.png",
+              icon: "thymos-services-image-2.png",
             },
             {
               title: "Evidence-Based Integrative Medical Approach",
               desc: "We integrate the best of evidence-based Western and Eastern medicine to provide the most effective solutions.",
-              icon: "thymos-services-icon-4.png",
+              icon: "thymos-services-image-3.png",
+            },
+            {
+              title: "Personalized Treatment",
+              desc: "Treatment is customized to your unique body, mind, emotions, and epigenetics",
+              icon: "thymos-services-image-4.png",
             },
             {
               title: "Regular Check-Ins with Autoimmune Specialists",
               desc: "1-on-1 visits with our autoimmune specialists to drive optimal disease reversal",
-              icon: "thymos-services-icon-5.png",
+              icon: "thymos-services-image-5.png",
             },
             {
               title: "24x7 Health Tracking and Support",
               desc: "Access your personalized analytics, data insights, and support to help achieve your best health.",
-              icon: "thymos-services-icon-6.png",
+              icon: "thymos-services-image-6.png",
             },
           ].map((service, index) => (
             <div className="service-box" key={index}>
@@ -181,11 +243,7 @@ export const HomepageDesktop = (): React.JSX.Element => {
               </div>
             </div>
           ))}
-              {/* <a className="learn-more-link" href="/our-approach">
-                Learn More →
-              </a> */}
-
-        </div>
+        </div>        
         <div className="services-cta-wrapper">
           {/* <button className="services-cta">See All Services →</button> */}
           <a href="/our-approach" className="learn-more-btn">

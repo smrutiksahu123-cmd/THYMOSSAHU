@@ -8,14 +8,14 @@ gcloud config set project thymos-webapp
 npm run build
 
 # Build Docker image
-docker build -t us-west1-docker.pkg.dev/thymos-webapp/thymos-repo/thymos-frontend:v13 .
+docker build -t us-west1-docker.pkg.dev/thymos-webapp/thymos-repo/thymos-frontend:v14 .
 
 # Push to Artifact Registry
-docker push us-west1-docker.pkg.dev/thymos-webapp/thymos-repo/thymos-frontend:v13
+docker push us-west1-docker.pkg.dev/thymos-webapp/thymos-repo/thymos-frontend:v14
 
 # Deploy to Cloud Run
 gcloud run deploy thymos-frontend \
-  --image=us-west1-docker.pkg.dev/thymos-webapp/thymos-repo/thymos-frontend:v13 \
+  --image=us-west1-docker.pkg.dev/thymos-webapp/thymos-repo/thymos-frontend:v14 \
   --platform=managed \
   --region=us-west1 \
   --allow-unauthenticated

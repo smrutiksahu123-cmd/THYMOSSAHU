@@ -35,22 +35,19 @@ reactive arthritis causes inflammation in various joints in the body, especially
 
         <section className="disease-section" key="Common Symptoms">
             <h2>Common Symptoms</h2>
-            <p>Joint pain and stiffness, pain in heels, lower back, and/or buttocks, eye inflammation, cervix inflammation, prostate gland inflammation, enthesitis (inflammation of the enthesis, which is where a tendon or ligament attaches to bone), swollen toes/fingers, increased frequency of urination, discomfort when urinating, and rashes on soles and palms and mouth sores.</p>
+            <p>Arthritis is inflammation of the joints. Inflammation is known as the body’s attempt to protect itself from injury and aid with wound repair. Chronic arthritis can be harmful to multiple joints, the blood vessels, and various organs in the body. It is aggravated by lifestyle factors. 
+
+Early signs of arthritis may be mistaken as vague ghost pains or some sort of injury, strain, or overuse of the joints. It may cause pain, stiffness, redness, and/or swelling in the joints, tendon, and/or ligament attached to a bone, lower back, and/or buttocks; inflammation of the eyes, bladder, cervix (women) or prostate gland (men), and rashes on soles and palms and mouth sores. Symptoms may decrease the full range of motion of the affected region and aggravate daily quality of life.</p>
         </section>
 
 <section className="disease-section" key="Coexisting Diseases and Conditions">
             <h2>Coexisting Diseases and Conditions</h2>
-            <p>Iritis (inflammation of the colored part of your eye – the iris), prostatitis (inflammation of the prostate), salpingitis (inflammation of the fallopian tubes), vulvovaginitis (inflammation of the vagina), and keratoderma blennorrhagica (skin lesions).</p>
+            <p>Iritis (inflammation of the colored part of your eye – the iris), prostatitis (inflammation of the prostate), salpingitis (inflammation of the fallopian tubes), vulvovaginitis (inflammation of the vagina), and keratoderma blennorrhagica (skin lesions). Other chronic diseases like diabetes, heart disease, stroke, liver problems, cancer, dementia, fibromyalgia, and autoimmune disease like thyroid disorder, multiple sclerosis, and rheumatoid arthritis.</p>
         </section>
 
 <section className="disease-section" key="Risk Factors and Prevalence">
             <h2>Risk Factors and Prevalence</h2>
-            <p>Male
-sex, ages
-20 – 40
-, exposure to sexually transmitted bacteria; specific
-genetic markers
-(including HLA-B27).</p>
+            <p>Male sex, ages 20 – 40 , exposure to sexually transmitted bacteria; specific genetic markers (including HLA-B27). According to the Centers for Disease Control and Prevention (CDC), 52.5 million people report having been diagnosed with some form of arthritis.</p>
         </section>
 
         

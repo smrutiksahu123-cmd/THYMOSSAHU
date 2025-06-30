@@ -14,7 +14,7 @@ export const HighCholesterol = (): React.JSX.Element => {
               ← Back to Disease List
             </a>
           </div>
-          <h1>High Cholesterol</h1>
+          <h1>High Cholesterol (Hyperlipidemia)</h1>
         </section>
 
         
@@ -59,7 +59,7 @@ export const HighCholesterol = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>Myth #4:  all Fats Are Bad</h2>
+          <h2>Myth #4: All Fats Are Bad</h2>
           <p>There are good fats and bad fats. Our bodies need to consume fat as it is a primary source of energy. Fat also helps absorb vitamins and minerals, prohibits blood clotting and inflammation, and strengthens muscle movement.</p>
 <p>Many low-fat and fat-free foods contain high amounts of salt and sugar to make up for the flavor and texture. High sugar will spike your insulin and triglyceride levels, and increase the risk of many diseases. Hence, low-fat and fat-free foods are not realistically good for you. It is important to know the difference between healthy and unhealthy fats and how they affect our body.</p>
         </section>
@@ -81,7 +81,7 @@ export const HighCholesterol = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>Heart Disease (also Referred to as Cvd = Cardiovascular Disease)</h2>
+          <h2>Heart Disease (also Referred to as CVD = Cardiovascular Disease)</h2>
           <p>Our cardiovascular system is an intricate network of blood vessels that continuously delivers nutrient-rich blood to and from the heart. This system is one of the core structures of human physiology. Its health and well-being is the cornerstone of the proper working and balance of our body. When optimally functioning, we are much more likely to experience vigorous physical health and energy levels, living an active and fulfilling lifestyle, even at advanced ages.</p>
 <p>A century ago illnesses like CVD, diabetes, and obesity were extremely rare. They primarily struck only the rich compared to today striking all socioeconomic classes and ethnicities. Our genes cannot transform rapidly within just a century. Now every 3rd person in the U.S. is suffering from CVD with over 600,000 Americans dead each year frompreventable cardiovascular diseases. Stroke is the leading cause of death from CVD in the U.S. and many other first-world countries. Men and women being affected equally.</p>
 <p>According to the World Health Organization’s (WHO) statistics, 60% of CVD patients are South Asians. Compared to other ethnic groups South Asians often have a lower body mass index (BMI) but more visceral fat around the abdominal organs that increases their risk of CVD.  The biggest accelerator for CVD is adapting a Western lifestyle associated with consuming a nutrient-poor, calorie-dense diet, sedentary lifestyles, poor sleeping habits, high levels of chronic stress, and other environmental factors.</p>
@@ -96,7 +96,7 @@ export const HighCholesterol = (): React.JSX.Element => {
       
 
         <section className="disease-section">
-          <h2>What Factors Put You at Risk for Having a Stroke and Cvd?</h2>
+          <h2>What Factors Put You at Risk for Having a Stroke and CVD?</h2>
           <p>A stroke usually occurs as the result of a combination of multiple health risks. It is imperative to eliminate these risks as much as possible, since the culmination of these factors increases the likelihood of experiencing a stroke.</p>
 <p>The most common risk factors include:</p>
 <ul><li>High blood pressure</li>

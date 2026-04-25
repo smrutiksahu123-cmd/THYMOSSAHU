@@ -182,7 +182,7 @@ export const AboutUs = (): React.JSX.Element => {
       </a>
     </div>
 
-    <div className="leader-profile">
+    {/* <div className="leader-profile">
       <picture>
         <source srcSet="/img/thymos-aboutus-abhi.avif" type="image/avif" />
         <source srcSet="/img/thymos-aboutus-abhi.webp" type="image/webp" />
@@ -205,7 +205,7 @@ export const AboutUs = (): React.JSX.Element => {
       >
         <img src="/img/linkedin-icon.avif" alt="LinkedIn" className="linkedin-icon" />
       </a>
-    </div>
+    </div> */}
 
     <div className="leader-profile">
       <picture>
